@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T22:21:48.089131+00:00",
-  "updatedDisplay": "DEC 15 · 5:21 PM EST",
+  "updatedAt": "2026-12-15T22:37:59.414662+00:00",
+  "updatedDisplay": "DEC 15 · 5:37 PM EST",
   "feedsScanned": 7,
   "storyCount": 40,
-  "multiSourceCount": 10,
+  "multiSourceCount": 8,
   "items": [
     {
       "id": "ct-c235bec371",
@@ -53,49 +53,23 @@
       ]
     },
     {
-      "id": "ct-862837afcd",
-      "headline": "Police ID Shelton Driver Killed in Route 8 Tractor-Trailer Crash in Trumbull",
+      "id": "ct-368afb1c49",
+      "headline": "Driver killed in head-on crash in Newtown: Police",
       "summary": "",
       "imageUrl": "",
-      "town": "Trumbull",
+      "town": "Newtown",
       "county": "Fairfield County",
       "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T18:24:56+00:00",
-      "publishedDisplay": "Dec 15 · 1:24 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2FDVGdaQU5oVElHX1kxb3dVUFZ3Q3NlNkQ3SUhJMUR3aHdfb1VIR1lHakZKOEhfVXFONTdNSnZKMTZDYk4wZERlYnJWc1BEdjlhckM3ZDAxOHVwRlBmZ3ZJal8zeHlSaTAyRXVyWXpMVzNMMHo4WVFBSi05TDgyNlpuSXN2d3VDVllmcDBSRXI4dw?oc=5",
-      "primaryPublisher": "DailyVoice.com",
-      "sourceCount": 2,
-      "sources": [
-        {
-          "publisher": "DailyVoice.com",
-          "title": "Police ID Shelton Driver Killed in Route 8 Tractor-Trailer Crash in Trumbull",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2FDVGdaQU5oVElHX1kxb3dVUFZ3Q3NlNkQ3SUhJMUR3aHdfb1VIR1lHakZKOEhfVXFONTdNSnZKMTZDYk4wZERlYnJWc1BEdjlhckM3ZDAxOHVwRlBmZ3ZJal8zeHlSaTAyRXVyWXpMVzNMMHo4WVFBSi05TDgyNlpuSXN2d3VDVllmcDBSRXI4dw?oc=5"
-        },
-        {
-          "publisher": "WTNH 8",
-          "title": "Man dies after rear-ending tractor-trailer on Route 8 North in Trumbull",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQemFiTWRaMS1uMjdlSWJSOFlpMUhYbXIyZ3k0OUVqU2MxeGVxR0NvQ1k1bG9tS0VIcHBBVzJPUTFacjZRSEpMaUR4elc5SWt3WHl4R2dmM2I2RjlTcnhldWItVlY2MUplSVZveGJ4X1dBVkZpdHp1WVdUZlR3bkxUdWtrenBhZFI2NDZFUFpmalRGalcyaXEzTm9fNldiVGNtYmhZQWhnNXZkQlI1cUFMaVFCVdIBuAFBVV95cUxPTVVydnNuTUVkYU9kdzcwd0ZMS01tYnl1WnBhRE5DbTNsOTVjUmhtRHAyRnBTVEM0bFpnN0U5ejJuMG8tT2ZsN2FQSzNMNEpOZjdJYjdmMHlCbG1icmVxbXRFMDI0c2NiMmI2RUlpYTg4cGRseGR2ZjQ4Mmh1WV9yeldCWDZHZkExY0FHMmtZRDh2bThQZFUweUZLODBkWUVsTkdjRXpRcFZQRm5qcWNkaXBaVGUyNVN0?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-c6fdc0813e",
-      "headline": "Man misidentified as person of interest in Brown University mass shooting files lawsuit against school, newspapers",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Connecticut",
-      "county": "Statewide",
-      "category": "COURT",
-      "publishedAt": "2026-12-15T19:58:46+00:00",
-      "publishedDisplay": "Dec 15 · 2:58 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZm5YSGVHMHNpN1dmNF96c24zSkxjSXdKR3ctSE5xVjg1WFEyNkpGbjdRbzh2UnJzWWRPazEzVm1zWjY2ampOZUFYMGhndVRuTTdmYUxjTW1iUjlwdTRtc3N1R2lUNkNTUmV0TFJ3d1NraVlsa0VMQ0txWS1feF80UU44T3VPQUxwMW03NXA4WkhZSjQ0Qy0td252NWNSSkpMR1E?oc=5",
-      "primaryPublisher": "The Boston Globe",
+      "publishedAt": "2026-12-15T20:35:25+00:00",
+      "publishedDisplay": "Dec 15 · 3:35 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYUR1aFRvWnBRSUM1UHpsaC02aTU3aFo3czV2dVJaY0FvSC1TTElHRm9lRC1LejJwNTA3NUZCdjZDT1RZWXFkU3Q1OWJqWVpraWVxa0s4OHZsSG5NM3VoaHBCRFRBbmhMaGs1Tkt0WXJLMEtuRU1CREJodHd1QXg2RG9JejBJWGw4QmY4OTNmYUVhdkptLVlBYzdqcUVSU0I20gGoAUFVX3lxTFBSZ0dmTjVCRVR6QXN0S3I1aFNmWVJ2NDJZR3lfZU45SjNqby1OU19Pc04ybTdpemY1RGZHZXl5TW1zc25kcWJZQ3ltWVlPcnF3Yks2ZGdFR2hERjNQcWlDZ1FPZ1hWMEhzRjduTUxIbURRNGlvV05zNjRQMWVxenhmX1otVGxfY0Q4a1lnTEdCd3FxalNuaF8tWUtqbmVqenNUWFN1SHFfWg?oc=5",
+      "primaryPublisher": "NBC CT",
       "sourceCount": 1,
       "sources": [
         {
-          "publisher": "The Boston Globe",
-          "title": "Man misidentified as person of interest in Brown University mass shooting files lawsuit against school, newspapers",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZm5YSGVHMHNpN1dmNF96c24zSkxjSXdKR3ctSE5xVjg1WFEyNkpGbjdRbzh2UnJzWWRPazEzVm1zWjY2ampOZUFYMGhndVRuTTdmYUxjTW1iUjlwdTRtc3N1R2lUNkNTUmV0TFJ3d1NraVlsa0VMQ0txWS1feF80UU44T3VPQUxwMW03NXA4WkhZSjQ0Qy0td252NWNSSkpMR1E?oc=5"
+          "publisher": "NBC CT",
+          "title": "Driver killed in head-on crash in Newtown: Police",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYUR1aFRvWnBRSUM1UHpsaC02aTU3aFo3czV2dVJaY0FvSC1TTElHRm9lRC1LejJwNTA3NUZCdjZDT1RZWXFkU3Q1OWJqWVpraWVxa0s4OHZsSG5NM3VoaHBCRFRBbmhMaGs1Tkt0WXJLMEtuRU1CREJodHd1QXg2RG9JejBJWGw4QmY4OTNmYUVhdkptLVlBYzdqcUVSU0I20gGoAUFVX3lxTFBSZ0dmTjVCRVR6QXN0S3I1aFNmWVJ2NDJZR3lfZU45SjNqby1OU19Pc04ybTdpemY1RGZHZXl5TW1zc25kcWJZQ3ltWVlPcnF3Yks2ZGdFR2hERjNQcWlDZ1FPZ1hWMEhzRjduTUxIbURRNGlvV05zNjRQMWVxenhmX1otVGxfY0Q4a1lnTEdCd3FxalNuaF8tWUtqbmVqenNUWFN1SHFfWg?oc=5"
         }
       ]
     },
@@ -147,65 +121,23 @@
       ]
     },
     {
-      "id": "ct-62909cdbb5",
-      "headline": "Serious Crash Prompts Road Closure In Newtown: Police",
+      "id": "ct-122efd0245",
+      "headline": "Serious injuries reported in Route 34 crash in Seymour, police say",
       "summary": "",
       "imageUrl": "",
-      "town": "Newtown",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T16:48:42+00:00",
-      "publishedDisplay": "Dec 15 · 11:48 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUTYzajRtSTNBa2NBcm56ZlRCY0I2QTNCTmlTRWVmeEZMMjhHZEx0ZGRLUTYyWlE0dkd1bzFpZVJHajNJLUpJQkl0RkFkX3pBbDRrcHp3eWJtVnZKMjlOWEdTaUxnMXpPY0NMaDV1ckFxamMzcjg4OXZvZms3aVNVRmJzTHU1UzZxVmZlSDZKdEfSAaYBQVVfeXFMTUtHRHBCb0F2TWhqRUp2TFhJeFN0Qmx2WjFqWHgxTDZHdjZqaUdyNUZTYWt5ekhGUmQ2dHpOYjVqcm1pdktZUWVHN2dFcnZMbS04OXZzdXJuQ3FoT2pUR0pSb1o3d3gtRmM0b2ljcXlDa3J1SEc2UTJIczZUc0pjSG8xSlhCSFdPdXpzV0t3RUFzRzFTc2cyOTFzQzJwZVE2bnpTaWhDZw?oc=5",
-      "primaryPublisher": "Patch",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "Patch",
-          "title": "Serious Crash Prompts Road Closure In Newtown: Police",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUTYzajRtSTNBa2NBcm56ZlRCY0I2QTNCTmlTRWVmeEZMMjhHZEx0ZGRLUTYyWlE0dkd1bzFpZVJHajNJLUpJQkl0RkFkX3pBbDRrcHp3eWJtVnZKMjlOWEdTaUxnMXpPY0NMaDV1ckFxamMzcjg4OXZvZms3aVNVRmJzTHU1UzZxVmZlSDZKdEfSAaYBQVVfeXFMTUtHRHBCb0F2TWhqRUp2TFhJeFN0Qmx2WjFqWHgxTDZHdjZqaUdyNUZTYWt5ekhGUmQ2dHpOYjVqcm1pdktZUWVHN2dFcnZMbS04OXZzdXJuQ3FoT2pUR0pSb1o3d3gtRmM0b2ljcXlDa3J1SEc2UTJIczZUc0pjSG8xSlhCSFdPdXpzV0t3RUFzRzFTc2cyOTFzQzJwZVE2bnpTaWhDZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-adef230efe",
-      "headline": "2 drivers hospitalized after head-on crash in Seymour, police say",
-      "summary": "A head-on crash in Seymour sent two drivers to the hospital on Tuesday morning.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//UTANVN4ESNFK3HQKYHVCPSOU3U.png?auth=7b69149dd277897cd5dbd4c1765a7f9772375194da26606ab40058f3b87cdfef&smart=false",
       "town": "Seymour",
       "county": "New Haven County",
       "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T16:17:20+00:00",
-      "publishedDisplay": "Dec 15 · 11:17 AM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/15/2-drivers-hospitalized-after-head-on-crash-seymour-police-say/",
-      "primaryPublisher": "WFSB 3",
+      "publishedAt": "2026-12-15T16:18:08+00:00",
+      "publishedDisplay": "Dec 15 · 11:18 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUVF1dU02U2h5ajhaeERVRnJabnp4bXdHNENNRTk0Rkw3U0NJbGloZklQQ3ZYbng3d2FLRFNKcWNmcE1FS3BmXzRWXzc0ZWVKQWliSExOalowNUlrMEd6aTJsdHZzRHlRbDdzVWNkT1gwSDI0ZVNsZkNBaWFXVTFDY0lNb0U0b1pFWVoyNTJoUFdMOUJ4UmhRSTV6OUxGeDA?oc=5",
+      "primaryPublisher": "CT Post",
       "sourceCount": 1,
       "sources": [
         {
-          "publisher": "WFSB 3",
-          "title": "2 drivers hospitalized after head-on crash in Seymour, police say",
-          "url": "https://www.wfsb.com/2026/12/15/2-drivers-hospitalized-after-head-on-crash-seymour-police-say/"
-        }
-      ]
-    },
-    {
-      "id": "ct-2b8f357390",
-      "headline": "Missing Woodstock man found dead after multi-day search, state police say",
-      "summary": "A Woodstock man who had been missing since Saturday was found dead Monday.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//H5PYIVKANVD7BISDSASMDWRIEI.png?auth=fec5828941605d614477e95db3b73b2c4a0fa713142c9c7afb2e3daecc2ac037&smart=false",
-      "town": "Woodstock",
-      "county": "Windham County",
-      "category": "ALERT",
-      "publishedAt": "2026-12-15T16:01:12+00:00",
-      "publishedDisplay": "Dec 15 · 11:01 AM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/14/state-police-searching-missing-70-year-old-man/",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Missing Woodstock man found dead after multi-day search, state police say",
-          "url": "https://www.wfsb.com/2026/12/14/state-police-searching-missing-70-year-old-man/"
+          "publisher": "CT Post",
+          "title": "Serious injuries reported in Route 34 crash in Seymour, police say",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUVF1dU02U2h5ajhaeERVRnJabnp4bXdHNENNRTk0Rkw3U0NJbGloZklQQ3ZYbng3d2FLRFNKcWNmcE1FS3BmXzRWXzc0ZWVKQWliSExOalowNUlrMEd6aTJsdHZzRHlRbDdzVWNkT1gwSDI0ZVNsZkNBaWFXVTFDY0lNb0U0b1pFWVoyNTJoUFdMOUJ4UmhRSTV6OUxGeDA?oc=5"
         }
       ]
     },
@@ -232,6 +164,48 @@
           "publisher": "Patch",
           "title": "West Hartford Bank Robbed; Police Recover Suspect Vehicle",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeHo2enJMQkhXSjFUNTd4b01uU3hRUHZzVkdQSXllQVZOa3lxR0FzQ1p3NUdaRnJHdHpjVjR0S3U5TzZhNWNkbV85RUNLTlYwV2toeXZQVmxDcXFGUHQ2UWFSbUlNTlVZTi1BU0RRalJsaXAxZVFsLW5ZU2JRTGZjUUxIc29Vc0drY0V1TGdwcTZJTHdRclZXZ1dVN3RnTTBq0gGyAUFVX3lxTE91THdOeVNveExSUkNrZThVMW9XeU5rRENlNDNPeG82OUhnUVhnU21QWk00WVNiM2Fwd2tBN1IzWVF1YXUxTnp4QU9XNjgteFRpMVltaGprM0NkMHZSNHJiVThUVTZmTDYxVXJBU1BTM1puaFFXVXpRSGUxTkUzZnU3blQ1b3lhR19TQnJHMU9FTVhKSkc4bTV5R0cxUmstcFVvcUZFSmNHb21RdHJvTGxRWFE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-57e4c1d5f2",
+      "headline": "#TrafficAlert: Route 15 north shut down in #NewHaven after multi-vehicle crash, delays expected ⬇️",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Route 15",
+      "county": "Statewide / Highway",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-15T13:39:08+00:00",
+      "publishedDisplay": "Dec 15 · 8:39 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcGxvVkZlRkZWUjBUV3dkMHNVbmFsRm94NzB6eG40dE9DUHNhTDFtTjJwUXhWcktYMUFDQ1VfWGNCcjFaWHlEQ1ZmUWJfdGlpMHpuNWF6emliUi1lOERZZ0hKWTM1NWc2d1BNU0dsYWNNblJDUXRiOGhEWmNWYXZweVhrSW4wNE5nd25ENmFld2NMSllwWlY1MEZFVzJ1eGFfdWFiX0hISVNUc3A1TlRreWFGRUZxQkZMa21zaEJMc0ExeFI3enZuVmo0T1ktNGlo?oc=5",
+      "primaryPublisher": "Facebook",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "Facebook",
+          "title": "#TrafficAlert: Route 15 north shut down in #NewHaven after multi-vehicle crash, delays expected ⬇️",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcGxvVkZlRkZWUjBUV3dkMHNVbmFsRm94NzB6eG40dE9DUHNhTDFtTjJwUXhWcktYMUFDQ1VfWGNCcjFaWHlEQ1ZmUWJfdGlpMHpuNWF6emliUi1lOERZZ0hKWTM1NWc2d1BNU0dsYWNNblJDUXRiOGhEWmNWYXZweVhrSW4wNE5nd25ENmFld2NMSllwWlY1MEZFVzJ1eGFfdWFiX0hISVNUc3A1TlRreWFGRUZxQkZMa21zaEJMc0ExeFI3enZuVmo0T1ktNGlo?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-16dc446886",
+      "headline": "Russian court jails U.S. citizen for 7.5 years in drug smuggling case",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "COURT",
+      "publishedAt": "2026-12-15T11:05:46+00:00",
+      "publishedDisplay": "Dec 15 · 6:05 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN1hsamM0OEdJU0pZbHdBdTN3bmxHSGhTMWxmRm1UUGplWURvbml4TlQxb04ydnZaRU54b2wyNC1fNDQ0NHFMTFBWcEZHTWlzSUJ5RVZVT2g4ZExYREMwN1lER2pHQ1NTRzA1bkpBRVpZXzd4M1NvRkxWTllQYVItRnZSNXNHQVp2WWFTUFBhSXJ0M2NPWTVHeHdMVzBZU1lweU1xWGtveVRFZw?oc=5",
+      "primaryPublisher": "NBC News",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "NBC News",
+          "title": "Russian court jails U.S. citizen for 7.5 years in drug smuggling case",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN1hsamM0OEdJU0pZbHdBdTN3bmxHSGhTMWxmRm1UUGplWURvbml4TlQxb04ydnZaRU54b2wyNC1fNDQ0NHFMTFBWcEZHTWlzSUJ5RVZVT2g4ZExYREMwN1lER2pHQ1NTRzA1bkpBRVpZXzd4M1NvRkxWTllQYVItRnZSNXNHQVp2WWFTUFBhSXJ0M2NPWTVHeHdMVzBZU1lweU1xWGtveVRFZw?oc=5"
         }
       ]
     },
@@ -461,6 +435,27 @@
       ]
     },
     {
+      "id": "ct-2b8f357390",
+      "headline": "Missing Woodstock man found dead after multi-day search, state police say",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Woodstock",
+      "county": "Windham County",
+      "category": "ALERT",
+      "publishedAt": "2026-12-14T22:07:00+00:00",
+      "publishedDisplay": "Dec 14 · 5:07 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONlgwNm9ENTh4ZHFYN3VXdk9Gc1RQX0hjbzE1NmhweTZ2bnNOOS1jOHdCSWFGbkVGWURkSXhLU2tfOXdfMEtCTzREemhmVzVYcnpWOEtxb2pOYkFsRjRpbXpCSmtrdFgtNk94cUpvSXgyQjcwTHlOM0tHZy1UMC1Ob2RYOEJtd9IBmgFBVV95cUxQcndSbnJ5SWJPVUpQTjZLRXdFOVlJMXRSZ19EaUl0aTJ5SmxXbDNQSFN4MEdtaGR4ck9qQnJxc2VLX3pyUTJkU2NXWEVlRzhkWlVxVzZOUnZyTUVuQjdKZDBFNXdmaDlRLWo5cHdleUtkaEN5Tl9kN0hhTFh5bHgxWVQteG9NajNIc0M0RTlNb1RUeHFJenBMMDh3?oc=5",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Missing Woodstock man found dead after multi-day search, state police say",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONlgwNm9ENTh4ZHFYN3VXdk9Gc1RQX0hjbzE1NmhweTZ2bnNOOS1jOHdCSWFGbkVGWURkSXhLU2tfOXdfMEtCTzREemhmVzVYcnpWOEtxb2pOYkFsRjRpbXpCSmtrdFgtNk94cUpvSXgyQjcwTHlOM0tHZy1UMC1Ob2RYOEJtd9IBmgFBVV95cUxQcndSbnJ5SWJPVUpQTjZLRXdFOVlJMXRSZ19EaUl0aTJ5SmxXbDNQSFN4MEdtaGR4ck9qQnJxc2VLX3pyUTJkU2NXWEVlRzhkWlVxVzZOUnZyTUVuQjdKZDBFNXdmaDlRLWo5cHdleUtkaEN5Tl9kN0hhTFh5bHgxWVQteG9NajNIc0M0RTlNb1RUeHFJenBMMDh3?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-afb7159069",
       "headline": "Judge tosses another Trump administration effort to charge James Comey",
       "summary": "",
@@ -592,37 +587,6 @@
       ]
     },
     {
-      "id": "ct-bd532efa81",
-      "headline": "Crash closes Route 8 northbound in Trumbull: State police",
-      "summary": "A crash on Route 8 in Trumbull has closed part of the northbound side of the highway, state police said. The crash happened around 8:30 a.m. around Exit 7 and involved two vehicles according to the Department of Transportation. State police said serious injuries were reported, and one person was taken to an area...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/11/GettyImages-1202429977.jpg?quality=85&strip=all&fit=6077,4051",
-      "town": "Trumbull",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-14T17:50:52+00:00",
-      "publishedDisplay": "Dec 14 · 12:50 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/trumbull-connecticut-route-8-crash-investigation/3805710/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 3,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Crash closes Route 8 northbound in Trumbull: State police",
-          "url": "https://www.nbcconnecticut.com/news/local/trumbull-connecticut-route-8-crash-investigation/3805710/"
-        },
-        {
-          "publisher": "Patch",
-          "title": "Route 8 North Closed In Trumbull Due To Crash With 'Serious Injuries': State Police",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjRmWUJTWkszRTZOZzdyY2hXazdLd3Y1d25uV1JnSW1za0Y3UTg1Rmx0emRxQlhUNUw0bmk0Uy11NzlZcUxVamZORmV5M1dCVGtFZl80dGZISnljLTRuRURyNXFCZjNIcVlYZFRzRWI2YUxjWWYxNVk3Szhic0Z6QjRYRjYyZ1h3cXdXd1l5N0daZEJQeVZYdHpXVHVHM0l4RkZKN0k3UmlNU1E50gHMAUFVX3lxTFAtcmo3M19WTldJTGN5S21CU1BSTXlWeGtyNWdfenp3Z19qQlRhTzFqV3B4NmMwcnNkY3NuallkVlZwRFJVMnpVODd1Uk04NmEtWTZKazhDZkdIZmh6ajJnOEp0QWRzR3RWWkNZTlU3TXhfeEdxSDN5aW1zdUNHUm04Ujd1WTBRX2hMTmw3b0NvR0JIWUtOTmZOWWVnODRvNV80R05ZUFNCVk1OamxnOGh5YlRRd3hzUzRVVGs3Si1nZTBMLXBWVkthR0JmUw?oc=5"
-        },
-        {
-          "publisher": "Stamford Advocate",
-          "title": "Route 8 north in Trumbull closed after crash with serious injuries Monday morning, police say",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRVdYOWtuUWY3cnkzbkhRVmhORU51a2RmLXh1M1RZUU9QT3ZERGNYVTV3Q2oyVGNhOGQ3RXhFYThScDFwZmtnZHEyVWZWS3RaS0p2ZVhMQ21xa1pBUzdibmRKZlVoTE9EQXVWbkVJbFJuSWhsSWxVXzRPcWxWQ2JnaDdIeUhxdG9UaGVWTGRFX2JFeHQ0UUhRaHh6SEVGeG5jQUN2ZG9VLV9TSk1FanZHX1VB?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-1e7218606a",
       "headline": "Lesley Groff’s FBI interview about Jeffrey Epstein was in the files after all",
       "summary": "",
@@ -670,6 +634,27 @@
       ]
     },
     {
+      "id": "ct-9e36846068",
+      "headline": "Route 8 north in Trumbull closed after crash with serious injuries Monday morning, police say",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Trumbull",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-14T17:50:52+00:00",
+      "publishedDisplay": "Dec 14 · 12:50 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRVdYOWtuUWY3cnkzbkhRVmhORU51a2RmLXh1M1RZUU9QT3ZERGNYVTV3Q2oyVGNhOGQ3RXhFYThScDFwZmtnZHEyVWZWS3RaS0p2ZVhMQ21xa1pBUzdibmRKZlVoTE9EQXVWbkVJbFJuSWhsSWxVXzRPcWxWQ2JnaDdIeUhxdG9UaGVWTGRFX2JFeHQ0UUhRaHh6SEVGeG5jQUN2ZG9VLV9TSk1FanZHX1VB?oc=5",
+      "primaryPublisher": "Stamford Advocate",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "Stamford Advocate",
+          "title": "Route 8 north in Trumbull closed after crash with serious injuries Monday morning, police say",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRVdYOWtuUWY3cnkzbkhRVmhORU51a2RmLXh1M1RZUU9QT3ZERGNYVTV3Q2oyVGNhOGQ3RXhFYThScDFwZmtnZHEyVWZWS3RaS0p2ZVhMQ21xa1pBUzdibmRKZlVoTE9EQXVWbkVJbFJuSWhsSWxVXzRPcWxWQ2JnaDdIeUhxdG9UaGVWTGRFX2JFeHQ0UUhRaHh6SEVGeG5jQUN2ZG9VLV9TSk1FanZHX1VB?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-55f2afa62e",
       "headline": "How police say they traced AI photo of gunman during Quinnipiac lockdown to student",
       "summary": "",
@@ -713,6 +698,69 @@
           "publisher": "WCVB",
           "title": "Today marks 14 years since Sandy Hook Elementary School shooting",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWR3aXVPWnZna2xwOUtSRW5mMFdEN1hudWJoMVA2Q2ZXYTZud2JlUnFwT0hOX3NiR0pBX0tJMUZpZjA3M0haRjEwd2p3TTd3TjAzZ2ZxblM4NWhPLXU0azNScWpLM01qR1Y3RXI1bGRhbFVMcHZMWXlndDNUc3FyOW8zZlg5OWtSSXRWQnk0WkpsZUtRNnBFek9jdTVibWFsQzNtUW1mVjRpbHN3OEJ4R0R1cWVRZ3JxRm5qSncwSndHRVZF?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-bd532efa81",
+      "headline": "Crash closes Route 8 northbound in Trumbull: State police",
+      "summary": "A crash on Route 8 in Trumbull has closed part of the northbound side of the highway, state police said. The crash happened around 8:30 a.m. around Exit 7 and involved two vehicles according to the Department of Transportation. State police said serious injuries were reported, and one person was taken to an area...",
+      "imageUrl": "https://media.nbcconnecticut.com/2026/11/GettyImages-1202429977.jpg?quality=85&strip=all&fit=6077,4051",
+      "town": "Trumbull",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-14T14:41:13+00:00",
+      "publishedDisplay": "Dec 14 · 9:41 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/trumbull-connecticut-route-8-crash-investigation/3805710/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "Crash closes Route 8 northbound in Trumbull: State police",
+          "url": "https://www.nbcconnecticut.com/news/local/trumbull-connecticut-route-8-crash-investigation/3805710/"
+        }
+      ]
+    },
+    {
+      "id": "ct-1398652cfe",
+      "headline": "Man dies after rear-ending tractor-trailer on Route 8 North in Trumbull",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Trumbull",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-14T14:34:18+00:00",
+      "publishedDisplay": "Dec 14 · 9:34 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQemFiTWRaMS1uMjdlSWJSOFlpMUhYbXIyZ3k0OUVqU2MxeGVxR0NvQ1k1bG9tS0VIcHBBVzJPUTFacjZRSEpMaUR4elc5SWt3WHl4R2dmM2I2RjlTcnhldWItVlY2MUplSVZveGJ4X1dBVkZpdHp1WVdUZlR3bkxUdWtrenBhZFI2NDZFUFpmalRGalcyaXEzTm9fNldiVGNtYmhZQWhnNXZkQlI1cUFMaVFCVdIBuAFBVV95cUxPTVVydnNuTUVkYU9kdzcwd0ZMS01tYnl1WnBhRE5DbTNsOTVjUmhtRHAyRnBTVEM0bFpnN0U5ejJuMG8tT2ZsN2FQSzNMNEpOZjdJYjdmMHlCbG1icmVxbXRFMDI0c2NiMmI2RUlpYTg4cGRseGR2ZjQ4Mmh1WV9yeldCWDZHZkExY0FHMmtZRDh2bThQZFUweUZLODBkWUVsTkdjRXpRcFZQRm5qcWNkaXBaVGUyNVN0?oc=5",
+      "primaryPublisher": "WTNH 8",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "Man dies after rear-ending tractor-trailer on Route 8 North in Trumbull",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQemFiTWRaMS1uMjdlSWJSOFlpMUhYbXIyZ3k0OUVqU2MxeGVxR0NvQ1k1bG9tS0VIcHBBVzJPUTFacjZRSEpMaUR4elc5SWt3WHl4R2dmM2I2RjlTcnhldWItVlY2MUplSVZveGJ4X1dBVkZpdHp1WVdUZlR3bkxUdWtrenBhZFI2NDZFUFpmalRGalcyaXEzTm9fNldiVGNtYmhZQWhnNXZkQlI1cUFMaVFCVdIBuAFBVV95cUxPTVVydnNuTUVkYU9kdzcwd0ZMS01tYnl1WnBhRE5DbTNsOTVjUmhtRHAyRnBTVEM0bFpnN0U5ejJuMG8tT2ZsN2FQSzNMNEpOZjdJYjdmMHlCbG1icmVxbXRFMDI0c2NiMmI2RUlpYTg4cGRseGR2ZjQ4Mmh1WV9yeldCWDZHZkExY0FHMmtZRDh2bThQZFUweUZLODBkWUVsTkdjRXpRcFZQRm5qcWNkaXBaVGUyNVN0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-dadf62cf81",
+      "headline": "Fatal Two-Vehicle Crash on Route 8 Southbound - Trumbull 📍 Route 8 Southbound, prior to Exit 6, Trumbull, CT 📅 Monday, December 14, 2026 📻 Key Details -- Crash involving a sedan and a pickup truck -- The pickup truck was reportedly stopped in the left lane when it was struck by the sedan at a high rate of speed -- One person was reported to be entrapped and unresponsive -- The crash resulted in a fatality #TrumbullCT #Route8 #Connecticut",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Trumbull",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-14T13:47:28+00:00",
+      "publishedDisplay": "Dec 14 · 8:47 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTVY5WUs2UWpnd2MwNkRPc09HZ0dtTERrc0hiMmotZUdRcE1QYjlvLVdOQVRnOXNPZy1NOFd2bnpHRGlnWmNmcHY1TjFZeVJJRDdVOEdENmE3NHFJQ3VoMzRMbm9VT29fc24tSEc5OWlqQnN6N3hqYUY2d0xmSjNhT3lFVkpiMk1nQnROTW5DSGpId29xeUw2Tm11ZUdzb1JSSlcyUWZtNFNvc2kxZWFCQlNmZ09mdGtESjhOX3E1RGpjNFY5Y3ZSRzk0N0ZVM2hGaVg2OGw4NHI?oc=5",
+      "primaryPublisher": "Facebook",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "Facebook",
+          "title": "Fatal Two-Vehicle Crash on Route 8 Southbound - Trumbull 📍 Route 8 Southbound, prior to Exit 6, Trumbull, CT 📅 Monday, December 14, 2026 📻 Key Details -- Crash involving a sedan and a pickup truck -- The pickup truck was reportedly stopped in the left lane when it was struck by the sedan at a high rate of speed -- One person was reported to be entrapped and unresponsive -- The crash resulted in a fatality #TrumbullCT #Route8 #Connecticut",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTVY5WUs2UWpnd2MwNkRPc09HZ0dtTERrc0hiMmotZUdRcE1QYjlvLVdOQVRnOXNPZy1NOFd2bnpHRGlnWmNmcHY1TjFZeVJJRDdVOEdENmE3NHFJQ3VoMzRMbm9VT29fc24tSEc5OWlqQnN6N3hqYUY2d0xmSjNhT3lFVkpiMk1nQnROTW5DSGpId29xeUw2Tm11ZUdzb1JSSlcyUWZtNFNvc2kxZWFCQlNmZ09mdGtESjhOX3E1RGpjNFY5Y3ZSRzk0N0ZVM2hGaVg2OGw4NHI?oc=5"
         }
       ]
     },
@@ -839,69 +887,6 @@
           "publisher": "NBC CT",
           "title": "Southington Town Council tables decision to add more firefighter staffing after deadly fire",
           "url": "https://www.nbcconnecticut.com/news/local/southington-town-council-to-reconsider-3-million-firefighter-staffing-grant-after-deadly-fire/3805814/"
-        }
-      ]
-    },
-    {
-      "id": "ct-705fd2bfad",
-      "headline": "Connecticut Department of Labor shuts down unemployment system site due to suspicious activity",
-      "summary": "The Connecticut Department of Labor (CTDOL) has shut down ReEmployCT, the state’s unemployment system, over what they called “suspicious activity.” According to Commissioner Danté Bartolomeo, CTDOL, along with state and federal partners, is investigating the potential of a cyberattack that used stolen identities to...",
-      "imageUrl": "https://media.nbcconnecticut.com/2019/09/department-of-labor.jpg?quality=85&strip=all&fit=1280,960",
-      "town": "Connecticut",
-      "county": "Statewide",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T02:26:32+00:00",
-      "publishedDisplay": "Dec 13 · 9:26 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/connecticut-department-of-labor-shuts-down-unemployment-system-site-due-to-suspicious-activity/3805798/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Connecticut Department of Labor shuts down unemployment system site due to suspicious activity",
-          "url": "https://www.nbcconnecticut.com/news/local/connecticut-department-of-labor-shuts-down-unemployment-system-site-due-to-suspicious-activity/3805798/"
-        }
-      ]
-    },
-    {
-      "id": "ct-3a9e4452ef",
-      "headline": "Injuries reported in multi-car crash on I-91 in New Haven",
-      "summary": "",
-      "imageUrl": "",
-      "town": "New Haven",
-      "county": "New Haven County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-14T01:39:00+00:00",
-      "publishedDisplay": "Dec 13 · 8:39 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMG9XczBaVUZ5REZ6emFPNWlTdjJEamZid0MtZU02SS0xQTVVR1BQT1RpSG0tUTRRZVNkZlFWbzYtbVZ2VThmTTJPNG44NXFGYl9jRUltbTZ1ZjVkRWRBRm4wamRrRlZ1WElXdHhFLTBYQ2dHMEJWSGg3R3hzOFJDcjdoR3o0UUJp0gGcAUFVX3lxTE93SjNtQkt2VHo4Z28xQ01VT3I4d0hQZVYwY0pYZUFzR1NwUHpQVE45ZmE0VWZ2ckU5VDJoVkpUQUpKVHpxaEJDYWpsUVJCbS1lR3VLREpJYU1wWWlsMmNOYThESmxuNWM2b0d3U0NVdjdlcGJHQWJKaTRvVmVYZ0hvb2paY2Rfc2JjUk9oM0ZHRFVrakxQdUZvYzNucQ?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Injuries reported in multi-car crash on I-91 in New Haven",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMG9XczBaVUZ5REZ6emFPNWlTdjJEamZid0MtZU02SS0xQTVVR1BQT1RpSG0tUTRRZVNkZlFWbzYtbVZ2VThmTTJPNG44NXFGYl9jRUltbTZ1ZjVkRWRBRm4wamRrRlZ1WElXdHhFLTBYQ2dHMEJWSGg3R3hzOFJDcjdoR3o0UUJp0gGcAUFVX3lxTE93SjNtQkt2VHo4Z28xQ01VT3I4d0hQZVYwY0pYZUFzR1NwUHpQVE45ZmE0VWZ2ckU5VDJoVkpUQUpKVHpxaEJDYWpsUVJCbS1lR3VLREpJYU1wWWlsMmNOYThESmxuNWM2b0d3U0NVdjdlcGJHQWJKaTRvVmVYZ0hvb2paY2Rfc2JjUk9oM0ZHRFVrakxQdUZvYzNucQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-11b16c76c7",
-      "headline": "Heating oil truck, greenhouse fire closes Summit Road in Cheshire",
-      "summary": "A heating oil truck and greenhouse fire has closed Summit Road in Cheshire on Sunday. Police said officers are on the scene of the fire at a Summit Road address. Firefighters, fire marshals and officials with the Department of Energy and Environmental Protection are also there. According to police, both the...",
-      "imageUrl": "https://media.nbcconnecticut.com/2019/09/cheshire-police-generic.jpg?quality=85&strip=all&fit=1200,675",
-      "town": "Cheshire",
-      "county": "New Haven County",
-      "category": "ALERT",
-      "publishedAt": "2026-12-13T20:28:45+00:00",
-      "publishedDisplay": "Dec 13 · 3:28 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/heating-oil-truck-greenhouse-fire-closes-summit-road-in-cheshire/3805613/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Heating oil truck, greenhouse fire closes Summit Road in Cheshire",
-          "url": "https://www.nbcconnecticut.com/news/local/heating-oil-truck-greenhouse-fire-closes-summit-road-in-cheshire/3805613/"
         }
       ]
     }
