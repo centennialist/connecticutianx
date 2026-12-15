@@ -1,0 +1,982 @@
+#!/usr/bin/env python3
+"""Automated Connecticut crime, traffic, court, and public safety RSS aggregator.
+
+Uses 100% Python 3 standard library — zero external packages, zero API keys.
+Strictly excludes courant.com / Hartford Courant.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import html
+import json
+import re
+import sys
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+from typing import Any
+
+try:
+    from zoneinfo import ZoneInfo
+
+    EASTERN_TZ = ZoneInfo("America/New_York")
+except Exception:
+    EASTERN_TZ = timezone(timedelta(hours=-5))
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+WIRE_FILE = ROOT_DIR / "data" / "wire.json"
+FEATURED_FILE = ROOT_DIR / "data" / "featured.json"
+YOUTUBE_CHANNEL_ID = "UC3A4XgkhZSAXVymtisuX6uQ"
+YOUTUBE_FEED_URL = f"https://www.youtube.com/feeds/videos.xml?channel_id={YOUTUBE_CHANNEL_ID}"
+
+USER_AGENT = (
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
+
+CT_FEEDS: list[dict[str, str]] = [
+    {
+        "name": "Google News · CT Crime & Police",
+        "url": "https://news.google.com/rss/search?q=Connecticut+police+OR+arrest+OR+charged+OR+shooting+-site:courant.com+when:3d&hl=en-US&gl=US&ceid=US:en",
+        "default_category": "CRIME",
+    },
+    {
+        "name": "Google News · CT Traffic & Safety",
+        "url": "https://news.google.com/rss/search?q=Connecticut+crash+OR+%22I-84%22+OR+%22I-95%22+OR+%22Merritt+Parkway%22+OR+CTDOT+-site:courant.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+        "default_category": "TRAFFIC",
+    },
+    {
+        "name": "Google News · CT Courts & Dockets",
+        "url": "https://news.google.com/rss/search?q=Connecticut+sentenced+OR+arraigned+OR+%22Superior+Court%22+OR+indicted+OR+%22pleads+guilty%22+-site:courant.com+when:5d&hl=en-US&gl=US&ceid=US:en",
+        "default_category": "COURT",
+    },
+    {
+        "name": "WFSB Eyewitness News 3",
+        "url": "https://www.wfsb.com/arc/outboundfeeds/rss/?outputType=xml",
+        "default_category": "CRIME",
+    },
+    {
+        "name": "WTNH News 8",
+        "url": "https://www.wtnh.com/news/connecticut/feed/",
+        "default_category": "CRIME",
+    },
+    {
+        "name": "NBC Connecticut",
+        "url": "https://www.nbcconnecticut.com/news/local/feed/",
+        "default_category": "CRIME",
+    },
+    {
+        "name": "CT News Junkie",
+        "url": "https://ctnewsjunkie.com/feed/",
+        "default_category": "ALERT",
+    },
+]
+
+# Major Connecticut municipalities mapped to counties
+CT_TOWN_TO_COUNTY: dict[str, str] = {
+    # Fairfield County
+    "Bridgeport": "Fairfield County",
+    "Stamford": "Fairfield County",
+    "Norwalk": "Fairfield County",
+    "Danbury": "Fairfield County",
+    "Fairfield": "Fairfield County",
+    "Greenwich": "Fairfield County",
+    "Stratford": "Fairfield County",
+    "Shelton": "Fairfield County",
+    "Trumbull": "Fairfield County",
+    "Westport": "Fairfield County",
+    "Monroe": "Fairfield County",
+    "Newtown": "Fairfield County",
+    "Bethel": "Fairfield County",
+    "Brookfield": "Fairfield County",
+    "Ridgefield": "Fairfield County",
+    "Darien": "Fairfield County",
+    "New Canaan": "Fairfield County",
+    "Wilton": "Fairfield County",
+    "Easton": "Fairfield County",
+    "Redding": "Fairfield County",
+    "Weston": "Fairfield County",
+    "New Fairfield": "Fairfield County",
+    "Sherman": "Fairfield County",
+    # New Haven County
+    "New Haven": "New Haven County",
+    "Waterbury": "New Haven County",
+    "Meriden": "New Haven County",
+    "Milford": "New Haven County",
+    "West Haven": "New Haven County",
+    "Hamden": "New Haven County",
+    "Wallingford": "New Haven County",
+    "Naugatuck": "New Haven County",
+    "Cheshire": "New Haven County",
+    "Branford": "New Haven County",
+    "East Haven": "New Haven County",
+    "North Haven": "New Haven County",
+    "North Branford": "New Haven County",
+    "Ansonia": "New Haven County",
+    "Derby": "New Haven County",
+    "Seymour": "New Haven County",
+    "Southbury": "New Haven County",
+    "Prospect": "New Haven County",
+    "Wolcott": "New Haven County",
+    "Guilford": "New Haven County",
+    "Madison": "New Haven County",
+    "Orange": "New Haven County",
+    "Oxford": "New Haven County",
+    "Beacon Falls": "New Haven County",
+    "Bethany": "New Haven County",
+    "Middlebury": "New Haven County",
+    "Woodbridge": "New Haven County",
+    # Hartford County
+    "Hartford": "Hartford County",
+    "New Britain": "Hartford County",
+    "West Hartford": "Hartford County",
+    "Bristol": "Hartford County",
+    "Manchester": "Hartford County",
+    "East Hartford": "Hartford County",
+    "Enfield": "Hartford County",
+    "Southington": "Hartford County",
+    "Glastonbury": "Hartford County",
+    "Newington": "Hartford County",
+    "Wethersfield": "Hartford County",
+    "Windsor": "Hartford County",
+    "South Windsor": "Hartford County",
+    "Farmington": "Hartford County",
+    "Simsbury": "Hartford County",
+    "Avon": "Hartford County",
+    "Plainville": "Hartford County",
+    "Berlin": "Hartford County",
+    "Rocky Hill": "Hartford County",
+    "Bloomfield": "Hartford County",
+    "Suffield": "Hartford County",
+    "Canton": "Hartford County",
+    "Granby": "Hartford County",
+    "East Windsor": "Hartford County",
+    "Windsor Locks": "Hartford County",
+    "Marlborough": "Hartford County",
+    "Burlington": "Hartford County",
+    "East Granby": "Hartford County",
+    "Hartland": "Hartford County",
+    # Middlesex County
+    "Middletown": "Middlesex County",
+    "Cromwell": "Middlesex County",
+    "Old Saybrook": "Middlesex County",
+    "Clinton": "Middlesex County",
+    "East Hampton": "Middlesex County",
+    "Portland": "Middlesex County",
+    "Durham": "Middlesex County",
+    "Haddam": "Middlesex County",
+    "East Haddam": "Middlesex County",
+    "Essex": "Middlesex County",
+    "Westbrook": "Middlesex County",
+    "Middlefield": "Middlesex County",
+    "Killingworth": "Middlesex County",
+    "Chester": "Middlesex County",
+    "Deep River": "Middlesex County",
+    # Litchfield County
+    "Torrington": "Litchfield County",
+    "New Milford": "Litchfield County",
+    "Watertown": "Litchfield County",
+    "Winchester": "Litchfield County",
+    "Winsted": "Litchfield County",
+    "Litchfield": "Litchfield County",
+    "Plymouth": "Litchfield County",
+    "Thomaston": "Litchfield County",
+    "Terryville": "Litchfield County",
+    "New Hartford": "Litchfield County",
+    "Harwinton": "Litchfield County",
+    "Woodbury": "Litchfield County",
+    "Bantam": "Litchfield County",
+    "Canaan": "Litchfield County",
+    "Salisbury": "Litchfield County",
+    "Kent": "Litchfield County",
+    "Washington": "Litchfield County",
+    # New London County
+    "New London": "New London County",
+    "Norwich": "New London County",
+    "Groton": "New London County",
+    "Stonington": "New London County",
+    "Mystic": "New London County",
+    "Waterford": "New London County",
+    "East Lyme": "New London County",
+    "Niantic": "New London County",
+    "Montville": "New London County",
+    "Colchester": "New London County",
+    "Ledyard": "New London County",
+    "Griswold": "New London County",
+    "Jewett City": "New London County",
+    "Old Lyme": "New London County",
+    "Preston": "New London County",
+    "Salem": "New London County",
+    "Lebanon": "New London County",
+    # Tolland County
+    "Vernon": "Tolland County",
+    "Rockville": "Tolland County",
+    "Mansfield": "Tolland County",
+    "Storrs": "Tolland County",
+    "Tolland": "Tolland County",
+    "Ellington": "Tolland County",
+    "Coventry": "Tolland County",
+    "Stafford": "Tolland County",
+    "Somers": "Tolland County",
+    "Hebron": "Tolland County",
+    "Bolton": "Tolland County",
+    "Willington": "Tolland County",
+    "Columbia": "Tolland County",
+    "Andover": "Tolland County",
+    "Union": "Tolland County",
+    # Windham County
+    "Willimantic": "Windham County",
+    "Windham": "Windham County",
+    "Killingly": "Windham County",
+    "Danielson": "Windham County",
+    "Plainfield": "Windham County",
+    "Putnam": "Windham County",
+    "Thompson": "Windham County",
+    "Brooklyn": "Windham County",
+    "Canterbury": "Windham County",
+    "Pomfret": "Windham County",
+    "Woodstock": "Windham County",
+    "Ashford": "Windham County",
+    "Sterling": "Windham County",
+}
+
+SORTED_TOWNS = sorted(CT_TOWN_TO_COUNTY.keys(), key=len, reverse=True)
+
+SAFETY_KEYWORDS = {
+    "police",
+    "arrest",
+    "arrested",
+    "charged",
+    "charges",
+    "trooper",
+    "state police",
+    "shooting",
+    "shot",
+    "stabbing",
+    "robbery",
+    "burglary",
+    "carjacking",
+    "assault",
+    "homicide",
+    "murder",
+    "fatal",
+    "crash",
+    "collision",
+    "wrong-way",
+    "pursuit",
+    "chase",
+    "suspect",
+    "warrant",
+    "court",
+    "sentenced",
+    "arraigned",
+    "pleads guilty",
+    "indicted",
+    "fire",
+    "hazmat",
+    "rescue",
+    "silver alert",
+    "amber alert",
+    "i-84",
+    "i-95",
+    "i-91",
+    "i-395",
+    "merritt",
+    "route 8",
+    "route 15",
+    "route 9",
+    "ctdot",
+    "dwi",
+    "dui",
+    "missing",
+    "fraud",
+    "scam",
+    "theft",
+    "stolen",
+    "gun",
+    "weapon",
+    "fentanyl",
+    "overdose",
+}
+
+EXCLUDED_TOPICS = (
+    "flu cases",
+    "vaccination",
+    "vaccinations",
+    "drummer",
+    "musician",
+    "album",
+    "concert",
+    "uconn",
+    "basketball",
+    "football",
+    "baseball",
+    "lottery",
+    "powerball",
+    "mega millions",
+    "restaurant",
+    "recipe",
+    "forecast",
+    "snowfall totals",
+)
+
+STOPWORDS = {
+    "a", "an", "the", "in", "on", "at", "of", "for", "to", "and", "or", "with",
+    "after", "over", "from", "by", "as", "is", "are", "was", "were", "man",
+    "woman", "police", "say", "says", "ct", "connecticut", "new", "report",
+    "update", "breaking", "two", "three", "near", "into", "out",
+}
+
+
+def is_excluded_source(url: str = "", publisher: str = "", title: str = "", summary: str = "") -> bool:
+    """Strictly exclude courant.com / Hartford Courant everywhere."""
+    haystack = f"{url} {publisher} {title} {summary}".lower()
+    return "courant.com" in haystack or "hartford courant" in haystack
+
+
+def strip_html(raw: str) -> str:
+    """Decode HTML entities, strip tags cleanly, and collapse whitespace."""
+    if not raw:
+        return ""
+    unescaped = html.unescape(raw)
+    no_tags = re.sub(r"<[^>]+>", " ", unescaped)
+    no_tags = html.unescape(no_tags)
+    return re.sub(r"\s+", " ", no_tags).strip()
+
+
+def clean_headline(title: str) -> tuple[str, str]:
+    """Split trailing ' - Publisher' suffix added by Google News RSS."""
+    cleaned = re.sub(r"\s+", " ", html.unescape(title)).strip()
+    if " - " in cleaned:
+        parts = cleaned.rsplit(" - ", 1)
+        if 2 <= len(parts[1]) <= 45:
+            return parts[0].strip(), parts[1].strip()
+    return cleaned, ""
+
+
+def clean_summary(desc: str, headline: str, publisher: str) -> str:
+    """Remove Google News duplicate headline/publisher blobs so summaries stay meaningful."""
+    text = strip_html(desc)
+    if not text:
+        return ""
+
+    # Strip trailing publisher if Google News appended it
+    if publisher and text.lower().endswith(publisher.lower()):
+        text = text[: -len(publisher)].strip(" -–—|")
+
+    # Strip exact or near-exact leading headline repetition
+    low_text = text.lower()
+    low_head = headline.lower()
+    if low_text == low_head:
+        return ""
+    if low_text.startswith(low_head):
+        remainder = text[len(headline) :].strip(" -–—:·|")
+        # If remainder is just another headline+publisher list from Google News <ol>
+        if len(remainder) < 35 or len(remainder.split()) < 6:
+            return ""
+        text = remainder
+
+    # If >75% of words already appear in headline+publisher, omit redundant summary
+    head_words = set(re.findall(r"[a-z0-9]+", f"{headline} {publisher}".lower()))
+    text_words = re.findall(r"[a-z0-9]+", text.lower())
+    if text_words:
+        overlap = sum(1 for w in text_words if w in head_words) / len(text_words)
+        if overlap >= 0.78 and len(text_words) <= 28:
+            return ""
+
+    if len(text) > 320:
+        cut = text[:317].rsplit(" ", 1)[0]
+        return f"{cut}..."
+    return text
+
+
+def detect_town_and_county(headline: str, summary: str = "") -> tuple[str, str]:
+    """Identify Connecticut town & county, matching headline FIRST before summary."""
+    for target_text in (headline, summary):
+        if not target_text:
+            continue
+        for town in SORTED_TOWNS:
+            if re.search(rf"\b{re.escape(town)}\b", target_text, re.IGNORECASE):
+                return town, CT_TOWN_TO_COUNTY[town]
+
+    combined = f"{headline} {summary}"
+    highway_match = re.search(
+        r"\b(I-84|I-95|I-91|I-395|Merritt Parkway|Route \d+)\b",
+        combined,
+        re.IGNORECASE,
+    )
+    if highway_match:
+        hwy = highway_match.group(1)
+        normalized = hwy.title() if "route" in hwy.lower() or "merritt" in hwy.lower() else hwy.upper()
+        return normalized, "Statewide / Highway"
+
+    return "Connecticut", "Statewide"
+
+
+def classify_story(text: str, default_cat: str = "CRIME") -> str:
+    """Classify story into CRIME, TRAFFIC, COURT, or ALERT."""
+    low = text.lower()
+    if any(
+        k in low
+        for k in (
+            "crash",
+            "collision",
+            "i-84",
+            "i-95",
+            "i-91",
+            "i-395",
+            "merritt",
+            "tractor-trailer",
+            "lane closed",
+            "lanes closed",
+            "wrong-way",
+            "pedestrian struck",
+            "hit-and-run",
+            "traffic",
+            "highway",
+            "ctdot",
+            "route ",
+        )
+    ):
+        return "TRAFFIC"
+    if any(
+        k in low
+        for k in (
+            "sentenced",
+            "sentencing",
+            "pleads guilty",
+            "pleaded guilty",
+            "arraigned",
+            "arraignment",
+            "verdict",
+            "trial",
+            "prosecutor",
+            "guilty",
+            "bond",
+            "indicted",
+            "court",
+            "superior court",
+            "federal court",
+            "judge",
+            "lawsuit",
+            "attorney general",
+            "convicted",
+            "charges dropped",
+        )
+    ):
+        return "COURT"
+    if any(
+        k in low
+        for k in (
+            "arrest",
+            "charged",
+            "shooting",
+            "shot",
+            "stabbing",
+            "robbery",
+            "burglary",
+            "carjacking",
+            "assault",
+            "murder",
+            "homicide",
+            "gun",
+            "firearm",
+            "fentanyl",
+            "warrant",
+            "stolen",
+            "theft",
+        )
+    ):
+        return "CRIME"
+    if any(
+        k in low
+        for k in (
+            "fire",
+            "rescue",
+            "hazmat",
+            "silver alert",
+            "amber alert",
+            "missing",
+            "scam",
+            "warning",
+            "evacuated",
+            "advisory",
+        )
+    ):
+        return "ALERT"
+    return default_cat
+
+
+def normalize_tokens(headline: str) -> set[str]:
+    words = re.findall(r"[a-z0-9]+", headline.lower())
+    return {w for w in words if len(w) > 2 and w not in STOPWORDS}
+
+
+def jaccard_similarity(a: set[str], b: set[str]) -> float:
+    if not a or not b:
+        return 0.0
+    return len(a & b) / len(a | b)
+
+
+def parse_pub_datetime(raw: str) -> datetime:
+    if raw:
+        raw_clean = raw.strip()
+        try:
+            dt = parsedate_to_datetime(raw_clean)
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            return dt.astimezone(timezone.utc)
+        except Exception:
+            pass
+        try:
+            iso_dt = datetime.fromisoformat(raw_clean.replace("Z", "+00:00"))
+            if iso_dt.tzinfo is None:
+                iso_dt = iso_dt.replace(tzinfo=timezone.utc)
+            return iso_dt.astimezone(timezone.utc)
+        except Exception:
+            pass
+    return datetime.now(timezone.utc)
+
+
+def format_eastern(dt: datetime, uppercase: bool = False) -> str:
+    local_dt = dt.astimezone(EASTERN_TZ)
+    tz_abbr = local_dt.tzname() or "EST"
+    month = local_dt.strftime("%b")
+    day = local_dt.day
+    hour = local_dt.strftime("%I").lstrip("0") or "12"
+    minute = local_dt.strftime("%M")
+    ampm = local_dt.strftime("%p")
+    label = f"{month} {day} · {hour}:{minute} {ampm} {tz_abbr}"
+    return label.upper() if uppercase else label
+
+
+def fetch_url_text(url: str, timeout: int = 12) -> str:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        raw_bytes = resp.read()
+        charset = resp.headers.get_content_charset() or "utf-8"
+        return raw_bytes.decode(charset, errors="replace")
+
+
+def parse_rss_xml(xml_text: str, feed_name: str, default_category: str, max_items: int) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    root = ET.fromstring(xml_text)
+
+    nodes = root.findall(".//item")
+    is_atom = False
+    if not nodes:
+        nodes = root.findall(".//{http://www.w3.org/2005/Atom}entry")
+        is_atom = True
+
+    for node in nodes[: max_items * 2]:
+        if is_atom:
+            raw_title = (node.findtext("{http://www.w3.org/2005/Atom}title") or "").strip()
+            link_el = node.find("{http://www.w3.org/2005/Atom}link")
+            link = (link_el.attrib.get("href", "") if link_el is not None else "").strip()
+            raw_desc = (
+                node.findtext("{http://www.w3.org/2005/Atom}summary")
+                or node.findtext("{http://www.w3.org/2005/Atom}content")
+                or ""
+            )
+            pub_raw = node.findtext("{http://www.w3.org/2005/Atom}updated") or ""
+            source_name = feed_name
+        else:
+            raw_title = (node.findtext("title") or "").strip()
+            link = (node.findtext("link") or "").strip()
+            raw_desc = node.findtext("description") or ""
+            pub_raw = node.findtext("pubDate") or ""
+            source_el = node.find("source")
+            source_name = source_el.text.strip() if source_el is not None and source_el.text else feed_name
+
+        if not raw_title or not link:
+            continue
+
+        headline, trailing_pub = clean_headline(raw_title)
+        if trailing_pub and source_name == feed_name:
+            source_name = trailing_pub
+        source_name = normalize_publisher(source_name)
+
+        summary = clean_summary(raw_desc, headline, source_name)
+        image_url = extract_image_url(node, raw_desc)
+
+        if is_excluded_source(link, source_name, headline, summary):
+            continue
+
+        town, county = detect_town_and_county(headline, summary)
+        combined = f"{headline} {summary}".lower()
+        if "Google News" not in feed_name:
+            if any(topic in combined for topic in EXCLUDED_TOPICS):
+                continue
+            if not any(kw in combined for kw in SAFETY_KEYWORDS):
+                continue
+            matched_cat = classify_story(combined, "")
+            if not matched_cat:
+                continue
+            ct_markers = (
+                "connecticut",
+                "ctdot",
+                "state police",
+                "troop ",
+                "new england",
+                "hartford",
+                "new haven",
+                "bridgeport",
+            )
+            if town == "Connecticut" and not any(m in combined for m in ct_markers):
+                continue
+            category = matched_cat
+        else:
+            category = classify_story(combined, default_category)
+
+        pub_dt = parse_pub_datetime(pub_raw)
+
+        items.append(
+            {
+                "headline": headline,
+                "url": link,
+                "publisher": source_name,
+                "summary": summary,
+                "imageUrl": image_url,
+                "published_dt": pub_dt,
+                "publishedAt": pub_dt.isoformat(),
+                "publishedDisplay": format_eastern(pub_dt),
+                "town": town,
+                "county": county,
+                "category": category,
+            }
+        )
+        if len(items) >= max_items:
+            break
+
+    return items
+
+
+def normalize_publisher(name: str) -> str:
+    """Normalize station aliases so WFSB/WTNH/NBC CT deduplicate cleanly."""
+    clean = re.sub(r"\s+", " ", (name or "")).strip()
+    low = clean.lower()
+    if "wfsb" in low or "eyewitness news 3" in low:
+        return "WFSB 3"
+    if "wtnh" in low or "news 8" in low:
+        return "WTNH 8"
+    if "nbcconnecticut" in low or "nbc connecticut" in low or "nbc ct" in low:
+        return "NBC CT"
+    if "ct news junkie" in low or "ctnewsjunkie" in low:
+        return "CT News Junkie"
+    if "ct insider" in low or "ctinsider" in low:
+        return "CT Insider"
+    if "ctpost" in low:
+        return "CT Post"
+    if "patch" in low:
+        return "Patch"
+    if "fox 61" in low or "fox61" in low:
+        return "FOX 61"
+    if "news 12" in low or "news12" in low:
+        return "News 12 CT"
+    return clean
+
+
+def extract_image_url(node: ET.Element, raw_desc: str = "") -> str:
+    """Extract a valid article image URL from RSS media tags or description markup."""
+    candidates: list[str] = []
+    for tag in (
+        "{http://search.yahoo.com/mrss/}content",
+        "{http://search.yahoo.com/mrss/}thumbnail",
+        "enclosure",
+    ):
+        for el in node.findall(tag):
+            url = (el.attrib.get("url") or "").strip()
+            media_type = (el.attrib.get("type") or "").lower()
+            if url and (not media_type or media_type.startswith("image/") or tag != "enclosure"):
+                candidates.append(url)
+
+    # Also check nested <media:group>/<media:content>
+    for el in node.findall(".//{http://search.yahoo.com/mrss/}content"):
+        url = (el.attrib.get("url") or "").strip()
+        if url:
+            candidates.append(url)
+
+    if raw_desc:
+        for match in re.findall(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', html.unescape(raw_desc), re.IGNORECASE):
+            candidates.append(match.strip())
+
+    blocked_hosts = ("news.google.com", "googleusercontent.com", "gstatic.com", "ggpht.com", "doubleclick.net")
+    for url in candidates:
+        low = url.lower()
+        if any(host in low for host in blocked_hosts):
+            continue
+        if low.startswith("http://") or low.startswith("https://"):
+            return url
+    return ""
+
+
+def _is_google_redirect(url: str) -> bool:
+    return "news.google.com" in (url or "").lower()
+
+
+def _pick_primary_source(sources: list[dict[str, str]]) -> dict[str, str]:
+    for s in sources:
+        if not _is_google_redirect(s.get("url", "")):
+            return s
+    return sources[0]
+
+
+def cluster_stories(raw_items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Group matching stories across outlets, prefer direct URLs, and sort recency-first."""
+    clusters: list[dict[str, Any]] = []
+    cluster_tokens: list[set[str]] = []
+
+    for item in raw_items:
+        tokens = normalize_tokens(item["headline"])
+        matched_idx = None
+        for idx, existing_tokens in enumerate(cluster_tokens):
+            same_town = (
+                clusters[idx]["town"].lower() == item["town"].lower()
+                or clusters[idx]["town"] == "Connecticut"
+                or item["town"] == "Connecticut"
+            )
+            sim = jaccard_similarity(tokens, existing_tokens)
+            if sim >= 0.42 or (same_town and sim >= 0.30 and len(tokens & existing_tokens) >= 3):
+                matched_idx = idx
+                break
+
+        src_entry = {
+            "publisher": item["publisher"],
+            "title": item["headline"],
+            "url": item["url"],
+        }
+
+        if matched_idx is None:
+            uid = hashlib.sha1(item["headline"].lower().encode("utf-8")).hexdigest()[:10]
+            clusters.append(
+                {
+                    "id": f"ct-{uid}",
+                    "headline": item["headline"],
+                    "summary": item["summary"],
+                    "imageUrl": item["imageUrl"],
+                    "town": item["town"],
+                    "county": item["county"],
+                    "category": item["category"],
+                    "published_dt": item["published_dt"],
+                    "publishedAt": item["publishedAt"],
+                    "publishedDisplay": item["publishedDisplay"],
+                    "primaryUrl": item["url"],
+                    "primaryPublisher": item["publisher"],
+                    "sourceCount": 1,
+                    "sources": [src_entry],
+                }
+            )
+            cluster_tokens.append(tokens)
+        else:
+            c = clusters[matched_idx]
+            pub_key = item["publisher"].lower()
+            existing_by_pub = {s["publisher"].lower(): i for i, s in enumerate(c["sources"])}
+            if pub_key in existing_by_pub:
+                idx_existing = existing_by_pub[pub_key]
+                # Replace Google redirect with direct outlet URL for same station
+                if _is_google_redirect(c["sources"][idx_existing]["url"]) and not _is_google_redirect(item["url"]):
+                    c["sources"][idx_existing] = src_entry
+            else:
+                c["sources"].append(src_entry)
+
+            c["sourceCount"] = len({s["publisher"].lower() for s in c["sources"]})
+
+            primary = _pick_primary_source(c["sources"])
+            c["primaryUrl"] = primary["url"]
+            c["primaryPublisher"] = primary["publisher"]
+
+            if not c["imageUrl"] and item["imageUrl"]:
+                c["imageUrl"] = item["imageUrl"]
+            if c["town"] == "Connecticut" and item["town"] != "Connecticut":
+                c["town"] = item["town"]
+                c["county"] = item["county"]
+            if len(item["summary"]) > len(c["summary"]):
+                c["summary"] = item["summary"]
+            if item["publishedAt"] > c["publishedAt"]:
+                c["publishedAt"] = item["publishedAt"]
+                c["publishedDisplay"] = item["publishedDisplay"]
+                c["published_dt"] = item["published_dt"]
+            cluster_tokens[matched_idx] |= tokens
+
+    # Recency-first with a fair 3-hour boost for multi-source stories
+    clusters.sort(
+        key=lambda x: x["published_dt"] + timedelta(hours=3 if x["sourceCount"] >= 2 else 0),
+        reverse=True,
+    )
+    for c in clusters:
+        c.pop("published_dt", None)
+    return clusters
+
+
+def fetch_youtube_shorts(limit: int = 6) -> list[dict[str, Any]]:
+    """Fetch latest public YouTube Shorts via zero-API-key Atom feed."""
+    xml_text = fetch_url_text(YOUTUBE_FEED_URL, timeout=12)
+    root = ET.fromstring(xml_text)
+    ns = {
+        "a": "http://www.w3.org/2005/Atom",
+        "yt": "http://www.youtube.com/xml/schemas/2015",
+        "m": "http://search.yahoo.com/mrss/",
+    }
+    case_tags = {
+        "CRIME": "CRIME DISPATCH",
+        "TRAFFIC": "HIGHWAY WATCH",
+        "COURT": "COURT DOCKET",
+        "ALERT": "PUBLIC SAFETY",
+    }
+    shorts: list[dict[str, Any]] = []
+
+    for entry in root.findall("a:entry", ns)[:limit]:
+        video_id = (entry.findtext("yt:videoId", "", ns) or "").strip()
+        if not re.fullmatch(r"[A-Za-z0-9_-]{6,20}", video_id):
+            continue
+
+        title = strip_html(entry.findtext("a:title", "", ns) or "")
+        if not title:
+            continue
+
+        pub_raw = entry.findtext("a:published", "", ns) or ""
+        pub_dt = parse_pub_datetime(pub_raw)
+        link_el = entry.find("a:link", ns)
+        href = (
+            link_el.attrib.get("href", "").strip()
+            if link_el is not None
+            else f"https://www.youtube.com/shorts/{video_id}"
+        )
+
+        raw_desc = entry.findtext("m:group/m:description", "", ns) or ""
+        desc = strip_html(raw_desc)
+        # Strip trailing hashtag clusters and sign-off duplication for clean card summaries
+        desc = re.sub(r"(?:Drop your thoughts below\.\s*)?Stay Sharp,\s*Connecticut\.?.*$", "", desc, flags=re.IGNORECASE).strip()
+        desc = re.sub(r"(?:\s+#\w+)+\s*$", "", desc).strip()
+        if len(desc) > 320:
+            cut = desc[:317].rsplit(" ", 1)[0]
+            desc = f"{cut}..."
+
+        town, county = detect_town_and_county(title, desc)
+        category = classify_story(f"{title} {desc}", "CRIME") or "CRIME"
+
+        shorts.append(
+            {
+                "id": f"yt-{video_id}",
+                "youtubeId": video_id,
+                "isShort": "/shorts/" in href,
+                "shortLabel": town,
+                "town": town,
+                "county": county,
+                "category": category,
+                "caseTag": case_tags.get(category, "DISPATCH"),
+                "headline": title,
+                "summary": desc,
+                "publishedAt": pub_dt.isoformat(),
+                "publishedLabel": format_eastern(pub_dt),
+                "image": f"https://i.ytimg.com/vi/{video_id}/oar2.jpg",
+                "fallbackImage": f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg",
+                "links": {
+                    "youtube": href,
+                    "facebook": "https://www.facebook.com/ConnecticutianX",
+                    "instagram": "https://www.instagram.com/connecticutianx/",
+                    "tiktok": "https://www.tiktok.com/@connecticutianx",
+                },
+            }
+        )
+
+    return shorts
+
+
+def main() -> int:
+    raw_items: list[dict[str, Any]] = []
+    errors: list[str] = []
+
+    for feed in CT_FEEDS:
+        try:
+            xml_text = fetch_url_text(feed["url"], timeout=12)
+            parsed = parse_rss_xml(xml_text, feed["name"], feed["default_category"], max_items=18)
+            raw_items.extend(parsed)
+        except Exception as exc:
+            errors.append(f"{feed['name']}: {exc}")
+
+    clustered = cluster_stories(raw_items)[:40]
+
+    if not clustered:
+        print("ERROR: No Connecticut stories fetched; leaving existing data/wire.json untouched.", file=sys.stderr)
+        if errors:
+            print("Feed errors:", "; ".join(errors), file=sys.stderr)
+        return 1
+
+    # Final safety sweep ensuring zero courant.com leaks
+    clean_items: list[dict[str, Any]] = []
+    for item in clustered:
+        item["sources"] = [
+            s for s in item["sources"] if not is_excluded_source(s.get("url", ""), s.get("publisher", ""), s.get("title", ""))
+        ]
+        if not item["sources"] or is_excluded_source(item["primaryUrl"], item["primaryPublisher"], item["headline"], item["summary"]):
+            continue
+        item["sourceCount"] = len({s["publisher"].lower() for s in item["sources"]})
+        clean_items.append(item)
+
+    now_utc = datetime.now(timezone.utc)
+    payload = {
+        "updatedAt": now_utc.isoformat(),
+        "updatedDisplay": format_eastern(now_utc, uppercase=True),
+        "feedsScanned": len(CT_FEEDS),
+        "storyCount": len(clean_items),
+        "multiSourceCount": sum(1 for c in clean_items if c["sourceCount"] >= 2),
+        "items": clean_items,
+    }
+
+    WIRE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    WIRE_FILE.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+    sitemap_file = ROOT_DIR / "sitemap.xml"
+    lastmod_date = now_utc.astimezone(EASTERN_TZ).strftime("%Y-%m-%d")
+    sitemap_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        "  <url>\n"
+        "    <loc>https://connecticutianx.com/</loc>\n"
+        f"    <lastmod>{lastmod_date}</lastmod>\n"
+        "    <changefreq>hourly</changefreq>\n"
+        "    <priority>1.0</priority>\n"
+        "  </url>\n"
+        "  <url>\n"
+        "    <loc>https://connecticutianx.com/advertise.html</loc>\n"
+        f"    <lastmod>{lastmod_date}</lastmod>\n"
+        "    <changefreq>weekly</changefreq>\n"
+        "    <priority>0.7</priority>\n"
+        "  </url>\n"
+        "</urlset>\n"
+    )
+    sitemap_file.write_text(sitemap_xml, encoding="utf-8")
+
+    print(
+        f"Updated {WIRE_FILE} with {len(clean_items)} CT stories "
+        f"({payload['multiSourceCount']} multi-source) from {len(raw_items)} raw feed items."
+    )
+
+    try:
+        shorts = fetch_youtube_shorts(limit=6)
+        if shorts:
+            FEATURED_FILE.parent.mkdir(parents=True, exist_ok=True)
+            FEATURED_FILE.write_text(json.dumps(shorts, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            print(f"Updated {FEATURED_FILE} with {len(shorts)} YouTube Shorts.")
+        else:
+            print("YouTube Shorts warning: 0 entries returned; keeping existing data/featured.json.")
+    except Exception as exc:
+        print(f"YouTube Shorts warning: {exc}")
+
+    if errors:
+        print("Feed warnings:", "; ".join(errors))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

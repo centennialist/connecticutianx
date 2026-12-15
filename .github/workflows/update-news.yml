@@ -1,0 +1,36 @@
+name: Update CT News Wire
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-wire:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch latest CT crime & public safety news
+        run: python3 scripts/fetch_ct_news.py
+
+      - name: Commit updated wire and reels if changed
+        run: |
+          if git diff --quiet data/wire.json data/featured.json sitemap.xml; then
+            echo "No new wire or reel updates to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/wire.json data/featured.json sitemap.xml
+          git commit -m "Update CT News Wire & Reels [skip ci]" || exit 0
+          git push

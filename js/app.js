@@ -1,0 +1,1160 @@
+import { SITE_CONFIG } from './config.js';
+
+const PAGE_SIZE = 12;
+
+const CATEGORY_CLASS = {
+  CRIME: 'cat-crime',
+  TRAFFIC: 'cat-traffic',
+  COURT: 'cat-court',
+  ALERT: 'cat-alert'
+};
+
+const CATEGORY_LABEL = {
+  CRIME: 'CRIME',
+  TRAFFIC: 'TRAFFIC',
+  COURT: 'COURT',
+  ALERT: 'ALERT'
+};
+
+const CATEGORY_PLATES = {
+  TRAFFIC: 'assets/plate-traffic.png',
+  COURT: 'assets/plate-court.png',
+  ALERT: 'assets/plate-alert.png',
+  CRIME: 'assets/plate-crime.png'
+};
+
+const CT_COUNTIES = [
+  'Fairfield County',
+  'New Haven County',
+  'Hartford County',
+  'Middlesex County',
+  'Litchfield County',
+  'New London County',
+  'Tolland County',
+  'Windham County'
+];
+
+const FALLBACK_FEATURED = [
+  {
+    id: 'yt-aRHSqj4dALo',
+    youtubeId: 'aRHSqj4dALo',
+    isShort: true,
+    shortLabel: 'Portland',
+    town: 'Portland',
+    county: 'Middlesex County',
+    category: 'CRIME',
+    caseTag: 'CRIME DISPATCH',
+    headline: 'Misused Registration Stop Turns Up Suspected Fentanyl & Paraphernalia in Portland',
+    summary:
+      'Portland police arrested 35-year-old Katlyn Carrier after officers stopped an unregistered vehicle displaying a misused marker plate.',
+    publishedLabel: 'Dec 14 · 2:35 PM EST',
+    image: 'https://i.ytimg.com/vi/aRHSqj4dALo/oar2.jpg',
+    fallbackImage: 'https://i.ytimg.com/vi/aRHSqj4dALo/hqdefault.jpg',
+    links: SITE_CONFIG.socialLinks
+  }
+];
+
+function escapeHtml(value) {
+  return String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function safeExternalUrl(rawUrl, fallback = 'https://connecticutianx.com') {
+  try {
+    const parsed = new URL(String(rawUrl || '').trim(), window.location.origin);
+    if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
+      return parsed.href;
+    }
+  } catch {
+    // ignore invalid URL
+  }
+  return fallback;
+}
+
+function buildAffiliateUrl(rawUrl) {
+  const cleanUrl = safeExternalUrl(rawUrl);
+  const tag = String(SITE_CONFIG.affiliates?.amazonTag || '').trim();
+  if (!tag) return cleanUrl;
+  try {
+    const parsed = new URL(cleanUrl);
+    if (parsed.hostname.includes('amazon.com') && !parsed.searchParams.has('tag')) {
+      parsed.searchParams.set('tag', tag);
+      return parsed.href;
+    }
+  } catch {
+    // ignore
+  }
+  return cleanUrl;
+}
+
+function getFallbackPlate(category) {
+  return CATEGORY_PLATES[category] || CATEGORY_PLATES.CRIME;
+}
+
+function getStoryImage(item) {
+  const raw = String(item?.imageUrl || '').trim();
+  if (raw.startsWith('http://') || raw.startsWith('https://')) {
+    return raw;
+  }
+  return getFallbackPlate(item?.category);
+}
+
+function isValidEmail(email) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(email || '').trim());
+}
+
+function showFeedback(el, type, message) {
+  if (!el) return;
+  el.className = `form-feedback is-${type}`;
+  el.textContent = message;
+}
+
+function buildHistorianNote(item) {
+  if (!item) {
+    return 'Over two centuries of stagecoaches, turnpikes, and state troopers since 1788 have yet to teach Connecticut drivers patience on a wet road.';
+  }
+  const town = item.town && item.town !== 'Connecticut' ? item.town : 'Hartford';
+  if (item.category === 'TRAFFIC') {
+    return `In 1788, overturning a freight wagon on the post road near ${town} held up the mail until Tuesday. Horsepower changed; driver patience has not.`;
+  }
+  if (item.category === 'ALERT') {
+    return `Town watchmen in ${town} once answered an alarm with leather buckets and hand bells. The sirens are louder now, yet the margin remains thin.`;
+  }
+  if (item.category === 'COURT') {
+    return `Since Connecticut joined the Union in 1788, clever schemes in ${town} still end in the exact same Superior Court ink.`;
+  }
+  return `Between 1788 and tonight, the charges logged in ${town} prove human impulse evolves far slower than the statutes written to curb it.`;
+}
+
+async function fetchJson(path) {
+  try {
+    const resp = await fetch(`${path}?t=${Date.now()}`, { cache: 'no-store' });
+    if (resp.ok) {
+      return await resp.json();
+    }
+  } catch {
+    // Ignore when opened via file://
+  }
+  return null;
+}
+
+async function submitStaticForm(formEl, formName, externalUrl, payload) {
+  const customUrl = String(externalUrl || '').trim();
+  if (customUrl) {
+    try {
+      const resp = await fetch(customUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      return resp.ok;
+    } catch {
+      return false;
+    }
+  }
+
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    const isLocal =
+      window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+    if (!isLocal) {
+      try {
+        const body = new URLSearchParams({ 'form-name': formName, ...payload }).toString();
+        const resp = await fetch(window.location.pathname || '/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body
+        });
+        return resp.ok;
+      } catch {
+        return false;
+      }
+    }
+  }
+  return true;
+}
+
+function initAnalytics() {
+  const cfg = SITE_CONFIG.analytics || {};
+  const cfToken = String(cfg.cloudflareBeaconToken || '').trim();
+  const gaId = String(cfg.ga4MeasurementId || '').trim();
+
+  if (cfToken && !document.querySelector('script[data-cf-beacon]')) {
+    const s = document.createElement('script');
+    s.defer = true;
+    s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    s.setAttribute('data-cf-beacon', JSON.stringify({ token: cfToken }));
+    document.head.appendChild(s);
+  }
+
+  if (gaId && !window.gtag) {
+    const gtagScript = document.createElement('script');
+    gtagScript.async = true;
+    gtagScript.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(gaId)}`;
+    document.head.appendChild(gtagScript);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function gtag() {
+      window.dataLayer.push(arguments);
+    };
+    window.gtag('js', new Date());
+    window.gtag('config', gaId);
+  }
+}
+
+document.addEventListener('DOMContentLoaded', async () => {
+  initAnalytics();
+
+  // 0. Day / Night Theme Toggle
+  const themeToggleBtn = document.getElementById('theme-toggle-btn');
+  const metaThemeColor = document.getElementById('meta-theme-color');
+
+  function syncThemeButton(isDark) {
+    if (themeToggleBtn) {
+      themeToggleBtn.textContent = isDark ? 'DAY MODE' : 'NIGHT MODE';
+      themeToggleBtn.setAttribute('aria-pressed', String(isDark));
+    }
+    if (metaThemeColor) {
+      metaThemeColor.setAttribute('content', isDark ? '#0B1120' : '#F5F7FA');
+    }
+  }
+
+  syncThemeButton(document.documentElement.getAttribute('data-theme') === 'dark');
+
+  themeToggleBtn?.addEventListener('click', () => {
+    const nextDark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    if (nextDark) {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+    }
+    try {
+      localStorage.setItem('ctx-theme', nextDark ? 'dark' : 'light');
+    } catch {
+      // ignore
+    }
+    syncThemeButton(nextDark);
+  });
+
+  // Mobile Menu Drawer (shared across index.html and advertise.html)
+  const mobileToggle = document.getElementById('mobile-menu-toggle');
+  const mobileDrawer = document.getElementById('mobile-drawer');
+
+  function setDrawerOpen(open) {
+    mobileDrawer?.classList.toggle('is-open', open);
+    mobileDrawer?.setAttribute('aria-hidden', String(!open));
+    mobileToggle?.setAttribute('aria-expanded', String(open));
+  }
+
+  mobileToggle?.addEventListener('click', () => {
+    setDrawerOpen(!mobileDrawer.classList.contains('is-open'));
+  });
+
+  document.querySelectorAll('.drawer-link').forEach((link) => {
+    link.addEventListener('click', () => setDrawerOpen(false));
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && mobileDrawer?.classList.contains('is-open')) {
+      setDrawerOpen(false);
+    }
+  });
+
+  // Wire Sponsorship Page Controls if on advertise.html
+  const sponsorPackageSelect = document.getElementById('sponsor-package');
+  const sponsorBusinessInput = document.getElementById('sponsor-business');
+  const sponsorInquirySection = document.getElementById('sponsor-inquiry');
+
+  document.querySelectorAll('.select-tier-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const pkg = btn.dataset.package;
+      if (sponsorPackageSelect && pkg) sponsorPackageSelect.value = pkg;
+      sponsorInquirySection?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      window.setTimeout(() => sponsorBusinessInput?.focus(), 420);
+    });
+  });
+
+  const sponsorForm = document.getElementById('sponsor-inquiry-form');
+  const sponsorFeedback = document.getElementById('sponsor-form-feedback');
+
+  sponsorForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const businessName = document.getElementById('sponsor-business').value.trim();
+    const contactEmail = document.getElementById('sponsor-email').value.trim();
+    const category = document.getElementById('sponsor-category').value;
+    const packageInterest = document.getElementById('sponsor-package').value;
+
+    if (!businessName || !isValidEmail(contactEmail) || !category || !packageInterest) {
+      showFeedback(sponsorFeedback, 'error', 'Please complete all required fields.');
+      return;
+    }
+
+    const ok = await submitStaticForm(sponsorForm, 'sponsor-inquiry', SITE_CONFIG.endpoints.sponsorFormUrl, {
+      businessName,
+      contactEmail,
+      category,
+      packageInterest
+    });
+    if (!ok) {
+      showFeedback(sponsorFeedback, 'error', 'Could not send inquiry. Please try again shortly.');
+      return;
+    }
+    showFeedback(sponsorFeedback, 'success', `Inquiry logged for ${businessName}. We will reply within 1 business day.`);
+    sponsorForm.reset();
+  });
+
+  // Stop here cleanly if this is advertise.html (no #wire-grid)
+  const wireGrid = document.getElementById('wire-grid');
+  if (!wireGrid) {
+    return;
+  }
+
+  // Load live wire & featured reels on index.html
+  const [wirePayload, featuredPayload] = await Promise.all([
+    fetchJson('data/wire.json'),
+    fetchJson('data/featured.json')
+  ]);
+
+  const wireItems = Array.isArray(wirePayload?.items) ? wirePayload.items : [];
+  const featuredReels =
+    Array.isArray(featuredPayload) && featuredPayload.length > 0 ? featuredPayload : FALLBACK_FEATURED;
+
+  const updatedLabel = document.getElementById('wire-updated-label');
+  if (updatedLabel) {
+    updatedLabel.textContent = wirePayload?.updatedDisplay
+      ? `WIRE UPDATED: ${wirePayload.updatedDisplay}`
+      : 'WIRE READY FOR SYNC';
+  }
+
+  const filterTabs = document.querySelectorAll('#wire-filter-tabs .filter-tab');
+  const countySelect = document.getElementById('wire-county-select');
+  const searchInput = document.getElementById('wire-search');
+  const resetBtn = document.getElementById('wire-reset-btn');
+  const showingLabel = document.getElementById('wire-showing-label');
+  const paginationWrap = document.getElementById('wire-pagination');
+  const loadMoreBtn = document.getElementById('wire-load-more-btn');
+  const mapClearBtn = document.getElementById('map-clear-btn');
+  const mapSelectedLabel = document.getElementById('map-selected-label');
+
+  let activeCategory = 'ALL';
+  let activeCounty = 'ALL';
+  let searchQuery = '';
+  let visibleLimit = PAGE_SIZE;
+
+  // 1. Top Wire Status Bar Tags
+  const topWireTagsEl = document.getElementById('top-wire-tags');
+  if (topWireTagsEl) {
+    const tagDefs = [
+      { label: 'I-95', category: 'ALL', search: 'I-95', count: wireItems.filter((i) => /i-95/i.test(`${i.headline} ${i.summary}`)).length },
+      { label: 'I-84', category: 'ALL', search: 'I-84', count: wireItems.filter((i) => /i-84/i.test(`${i.headline} ${i.summary}`)).length },
+      { label: 'ROUTE 15', category: 'ALL', search: 'Merritt', count: wireItems.filter((i) => /merritt|route\s+15/i.test(`${i.headline} ${i.summary}`)).length },
+      { label: 'I-91', category: 'ALL', search: 'I-91', count: wireItems.filter((i) => /i-91/i.test(`${i.headline} ${i.summary}`)).length },
+      { label: 'PUBLIC SAFETY', category: 'CRIME', search: '', count: wireItems.filter((i) => i.category === 'CRIME' || i.category === 'ALERT').length }
+    ];
+
+    topWireTagsEl.innerHTML =
+      '<span class="wire-bar-label">LIVE CT WIRE:</span>' +
+      tagDefs
+        .map(
+          (t) =>
+            `<button type="button" class="wire-status-tag ${t.count > 0 ? 'has-alert' : ''}" data-top-cat="${escapeHtml(
+              t.category
+            )}" data-top-search="${escapeHtml(t.search)}">${escapeHtml(t.label)} (${t.count})</button>`
+        )
+        .join('');
+
+    topWireTagsEl.querySelectorAll('.wire-status-tag').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCategory = btn.dataset.topCat || 'ALL';
+        activeCounty = 'ALL';
+        searchQuery = btn.dataset.topSearch || '';
+        visibleLimit = PAGE_SIZE;
+        syncFilterControls();
+        renderWire();
+        document.getElementById('live-wire')?.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  }
+
+  // 2. Hero Lead Story & 3-Item Breaking Sub-Strip
+  const frontLeadEl = document.getElementById('front-page-lead');
+  const frontSubstripEl = document.getElementById('front-substrip');
+  const leadStory = wireItems[0] || null;
+
+  if (frontLeadEl && leadStory) {
+    const imgUrl = getStoryImage(leadStory);
+    const fallbackUrl = getFallbackPlate(leadStory.category);
+    const catClass = CATEGORY_CLASS[leadStory.category] || 'cat-crime';
+    const multiBadge =
+      leadStory.sourceCount >= 2
+        ? `<span class="multi-source-badge">&#10003; ${leadStory.sourceCount} Sources</span>`
+        : '';
+
+    frontLeadEl.innerHTML = `
+      <div class="lead-photo-wrap">
+        <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(leadStory.headline)}" class="lead-photo-img" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${escapeHtml(
+      fallbackUrl
+    )}';" />
+        <div class="lead-photo-badges">
+          <span class="town-badge">${escapeHtml(leadStory.town)}</span>
+          <span class="cat-badge ${catClass}">${escapeHtml(CATEGORY_LABEL[leadStory.category] || 'DISPATCH')}</span>
+          ${multiBadge}
+        </div>
+      </div>
+      <div class="lead-body">
+        <div class="lead-meta-line">
+          <span>${escapeHtml(leadStory.county || 'Connecticut')}</span>
+          <span>&middot;</span>
+          <span>${escapeHtml(leadStory.publishedDisplay || '')}</span>
+          <span>&middot;</span>
+          <span>${escapeHtml(leadStory.primaryPublisher || 'CT News')}</span>
+        </div>
+        <h1 class="lead-headline">${escapeHtml(leadStory.headline)}</h1>
+        ${leadStory.summary ? `<p class="lead-summary">${escapeHtml(leadStory.summary)}</p>` : ''}
+        <div class="lead-actions">
+          <a href="${escapeHtml(safeExternalUrl(leadStory.primaryUrl))}" target="_blank" rel="noopener noreferrer" class="btn btn-crimson btn-sm">
+            Read Official Source (${escapeHtml(leadStory.primaryPublisher || 'CT')}) &nearr;
+          </a>
+          <button type="button" class="btn btn-outline btn-sm" id="front-lead-open-btn">
+            Full Summary &amp; All Sources &rarr;
+          </button>
+        </div>
+      </div>
+    `;
+    document.getElementById('front-lead-open-btn')?.addEventListener('click', () => openDispatchModal(leadStory));
+  }
+
+  if (frontSubstripEl) {
+    const subItems = wireItems.slice(1, 4);
+    frontSubstripEl.innerHTML = subItems
+      .map((item) => {
+        const catClass = CATEGORY_CLASS[item.category] || 'cat-crime';
+        return `
+          <article class="substrip-card" data-sub-id="${escapeHtml(item.id)}" tabindex="0">
+            <div class="substrip-top">
+              <span class="town-badge">${escapeHtml(item.town)}</span>
+              <span class="cat-badge ${catClass}">${escapeHtml(CATEGORY_LABEL[item.category] || 'WIRE')}</span>
+            </div>
+            <h2 class="substrip-title">${escapeHtml(item.headline)}</h2>
+            <div class="substrip-meta">${escapeHtml(item.primaryPublisher || 'CT')} &middot; ${escapeHtml(
+          item.publishedDisplay || ''
+        )}</div>
+          </article>
+        `;
+      })
+      .join('');
+
+    frontSubstripEl.querySelectorAll('.substrip-card').forEach((card) => {
+      card.addEventListener('click', () => {
+        const found = wireItems.find((i) => i.id === card.dataset.subId);
+        if (found) openDispatchModal(found);
+      });
+    });
+  }
+
+  // 3. Interactive Connecticut 8-County SVG Map
+  const countyShapes = document.querySelectorAll('#ct-county-map .county-shape');
+  CT_COUNTIES.forEach((countyName) => {
+    const count = wireItems.filter((i) => i.county === countyName).length;
+    const textEl = document.querySelector(`[data-map-count="${countyName}"]`);
+    if (textEl) textEl.textContent = String(count);
+    const shapeEl = document.querySelector(`.county-shape[data-county="${countyName}"]`);
+    if (shapeEl && count > 0) shapeEl.classList.add('has-activity');
+  });
+
+  function syncMapHighlight() {
+    countyShapes.forEach((shape) => {
+      shape.classList.toggle('is-selected', shape.dataset.county === activeCounty);
+    });
+    if (mapClearBtn) mapClearBtn.hidden = activeCounty === 'ALL';
+    if (mapSelectedLabel) {
+      mapSelectedLabel.textContent = activeCounty === 'ALL' ? 'Showing All CT' : activeCounty;
+    }
+  }
+
+  countyShapes.forEach((shape) => {
+    shape.addEventListener('click', () => {
+      const chosen = shape.dataset.county;
+      activeCounty = activeCounty === chosen ? 'ALL' : chosen;
+      visibleLimit = PAGE_SIZE;
+      syncFilterControls();
+      renderWire();
+      if (activeCounty !== 'ALL') {
+        document.getElementById('live-wire')?.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+
+  mapClearBtn?.addEventListener('click', () => {
+    activeCounty = 'ALL';
+    visibleLimit = PAGE_SIZE;
+    syncFilterControls();
+    renderWire();
+  });
+
+  document.querySelectorAll('[data-corridor-filter]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activeCategory = 'ALL';
+      activeCounty = 'ALL';
+      searchQuery = btn.dataset.corridorFilter || '';
+      visibleLimit = PAGE_SIZE;
+      syncFilterControls();
+      renderWire();
+      document.getElementById('live-wire')?.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  // 4. Click-to-Play 9:16 Vertical Reels Showcase
+  const reelsGridEl = document.getElementById('reels-strip-grid');
+  const reelsMoreBtn = document.getElementById('reels-toggle-more-btn');
+  let reelsExpanded = false;
+  let activePlayingReelId = null;
+
+  function renderReelsStrip() {
+    if (!reelsGridEl) return;
+    const displayReels = reelsExpanded ? featuredReels.slice(0, 6) : featuredReels.slice(0, 3);
+
+    reelsGridEl.innerHTML = displayReels
+      .map((reel) => {
+        const links = reel.links || SITE_CONFIG.socialLinks;
+        const poster = reel.image || getFallbackPlate(reel.category);
+        const fallback1 = reel.fallbackImage || getFallbackPlate(reel.category);
+        const fallback2 = getFallbackPlate(reel.category);
+        const isPlaying = Boolean(reel.youtubeId && activePlayingReelId === reel.id);
+
+        if (isPlaying) {
+          return `
+            <article class="vertical-reel-card is-playing" data-reel-card="${escapeHtml(reel.id)}">
+              <div class="vertical-reel-player-wrap">
+                <iframe
+                  class="vertical-reel-iframe"
+                  src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(reel.youtubeId)}?autoplay=1&rel=0&playsinline=1&modestbranding=1"
+                  title="${escapeHtml(reel.headline)}"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+                <button
+                  type="button"
+                  class="reel-close-player"
+                  data-stop-reel="${escapeHtml(reel.id)}"
+                  aria-label="Close video player"
+                  title="Close video player"
+                >&times;</button>
+              </div>
+            </article>
+          `;
+        }
+
+        const primaryActionHtml = reel.youtubeId
+          ? `<button type="button" class="btn btn-crimson btn-xs" style="flex:1;" data-play-reel="${escapeHtml(reel.id)}">&#9654; Play Video</button>`
+          : `<a href="${escapeHtml(safeExternalUrl(links.youtube || SITE_CONFIG.socialLinks.youtube))}" target="_blank" rel="noopener noreferrer" class="btn btn-crimson btn-xs" style="flex:1;">Watch on YouTube &nearr;</a>`;
+
+        const centerPlayHtml = reel.youtubeId
+          ? `<button type="button" class="reel-center-play" data-play-reel="${escapeHtml(reel.id)}" aria-label="Play ${escapeHtml(reel.headline)}"><span class="reel-play-triangle" aria-hidden="true">&#9654;</span></button>`
+          : '';
+
+        return `
+          <article class="vertical-reel-card" data-reel-card="${escapeHtml(reel.id)}">
+            <img
+              src="${escapeHtml(poster)}"
+              alt="${escapeHtml(reel.headline)}"
+              class="vertical-reel-bg"
+              referrerpolicy="no-referrer"
+              data-fallback-1="${escapeHtml(fallback1)}"
+              data-fallback-2="${escapeHtml(fallback2)}"
+            />
+            <div class="vertical-reel-scrim" aria-hidden="true"></div>
+            <div class="vertical-reel-top">
+              <span class="reel-badge-pill">${escapeHtml(reel.caseTag || '30S REEL')}</span>
+              <span class="reel-town-pill">${escapeHtml(reel.town || 'CT')}</span>
+            </div>
+            ${centerPlayHtml}
+            <div class="vertical-reel-bottom">
+              ${reel.publishedLabel ? `<div class="reel-date-meta">${escapeHtml(reel.publishedLabel)}</div>` : ''}
+              <h3 class="vertical-reel-title">${escapeHtml(reel.headline)}</h3>
+              <div class="vertical-reel-actions">
+                ${primaryActionHtml}
+                <button type="button" class="btn btn-outline btn-xs reel-brief-btn" data-open-reel="${escapeHtml(reel.id)}">
+                  Summary
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      })
+      .join('');
+
+    // Stepped thumbnail fallback so zero broken images ever appear
+    reelsGridEl.querySelectorAll('.vertical-reel-bg').forEach((img) => {
+      img.addEventListener('error', () => {
+        const step = img.dataset.fallbackStep || '0';
+        if (step === '0' && img.dataset.fallback1 && img.src !== img.dataset.fallback1) {
+          img.dataset.fallbackStep = '1';
+          img.src = img.dataset.fallback1;
+        } else if (step !== '2' && img.dataset.fallback2) {
+          img.dataset.fallbackStep = '2';
+          img.src = img.dataset.fallback2;
+        }
+      });
+    });
+
+    reelsGridEl.querySelectorAll('[data-play-reel]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activePlayingReelId = btn.dataset.playReel || null;
+        renderReelsStrip();
+      });
+    });
+
+    reelsGridEl.querySelectorAll('[data-stop-reel]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activePlayingReelId = null;
+        renderReelsStrip();
+      });
+    });
+
+    reelsGridEl.querySelectorAll('[data-open-reel]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const reel = featuredReels.find((r) => r.id === btn.dataset.openReel);
+        if (reel) openDispatchModal(buildReelModalStory(reel));
+      });
+    });
+
+    if (reelsMoreBtn) {
+      const hasMore = featuredReels.length > 3;
+      reelsMoreBtn.hidden = !hasMore;
+      if (hasMore) {
+        reelsMoreBtn.textContent = reelsExpanded ? 'Show Top 3 Reels' : `Show ${Math.min(3, featuredReels.length - 3)} More Reels`;
+      }
+    }
+  }
+
+  reelsMoreBtn?.addEventListener('click', () => {
+    reelsExpanded = !reelsExpanded;
+    if (!reelsExpanded && !featuredReels.slice(0, 3).some((r) => r.id === activePlayingReelId)) {
+      activePlayingReelId = null;
+    }
+    renderReelsStrip();
+  });
+
+  renderReelsStrip();
+
+  // 5. Live CT News Wire Grid + Synced Filters
+  document.querySelectorAll('[data-count-for]').forEach((badge) => {
+    const key = badge.dataset.countFor;
+    const count =
+      key === 'ALL' ? wireItems.length : wireItems.filter((item) => item.category === key).length;
+    badge.textContent = `(${count})`;
+  });
+
+  function syncFilterControls() {
+    if (countySelect) countySelect.value = activeCounty;
+    if (searchInput) searchInput.value = searchQuery;
+    filterTabs.forEach((t) => {
+      const isMatch = t.dataset.filter === activeCategory;
+      t.classList.toggle('is-active', isMatch);
+      t.setAttribute('aria-selected', String(isMatch));
+    });
+    syncMapHighlight();
+  }
+
+  function getFilteredItems() {
+    const q = searchQuery.trim().toLowerCase();
+    return wireItems.filter((item) => {
+      if (activeCategory !== 'ALL' && item.category !== activeCategory) return false;
+      if (activeCounty !== 'ALL' && item.county !== activeCounty) return false;
+      if (q) {
+        const haystack = `${item.headline} ${item.summary} ${item.town} ${item.county} ${item.primaryPublisher}`.toLowerCase();
+        if (!haystack.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderWire() {
+    const filtered = getFilteredItems();
+    const visible = filtered.slice(0, visibleLimit);
+    const hasCustomFilters = activeCategory !== 'ALL' || activeCounty !== 'ALL' || searchQuery.trim() !== '';
+
+    if (resetBtn) resetBtn.hidden = !hasCustomFilters;
+    if (showingLabel) {
+      showingLabel.textContent = `Showing ${visible.length} of ${filtered.length} dispatches`;
+    }
+
+    if (visible.length === 0) {
+      wireGrid.innerHTML = `
+        <div class="wire-empty-state">
+          <h3>No matching Connecticut dispatches found</h3>
+          <p style="color:var(--ink-muted);margin-top:4px;">Try clearing your town/corridor filter or switching back to All CT.</p>
+        </div>
+      `;
+      if (paginationWrap) paginationWrap.hidden = true;
+      return;
+    }
+
+    wireGrid.innerHTML = visible
+      .map((item, idx) => {
+        const cat = CATEGORY_LABEL[item.category] || 'DISPATCH';
+        const catClass = CATEGORY_CLASS[item.category] || 'cat-crime';
+        const multiBadge =
+          item.sourceCount >= 2 ? `<span class="multi-source-badge">&#10003; ${item.sourceCount} Sources</span>` : '';
+        const imgUrl = getStoryImage(item);
+        const fallbackUrl = getFallbackPlate(item.category);
+
+        const sourceChips = (item.sources || [])
+          .slice(0, 3)
+          .map(
+            (s) =>
+              `<a href="${escapeHtml(safeExternalUrl(s.url))}" target="_blank" rel="noopener noreferrer" class="source-chip" data-stop-card="true">${escapeHtml(
+                s.publisher
+              )} &nearr;</a>`
+          )
+          .join('');
+
+        return `
+          <article class="news-card" data-story-id="${escapeHtml(item.id)}" tabindex="0">
+            <div class="news-card-img-wrap">
+              <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(item.headline)}" class="news-card-img" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${escapeHtml(
+          fallbackUrl
+        )}';" />
+            </div>
+            <div class="news-card-body">
+              <div class="news-card-badges">
+                <span class="town-badge">${escapeHtml(item.town)}</span>
+                <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
+                  ${multiBadge}
+                  <span class="cat-badge ${catClass}">${escapeHtml(cat)}</span>
+                </div>
+              </div>
+              <div class="news-card-meta">
+                <span>${escapeHtml(item.county || 'Connecticut')}</span>
+                <span>${escapeHtml(item.publishedDisplay || '')}</span>
+              </div>
+              <h3 class="news-card-headline">${escapeHtml(item.headline)}</h3>
+              ${item.summary ? `<p class="news-card-summary">${escapeHtml(item.summary)}</p>` : ''}
+              <div class="news-card-sources">${sourceChips}</div>
+            </div>
+            <div class="news-card-footer">
+              <span style="color:var(--ink-muted);font-weight:600;">${escapeHtml(item.primaryPublisher || 'CT News')}</span>
+              <span style="color:var(--crimson);font-weight:700;">Summary &amp; Sources &rarr;</span>
+            </div>
+          </article>
+        `;
+      })
+      .join('');
+
+    if (paginationWrap) {
+      paginationWrap.hidden = visible.length >= filtered.length;
+    }
+
+    wireGrid.querySelectorAll('[data-stop-card]').forEach((link) => {
+      link.addEventListener('click', (e) => e.stopPropagation());
+    });
+
+    wireGrid.querySelectorAll('.news-card').forEach((card) => {
+      card.addEventListener('click', () => {
+        const found = wireItems.find((item) => item.id === card.dataset.storyId);
+        if (found) openDispatchModal(found);
+      });
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          const found = wireItems.find((item) => item.id === card.dataset.storyId);
+          if (found) openDispatchModal(found);
+        }
+      });
+    });
+  }
+
+  filterTabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      activeCategory = tab.dataset.filter || 'ALL';
+      visibleLimit = PAGE_SIZE;
+      syncFilterControls();
+      renderWire();
+    });
+  });
+
+  countySelect?.addEventListener('change', () => {
+    activeCounty = countySelect.value || 'ALL';
+    visibleLimit = PAGE_SIZE;
+    syncFilterControls();
+    renderWire();
+  });
+
+  searchInput?.addEventListener('input', () => {
+    searchQuery = searchInput.value || '';
+    visibleLimit = PAGE_SIZE;
+    renderWire();
+  });
+
+  resetBtn?.addEventListener('click', () => {
+    activeCategory = 'ALL';
+    activeCounty = 'ALL';
+    searchQuery = '';
+    visibleLimit = PAGE_SIZE;
+    syncFilterControls();
+    renderWire();
+  });
+
+  loadMoreBtn?.addEventListener('click', () => {
+    visibleLimit += PAGE_SIZE;
+    renderWire();
+  });
+
+  syncFilterControls();
+  renderWire();
+
+  // 6. Sponsor Banner & Affiliate Safety Gear Cards
+  const sponsorSlotSection = document.getElementById('sponsor-slot');
+  const sponsorBannerCard = document.getElementById('sponsor-banner-card');
+  const sb = SITE_CONFIG.sponsorBanner;
+  if (sponsorSlotSection && sponsorBannerCard) {
+    if (sb?.enabled) {
+      const rawCtaUrl = String(sb.ctaUrl || 'advertise.html').trim();
+      const isExternalCta = /^https?:\/\//i.test(rawCtaUrl);
+      const ctaHref = isExternalCta ? safeExternalUrl(rawCtaUrl, 'advertise.html') : rawCtaUrl;
+      const ctaAttrs = isExternalCta ? 'target="_blank" rel="noopener noreferrer sponsored"' : '';
+      const ctaLabel = sb.ctaLabel || 'View Media Kit & Rates →';
+
+      sponsorBannerCard.innerHTML = `
+        <div>
+          <span class="eyebrow">${escapeHtml(sb.eyebrow)}</span>
+          <h2 class="sponsor-banner-title">${escapeHtml(sb.title)}</h2>
+          <p class="sponsor-banner-copy">${escapeHtml(sb.copy)}</p>
+        </div>
+        <a href="${escapeHtml(ctaHref)}" ${ctaAttrs} class="btn btn-navy" style="flex-shrink:0;">
+          ${escapeHtml(ctaLabel)}
+        </a>
+      `;
+    } else {
+      sponsorSlotSection.hidden = true;
+    }
+  }
+
+  const gearGrid = document.getElementById('gear-grid');
+  const gearDisclosure = document.getElementById('gear-disclosure');
+  if (gearGrid && Array.isArray(SITE_CONFIG.affiliates?.items)) {
+    gearGrid.innerHTML = SITE_CONFIG.affiliates.items
+      .map(
+        (item) => `
+      <article class="gear-card">
+        <div>
+          <span class="eyebrow">${escapeHtml(item.eyebrow)}</span>
+          <h3 class="gear-title">${escapeHtml(item.title)}</h3>
+          <p class="gear-copy">${escapeHtml(item.copy)}</p>
+        </div>
+        <div>
+          <a href="${escapeHtml(buildAffiliateUrl(item.url))}" target="_blank" rel="noopener noreferrer sponsored" class="btn btn-outline btn-sm">
+            ${escapeHtml(item.ctaLabel)}
+          </a>
+        </div>
+      </article>
+    `
+      )
+      .join('');
+  }
+  if (gearDisclosure && SITE_CONFIG.affiliates?.disclosure) {
+    gearDisclosure.textContent = SITE_CONFIG.affiliates.disclosure;
+  }
+
+  // 7. Modals (Story Dossier & Anonymous Tip)
+  const storyModal = document.getElementById('story-modal');
+  const tipModal = document.getElementById('tip-modal');
+  let activeModalStory = null;
+
+  function openModalElement(modalEl) {
+    if (!modalEl) return;
+    const body = modalEl.querySelector('.modal-body');
+    if (body) body.scrollTop = 0;
+    modalEl.classList.add('is-open');
+    modalEl.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-open');
+    modalEl.querySelector('.modal-close-btn')?.focus();
+  }
+
+  function closeModalElement(modalEl) {
+    if (!modalEl) return;
+    modalEl.classList.remove('is-open');
+    modalEl.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
+  }
+
+  function buildReelModalStory(reel) {
+    const links = reel.links || SITE_CONFIG.socialLinks;
+    return {
+      id: reel.id,
+      town: reel.town || 'Connecticut',
+      county: reel.county || 'Featured Reel',
+      category: reel.category || 'CRIME',
+      publishedDisplay: reel.publishedLabel || 'Featured 30s Short',
+      headline: reel.headline,
+      summary: reel.summary || '',
+      voiceoverHook: reel.voiceoverHook || '',
+      primaryPublisher: 'ConnecticutianX (@connecticutianx)',
+      primaryUrl: links.youtube || SITE_CONFIG.socialLinks.youtube,
+      sourceCount: 1,
+      sources: [
+        { publisher: 'YouTube Shorts', title: 'Watch on YouTube', url: links.youtube || SITE_CONFIG.socialLinks.youtube },
+        { publisher: 'Facebook Reels', title: 'Watch on Facebook', url: links.facebook || SITE_CONFIG.socialLinks.facebook },
+        { publisher: 'Instagram Reels', title: 'Watch on Instagram', url: links.instagram || SITE_CONFIG.socialLinks.instagram },
+        { publisher: 'TikTok', title: 'Watch on TikTok', url: links.tiktok || SITE_CONFIG.socialLinks.tiktok }
+      ]
+    };
+  }
+
+  function openDispatchModal(story) {
+    activeModalStory = story;
+    const cat = CATEGORY_LABEL[story.category] || 'DISPATCH';
+    const catClass = CATEGORY_CLASS[story.category] || 'cat-crime';
+
+    document.getElementById('modal-town-badge').textContent = story.town || 'Connecticut';
+    const catBadge = document.getElementById('modal-category-badge');
+    catBadge.className = `cat-badge ${catClass}`;
+    catBadge.textContent = cat;
+
+    const multiBadge = document.getElementById('modal-multi-badge');
+    if (story.sourceCount >= 2) {
+      multiBadge.textContent = `✓ ${story.sourceCount} Sources Verified`;
+      multiBadge.hidden = false;
+    } else {
+      multiBadge.hidden = true;
+    }
+
+    document.getElementById('modal-story-title').textContent = story.headline || '';
+    document.getElementById('modal-county').textContent = story.county || 'Connecticut';
+    document.getElementById('modal-timestamp').textContent = story.publishedDisplay || '';
+    document.getElementById('modal-publisher').textContent = story.primaryPublisher || '';
+
+    const summaryEl = document.getElementById('modal-summary-body');
+    const summaryLabel = document.getElementById('modal-summary-label');
+    const summaryText = String(story.summary || '').trim();
+    if (summaryText) {
+      summaryLabel.hidden = false;
+      summaryEl.innerHTML = summaryText
+        .split(/\n{2,}/)
+        .map((p) => `<p>${escapeHtml(p)}</p>`)
+        .join('');
+    } else {
+      summaryLabel.hidden = true;
+      summaryEl.innerHTML =
+        '<p>Full verified facts are available directly at the official Connecticut source links below.</p>';
+    }
+
+    const noteEl = document.getElementById('modal-historian-note');
+    if (noteEl) {
+      const noteText = story.voiceoverHook || buildHistorianNote(story);
+      noteEl.innerHTML = `<strong style="display:block;font-size:0.74rem;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:4px;color:var(--navy);">ConnecticutianX Note (Commentary)</strong>${escapeHtml(
+        noteText
+      )}`;
+    }
+
+    const sourcesWrap = document.getElementById('modal-sources-wrap');
+    const sourcesList = document.getElementById('modal-sources-list');
+    if (Array.isArray(story.sources) && story.sources.length > 0) {
+      sourcesList.innerHTML = story.sources
+        .map(
+          (src) =>
+            `<li><a href="${escapeHtml(safeExternalUrl(src.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(
+              src.publisher || 'Source'
+            )}: ${escapeHtml(src.title || src.url)} &nearr;</a></li>`
+        )
+        .join('');
+      sourcesWrap.hidden = false;
+    } else {
+      sourcesWrap.hidden = true;
+    }
+
+    const affiliatePick =
+      story.category === 'TRAFFIC'
+        ? SITE_CONFIG.affiliates?.items?.[0]
+        : SITE_CONFIG.affiliates?.items?.[1];
+    const calloutEl = document.getElementById('modal-callout-box');
+    if (calloutEl && affiliatePick) {
+      calloutEl.innerHTML = `
+        <div>
+          <span class="eyebrow" style="margin-bottom:3px;">${escapeHtml(affiliatePick.eyebrow)}</span>
+          <div style="font-size:0.88rem;font-weight:700;color:var(--ink);">${escapeHtml(affiliatePick.title)}</div>
+        </div>
+        <a href="${escapeHtml(buildAffiliateUrl(affiliatePick.url))}" target="_blank" rel="noopener noreferrer sponsored" class="btn btn-outline btn-xs" style="flex-shrink:0;">
+          ${escapeHtml(affiliatePick.ctaLabel)}
+        </a>
+      `;
+    }
+
+    const primaryLinkBtn = document.getElementById('modal-primary-link');
+    primaryLinkBtn.href = safeExternalUrl(story.primaryUrl || story.sources?.[0]?.url);
+
+    const copyBtn = document.getElementById('modal-copy-link-btn');
+    copyBtn.textContent = 'Copy Dispatch Link';
+
+    openModalElement(storyModal);
+  }
+
+  document.getElementById('modal-copy-link-btn')?.addEventListener('click', async () => {
+    const copyBtn = document.getElementById('modal-copy-link-btn');
+    const url = `${window.location.origin}${window.location.pathname}#${activeModalStory?.id || ''}`;
+    try {
+      await navigator.clipboard.writeText(url);
+      copyBtn.textContent = 'Link Copied ✓';
+    } catch {
+      copyBtn.textContent = 'Link Ready ✓';
+    }
+    window.setTimeout(() => {
+      copyBtn.textContent = 'Copy Dispatch Link';
+    }, 2200);
+  });
+
+  document.querySelectorAll('[data-close-modal]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      closeModalElement(document.getElementById(btn.dataset.closeModal));
+    });
+  });
+
+  [storyModal, tipModal].forEach((backdrop) => {
+    backdrop?.addEventListener('click', (e) => {
+      if (e.target === backdrop) closeModalElement(backdrop);
+    });
+  });
+
+  document.getElementById('open-tip-modal-btn')?.addEventListener('click', () => {
+    const tipFeedback = document.getElementById('tip-form-feedback');
+    if (tipFeedback) {
+      tipFeedback.className = 'form-feedback';
+      tipFeedback.textContent = '';
+    }
+    openModalElement(tipModal);
+  });
+
+  // 8. Newsletter & Tip Forms
+  const bannerForm = document.getElementById('banner-newsletter-form');
+  const bannerEmail = document.getElementById('banner-email');
+  const bannerFeedback = document.getElementById('banner-newsletter-feedback');
+
+  bannerForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const email = (bannerEmail?.value || '').trim();
+    if (!isValidEmail(email)) {
+      showFeedback(bannerFeedback, 'error', 'Please enter a valid email address.');
+      bannerEmail?.focus();
+      return;
+    }
+    const ok = await submitStaticForm(bannerForm, 'newsletter-banner', SITE_CONFIG.endpoints.newsletterFormUrl, {
+      email,
+      source: 'banner-newsletter-form'
+    });
+    if (!ok) {
+      showFeedback(bannerFeedback, 'error', 'Could not subscribe right now. Please try again.');
+      return;
+    }
+    showFeedback(bannerFeedback, 'success', `Subscribed (${email}). Watch your inbox Sunday at 7:00 AM EST.`);
+    if (bannerEmail) bannerEmail.value = '';
+  });
+
+  const tipForm = document.getElementById('anonymous-tip-form');
+  const tipFeedback = document.getElementById('tip-form-feedback');
+
+  tipForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const location = document.getElementById('tip-location').value.trim();
+    const details = document.getElementById('tip-details').value.trim();
+    const mediaLink = document.getElementById('tip-media-link')?.value.trim() || '';
+
+    if (!location || !details) {
+      showFeedback(tipFeedback, 'error', 'Please enter town/highway and incident details.');
+      return;
+    }
+
+    const ok = await submitStaticForm(tipForm, 'anonymous-tip', SITE_CONFIG.endpoints.tipFormUrl, {
+      location,
+      details,
+      mediaLink
+    });
+    if (!ok) {
+      showFeedback(tipFeedback, 'error', 'Could not send tip right now. Please retry.');
+      return;
+    }
+    showFeedback(tipFeedback, 'success', `Anonymous dispatch logged for "${location}". Stay Sharp, Connecticut.`);
+    tipForm.reset();
+  });
+
+  // 9. Deep-link + First-Visit Full-Screen Email Gate
+  const hashId = window.location.hash.replace('#', '').trim();
+  const deepLinkedWire = hashId ? wireItems.find((item) => item.id === hashId) : null;
+  const deepLinkedReel = !deepLinkedWire && hashId ? featuredReels.find((r) => r.id === hashId) : null;
+  const deepLinked = deepLinkedWire || (deepLinkedReel ? buildReelModalStory(deepLinkedReel) : null);
+  if (deepLinked) openDispatchModal(deepLinked);
+
+  const welcomeModal = document.getElementById('welcome-modal');
+  const welcomeCloseBtn = document.getElementById('welcome-close-btn');
+  const welcomeSkipBtn = document.getElementById('welcome-skip-btn');
+  const welcomeForm = document.getElementById('welcome-newsletter-form');
+  const welcomeEmailInput = document.getElementById('welcome-email');
+  const welcomeFeedback = document.getElementById('welcome-newsletter-feedback');
+
+  function openWelcomeModal() {
+    if (!welcomeModal) return;
+    welcomeModal.classList.add('is-open');
+    welcomeModal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-open');
+    welcomeCloseBtn?.focus();
+  }
+
+  function dismissWelcomeModal() {
+    if (!welcomeModal) return;
+    welcomeModal.classList.remove('is-open');
+    welcomeModal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
+    try {
+      localStorage.setItem('ctx-welcome-dismissed', '1');
+    } catch {
+      // ignore
+    }
+  }
+
+  welcomeCloseBtn?.addEventListener('click', dismissWelcomeModal);
+  welcomeSkipBtn?.addEventListener('click', dismissWelcomeModal);
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (welcomeModal?.classList.contains('is-open')) dismissWelcomeModal();
+      if (storyModal?.classList.contains('is-open')) closeModalElement(storyModal);
+      if (tipModal?.classList.contains('is-open')) closeModalElement(tipModal);
+    }
+  });
+
+  welcomeForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const email = (welcomeEmailInput?.value || '').trim();
+    if (!isValidEmail(email)) {
+      showFeedback(welcomeFeedback, 'error', 'Please enter a valid email address.');
+      welcomeEmailInput?.focus();
+      return;
+    }
+    const ok = await submitStaticForm(welcomeForm, 'newsletter-welcome', SITE_CONFIG.endpoints.newsletterFormUrl, {
+      email,
+      source: 'welcome-fullscreen'
+    });
+    if (!ok) {
+      showFeedback(welcomeFeedback, 'error', 'Submission failed. Please try again.');
+      return;
+    }
+    showFeedback(welcomeFeedback, 'success', `Subscribed (${email}). Entering ConnecticutianX...`);
+    if (welcomeEmailInput) welcomeEmailInput.value = '';
+    window.setTimeout(dismissWelcomeModal, 1400);
+  });
+
+  const forceWelcome = new URLSearchParams(window.location.search).get('welcome') === '1';
+  let wasDismissed = false;
+  try {
+    wasDismissed = localStorage.getItem('ctx-welcome-dismissed') === '1';
+  } catch {
+    wasDismissed = false;
+  }
+
+  if (!deepLinked && (forceWelcome || !wasDismissed)) {
+    openWelcomeModal();
+  }
+});

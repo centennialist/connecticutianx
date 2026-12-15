@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ConnecticutianX — Connecticut Crime, Highway &amp; Public Safety Newsroom</title>
+  <meta
+    name="description"
+    content="ConnecticutianX (connecticutianx.com) — live Connecticut crime, highway traffic, and Superior Court dispatches across all 169 towns, plus 30-second vertical reels and The Weekly Briefing."
+  />
+  <meta name="theme-color" content="#F5F7FA" id="meta-theme-color" />
+  <link rel="icon" type="image/png" href="assets/crest-emblem.png" />
+  <link rel="canonical" href="https://connecticutianx.com/" />
+
+  <!-- Open Graph & Social Meta -->
+  <meta property="og:site_name" content="ConnecticutianX" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ConnecticutianX — Connecticut Crime, Highway &amp; Public Safety Newsroom" />
+  <meta
+    property="og:description"
+    content="Hourly automated Connecticut crime, I-95/I-84/Route 15 traffic, and Superior Court dispatches by ConnecticutianX."
+  />
+  <meta property="og:url" content="https://connecticutianx.com/" />
+  <meta property="og:image" content="https://connecticutianx.com/assets/conn-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@ConnecticutianX" />
+  <meta name="twitter:title" content="ConnecticutianX — Connecticut Crime, Highway &amp; Public Safety Newsroom" />
+  <meta
+    name="twitter:description"
+    content="Hourly automated Connecticut crime, highway traffic, and court wire by ConnecticutianX."
+  />
+  <meta name="twitter:image" content="https://connecticutianx.com/assets/conn-portrait.jpg" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsMediaOrganization",
+      "name": "ConnecticutianX",
+      "url": "https://connecticutianx.com/",
+      "logo": "https://connecticutianx.com/assets/crest-emblem.png",
+      "image": "https://connecticutianx.com/assets/conn-portrait.jpg",
+      "description": "Hourly automated Connecticut crime, highway traffic, and public safety wire by ConnecticutianX.",
+      "areaServed": { "@type": "State", "name": "Connecticut" },
+      "sameAs": [
+        "https://www.facebook.com/ConnecticutianX",
+        "https://www.instagram.com/connecticutianx/",
+        "https://www.tiktok.com/@connecticutianx",
+        "https://www.youtube.com/@connecticutianx",
+        "https://x.com/ConnecticutianX"
+      ]
+    }
+  </script>
+
+  <!-- Prevent flash on Night Mode reload -->
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('ctx-theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          var meta = document.getElementById('meta-theme-color');
+          if (meta) meta.setAttribute('content', '#0B1120');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Modern Newsroom Fonts: Plus Jakarta Sans, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Live Corridor Wire Strip -->
+  <div class="top-wire-bar" role="region" aria-label="Live Connecticut Highway and Safety Wire">
+    <div class="container top-wire-inner">
+      <div class="wire-top-tags" id="top-wire-tags">
+        <span class="wire-bar-label">LIVE CT WIRE:</span>
+        <button type="button" class="wire-status-tag" data-wire-jump="I-95">I-95</button>
+        <button type="button" class="wire-status-tag" data-wire-jump="I-84">I-84</button>
+        <button type="button" class="wire-status-tag" data-wire-jump="ROUTE 15">ROUTE 15</button>
+        <button type="button" class="wire-status-tag" data-wire-jump="I-91">I-91</button>
+        <button type="button" class="wire-status-tag" data-wire-jump="PUBLIC SAFETY">PUBLIC SAFETY</button>
+      </div>
+      <span class="wire-updated-pill" id="wire-updated-label">WIRE UPDATED: SYNCING...</span>
+    </div>
+  </div>
+
+  <!-- Sticky Modern Newsroom Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="ConnecticutianX Home">
+        <img src="assets/crest-emblem.png" alt="ConnecticutianX Crest" class="brand-crest-img" width="40" height="40" />
+        <span>
+          <span class="brand-wordmark">Connecticutian<span class="brand-x">X</span></span>
+          <span class="brand-sub">Est. 1788 &middot; CT Crime &amp; Safety</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#top" class="is-current">Front Page</a></li>
+          <li><a href="#ct-map-panel">County Map</a></li>
+          <li><a href="#watch-reels">Featured Reels</a></li>
+          <li><a href="#live-wire">Live Wire</a></li>
+          <li><a href="#weekly-briefing">Weekly Briefing</a></li>
+          <li><a href="advertise.html">Advertise</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn btn-outline btn-xs"
+          id="theme-toggle-btn"
+          aria-pressed="false"
+          aria-label="Toggle night mode"
+        >
+          NIGHT MODE
+        </button>
+        <a href="#weekly-briefing" class="btn btn-crimson btn-xs header-cta-btn">Weekly Briefing</a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          MENU
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <ul class="mobile-drawer-links">
+      <li><a href="#top" class="drawer-link">Front Page <span>&rarr;</span></a></li>
+      <li><a href="#ct-map-panel" class="drawer-link">CT County Map <span>&rarr;</span></a></li>
+      <li><a href="#watch-reels" class="drawer-link">Featured Reels <span>&rarr;</span></a></li>
+      <li><a href="#live-wire" class="drawer-link">Live CT Wire <span>&rarr;</span></a></li>
+      <li><a href="#weekly-briefing" class="drawer-link">Weekly Briefing <span>&rarr;</span></a></li>
+      <li><a href="advertise.html" class="drawer-link">Advertise / Media Kit <span>&rarr;</span></a></li>
+    </ul>
+    <a href="#weekly-briefing" class="btn btn-crimson drawer-link">Get the Weekly Briefing Free</a>
+  </div>
+
+  <main>
+    <!-- Asymmetric Hero: Visual Lead Story + Interactive CT County Map -->
+    <section class="hero-section" aria-label="Lead Story and Connecticut Map">
+      <div class="container hero-grid">
+        <!-- Left: Photo-Led Story + 3-Item Breaking Sub-Strip -->
+        <div>
+          <article class="lead-feature-card" id="front-page-lead">
+            <div class="lead-photo-wrap">
+              <img src="assets/plate-crime.png" alt="Connecticut public safety dispatch" class="lead-photo-img" id="lead-hero-img" />
+              <div class="lead-photo-badges">
+                <span class="town-badge">CONNECTICUT</span>
+                <span class="cat-badge cat-crime">LOADING</span>
+              </div>
+            </div>
+            <div class="lead-body">
+              <h1 class="lead-headline">Loading Connecticut’s Latest Verified Dispatch...</h1>
+              <p class="lead-summary">Fetching verified public safety dispatches across all 169 Connecticut towns.</p>
+            </div>
+          </article>
+
+          <div class="front-substrip" id="front-substrip"></div>
+        </div>
+
+        <!-- Right: Interactive 8-County & Highway Connecticut Map -->
+        <aside class="map-panel" id="ct-map-panel" aria-label="Interactive Connecticut County Map">
+          <div>
+            <div class="map-panel-head">
+              <div>
+                <span class="eyebrow">
+                  <span class="live-dot" aria-hidden="true"></span>
+                  Live Interactive Map
+                </span>
+                <h2 class="map-panel-title">Click Any Connecticut County</h2>
+                <p class="map-panel-sub">Filter the wire instantly by county or major highway corridor.</p>
+              </div>
+              <button type="button" class="btn btn-outline btn-xs" id="map-clear-btn" hidden>All CT</button>
+            </div>
+
+            <div class="ct-svg-wrap" style="margin-top:12px;">
+              <svg viewBox="0 0 520 380" class="ct-county-svg" id="ct-county-map" role="img" aria-label="Interactive map of Connecticut's 8 counties">
+                <!-- True US Census Projected Connecticut Counties -->
+                <path class="county-shape" data-county="Litchfield County" d="M 167.6,177.1 L 162.9,177.3 L 165.0,190.7 L 126.0,193.9 L 124.0,200.5 L 128.0,205.5 L 127.4,206.0 L 124.1,205.3 L 123.0,204.3 L 96.7,198.3 L 81.0,142.6 L 80.2,142.4 L 80.0,142.4 L 79.1,142.6 L 78.8,142.5 L 78.5,142.3 L 80.2,112.9 L 81.5,92.1 L 81.5,92.0 L 85.7,20.0 L 131.8,20.8 L 132.2,20.9 L 147.0,21.5 L 147.3,21.5 L 171.8,22.5 L 189.5,23.1 L 200.2,23.3 L 200.2,23.4 L 195.2,46.5 L 229.3,44.4 L 224.8,60.9 L 214.5,97.7 L 198.2,100.3 L 198.3,101.1 L 199.2,106.9 L 199.3,107.6 L 199.3,107.7 L 202.6,127.7 L 206.3,151.0 L 201.3,154.5 L 197.1,155.0 L 197.8,159.1 L 193.6,158.8 L 188.4,161.5 L 167.6,177.1 Z" />
+                <path class="county-shape" data-county="Hartford County" d="M 261.5,170.4 L 215.1,177.4 L 206.3,151.0 L 202.6,127.7 L 199.3,107.7 L 199.3,107.6 L 199.2,106.9 L 198.3,101.1 L 198.2,100.3 L 214.5,97.7 L 224.8,60.9 L 229.3,44.4 L 195.2,46.5 L 200.2,23.4 L 200.2,23.3 L 234.8,23.8 L 234.9,23.8 L 246.9,24.2 L 246.1,36.6 L 256.1,35.2 L 258.0,34.9 L 258.2,33.4 L 260.1,29.2 L 260.3,29.2 L 260.7,24.3 L 270.6,24.2 L 275.0,24.1 L 319.6,24.8 L 319.7,25.1 L 321.9,40.9 L 322.1,42.9 L 323.6,52.6 L 321.1,52.9 L 318.7,53.3 L 318.6,54.1 L 317.7,77.4 L 330.5,117.1 L 343.2,163.0 L 341.6,166.6 L 329.8,168.8 L 311.3,150.0 L 290.6,153.0 L 291.3,150.8 L 270.5,162.2 L 266.4,165.0 L 261.3,166.0 L 261.5,170.4 Z" />
+                <path class="county-shape" data-county="Tolland County" d="M 417.0,26.6 L 417.7,49.0 L 411.8,49.0 L 411.6,48.9 L 405.1,48.9 L 389.5,49.2 L 389.3,88.5 L 402.1,88.6 L 403.9,114.5 L 404.0,114.6 L 384.1,127.1 L 343.2,163.0 L 330.5,117.1 L 317.7,77.4 L 318.6,54.1 L 318.7,53.3 L 321.1,52.9 L 323.6,52.6 L 322.1,42.9 L 321.9,40.9 L 319.7,25.1 L 319.6,24.8 L 346.4,25.2 L 393.9,26.0 L 409.0,26.2 L 409.0,26.2 L 417.0,26.6 Z" />
+                <path class="county-shape" data-county="Windham County" d="M 417.7,49.0 L 417.0,26.6 L 427.1,27.1 L 489.1,28.3 L 489.4,33.3 L 490.0,58.7 L 490.2,66.4 L 490.6,86.6 L 490.6,86.9 L 491.0,97.0 L 491.0,97.5 L 491.7,123.8 L 491.7,123.8 L 491.8,150.8 L 452.2,152.5 L 426.6,146.9 L 416.7,144.7 L 416.2,144.6 L 412.6,143.8 L 404.7,142.7 L 403.7,145.2 L 396.8,139.3 L 384.5,127.5 L 384.1,127.1 L 404.0,114.6 L 403.9,114.5 L 402.1,88.6 L 389.3,88.5 L 389.5,49.2 L 405.1,48.9 L 411.6,48.9 L 411.8,49.0 L 417.7,49.0 Z" />
+                <path class="county-shape" data-county="Fairfield County" d="M 78.5,142.3 L 78.8,142.5 L 79.1,142.6 L 80.0,142.4 L 80.2,142.4 L 81.0,142.6 L 96.7,198.3 L 123.0,204.3 L 124.1,205.3 L 127.4,206.0 L 128.0,205.5 L 152.6,220.9 L 158.0,225.5 L 157.3,228.4 L 158.4,230.1 L 160.8,232.7 L 163.7,232.7 L 167.0,237.8 L 169.7,243.1 L 174.6,249.2 L 180.5,253.3 L 181.5,254.8 L 183.4,255.7 L 183.7,257.0 L 184.2,257.7 L 186.0,259.1 L 205.8,280.4 L 205.5,280.7 L 202.7,284.1 L 201.4,286.5 L 200.5,288.1 L 199.0,289.6 L 198.9,289.8 L 198.7,290.0 L 197.4,290.1 L 197.4,290.0 L 197.4,290.0 L 197.4,289.9 L 197.4,289.8 L 197.4,289.3 L 196.9,289.1 L 196.3,289.0 L 191.4,288.3 L 190.1,288.1 L 189.1,288.7 L 188.1,289.2 L 183.7,292.9 L 183.3,293.3 L 180.4,296.4 L 180.3,296.7 L 180.2,296.7 L 177.3,300.0 L 177.0,300.3 L 177.0,300.3 L 176.4,301.4 L 175.9,304.3 L 176.0,305.1 L 176.3,306.2 L 175.7,307.1 L 171.1,308.4 L 162.9,304.6 L 161.6,304.0 L 161.4,302.6 L 159.7,302.0 L 153.8,304.8 L 147.7,309.7 L 146.0,309.3 L 143.0,314.9 L 139.5,317.7 L 133.7,314.4 L 131.4,315.1 L 127.7,318.1 L 123.2,320.1 L 113.2,322.0 L 108.5,327.3 L 106.6,327.7 L 103.3,331.9 L 98.2,337.2 L 94.6,337.0 L 90.3,338.9 L 88.1,343.8 L 84.3,339.9 L 78.6,342.9 L 78.7,345.8 L 77.3,349.1 L 75.8,350.0 L 75.2,348.3 L 75.5,346.1 L 74.8,345.1 L 74.2,345.1 L 70.4,347.5 L 67.9,349.9 L 66.5,351.8 L 65.9,354.8 L 62.6,355.0 L 62.4,351.9 L 59.8,350.2 L 57.8,350.5 L 48.4,354.6 L 46.5,356.8 L 45.1,360.0 L 45.7,351.5 L 45.5,351.2 L 41.9,345.7 L 39.6,341.9 L 37.9,339.1 L 36.2,336.3 L 28.2,323.1 L 49.3,310.1 L 51.1,309.0 L 55.3,306.4 L 79.2,291.9 L 80.4,291.1 L 86.8,287.3 L 70.5,260.9 L 72.0,238.2 L 72.2,234.9 L 73.7,216.7 L 73.7,216.0 L 73.8,214.4 L 74.1,211.1 L 74.1,210.6 L 74.1,209.9 L 74.1,209.7 L 74.1,209.2 L 74.5,203.3 L 74.5,203.1 L 74.5,202.9 L 74.5,202.6 L 74.5,202.3 L 74.6,202.0 L 75.5,186.9 L 77.5,158.4 L 78.5,142.3 Z" />
+                <path class="county-shape" data-county="New Haven County" d="M 165.0,190.7 L 162.9,177.3 L 167.6,177.1 L 188.4,161.5 L 193.6,158.8 L 197.8,159.1 L 197.1,155.0 L 201.3,154.5 L 206.3,151.0 L 215.1,177.4 L 261.5,170.4 L 263.3,196.3 L 263.6,201.0 L 265.9,200.2 L 263.0,220.1 L 272.0,218.1 L 278.2,216.7 L 279.1,216.7 L 312.8,273.6 L 310.6,275.2 L 310.5,275.3 L 304.9,269.7 L 304.8,269.6 L 304.8,269.6 L 301.9,268.5 L 301.5,268.6 L 301.3,268.7 L 301.1,268.7 L 300.8,268.8 L 300.4,268.9 L 300.1,269.0 L 298.4,269.4 L 296.0,268.9 L 295.5,268.8 L 293.8,268.4 L 293.7,268.4 L 293.6,268.4 L 290.4,269.3 L 288.1,269.9 L 288.0,270.0 L 287.7,270.0 L 285.8,270.2 L 285.0,270.3 L 285.0,270.3 L 284.8,270.2 L 283.0,269.4 L 282.9,269.3 L 281.9,269.6 L 280.8,269.9 L 280.6,270.0 L 280.1,270.5 L 277.6,273.0 L 277.5,274.6 L 277.5,275.0 L 276.5,276.2 L 276.3,276.4 L 276.3,276.5 L 275.6,276.9 L 275.3,277.0 L 275.1,277.0 L 273.6,277.1 L 272.5,277.1 L 272.3,277.1 L 271.9,277.2 L 271.9,277.2 L 271.8,277.2 L 271.5,277.2 L 271.4,277.1 L 270.7,275.7 L 271.3,275.1 L 271.0,274.1 L 268.6,272.5 L 266.2,273.9 L 261.0,270.0 L 260.3,270.0 L 253.4,270.7 L 245.6,274.7 L 245.5,274.1 L 243.7,273.3 L 238.7,273.3 L 238.1,273.6 L 237.2,276.1 L 235.4,276.9 L 230.6,277.8 L 227.3,277.4 L 226.0,276.7 L 225.1,276.3 L 224.9,276.0 L 225.4,274.5 L 225.5,274.5 L 227.4,273.4 L 227.4,273.4 L 227.6,272.3 L 227.0,271.0 L 225.4,267.5 L 224.3,265.0 L 224.2,264.9 L 222.2,265.2 L 222.1,265.2 L 221.4,265.8 L 221.2,268.5 L 221.2,268.8 L 221.2,269.4 L 218.5,271.9 L 218.2,272.2 L 217.6,272.7 L 212.5,274.5 L 211.9,274.7 L 211.5,274.8 L 211.3,274.9 L 206.1,280.1 L 205.8,280.4 L 186.0,259.1 L 184.2,257.7 L 183.7,257.0 L 183.4,255.7 L 181.5,254.8 L 180.5,253.3 L 174.6,249.2 L 169.7,243.1 L 167.0,237.8 L 163.7,232.7 L 160.8,232.7 L 158.4,230.1 L 157.3,228.4 L 158.0,225.5 L 152.6,220.9 L 128.0,205.5 L 124.0,200.5 L 126.0,193.9 L 165.0,190.7 Z" />
+                <path class="county-shape" data-county="Middlesex County" d="M 364.2,189.8 L 368.3,215.9 L 337.7,219.8 L 359.8,265.8 L 358.0,266.6 L 358.2,269.1 L 349.0,271.6 L 346.1,266.4 L 344.3,266.3 L 333.3,266.2 L 328.4,269.0 L 325.3,268.7 L 321.9,270.3 L 320.3,272.2 L 317.4,271.8 L 316.7,270.4 L 314.8,270.8 L 313.9,271.4 L 313.1,273.4 L 312.8,273.6 L 279.1,216.7 L 278.2,216.7 L 272.0,218.1 L 263.0,220.1 L 265.9,200.2 L 263.6,201.0 L 263.3,196.3 L 261.5,170.4 L 261.3,166.0 L 266.4,165.0 L 270.5,162.2 L 291.3,150.8 L 290.6,153.0 L 311.3,150.0 L 329.8,168.8 L 338.4,187.7 L 364.2,189.8 Z" />
+                <path class="county-shape" data-county="New London County" d="M 403.7,145.2 L 404.7,142.7 L 412.6,143.8 L 416.2,144.6 L 416.7,144.7 L 426.6,146.9 L 452.2,152.5 L 491.8,150.8 L 491.8,164.6 L 491.8,164.6 L 489.8,222.1 L 489.8,222.2 L 484.9,221.2 L 479.8,223.6 L 479.1,224.4 L 478.9,225.6 L 479.2,229.0 L 481.3,232.4 L 481.7,236.8 L 481.8,245.2 L 481.5,246.3 L 479.7,248.4 L 475.0,252.3 L 472.9,249.6 L 468.6,247.8 L 461.3,249.2 L 460.0,248.4 L 459.8,248.2 L 456.7,247.3 L 454.4,247.4 L 451.8,249.9 L 448.4,251.6 L 446.3,249.9 L 445.7,249.9 L 444.3,252.9 L 436.2,254.1 L 421.2,253.2 L 418.8,254.9 L 417.5,257.2 L 414.7,259.7 L 409.3,259.6 L 402.8,256.2 L 399.8,253.8 L 398.9,252.3 L 397.4,251.8 L 395.7,252.0 L 393.2,254.4 L 392.9,255.2 L 392.6,259.7 L 390.5,262.2 L 387.5,259.7 L 385.1,259.3 L 382.1,259.6 L 381.2,259.9 L 381.5,261.2 L 381.3,262.6 L 378.9,264.9 L 365.4,266.5 L 363.1,266.3 L 361.6,264.9 L 359.8,265.8 L 337.7,219.8 L 368.3,215.9 L 364.2,189.8 L 338.4,187.7 L 329.8,168.8 L 341.6,166.6 L 343.2,163.0 L 384.1,127.1 L 384.5,127.5 L 396.8,139.3 L 403.7,145.2 Z" />
+
+                <!-- County Labels + Live Story Counts -->
+                <text class="county-label" x="142" y="106">LITCHFIELD</text>
+                <text class="county-count" x="142" y="122" data-map-count="Litchfield County">0</text>
+
+                <text class="county-label" x="266" y="96">HARTFORD</text>
+                <text class="county-count" x="266" y="112" data-map-count="Hartford County">0</text>
+
+                <text class="county-label" x="364" y="76">TOLLAND</text>
+                <text class="county-count" x="364" y="92" data-map-count="Tolland County">0</text>
+
+                <text class="county-label" x="442" y="90">WINDHAM</text>
+                <text class="county-count" x="442" y="106" data-map-count="Windham County">0</text>
+
+                <text class="county-label" x="114" y="264">FAIRFIELD</text>
+                <text class="county-count" x="114" y="280" data-map-count="Fairfield County">0</text>
+
+                <text class="county-label" x="218" y="220">NEW HAVEN</text>
+                <text class="county-count" x="218" y="236" data-map-count="New Haven County">0</text>
+
+                <text class="county-label" x="315" y="204">MIDDLESEX</text>
+                <text class="county-count" x="315" y="220" data-map-count="Middlesex County">0</text>
+
+                <text class="county-label" x="424" y="198">NEW LONDON</text>
+                <text class="county-count" x="424" y="214" data-map-count="New London County">0</text>
+              </svg>
+            </div>
+          </div>
+
+          <div>
+            <div class="map-legend-row" style="margin-bottom:8px;">
+              <span>HIGHWAY CORRIDORS (CLICK TO FILTER):</span>
+              <span id="map-selected-label">Showing All CT</span>
+            </div>
+            <div class="map-corridor-chips">
+              <button type="button" class="map-chip" data-corridor-filter="I-95">I-95</button>
+              <button type="button" class="map-chip" data-corridor-filter="I-84">I-84</button>
+              <button type="button" class="map-chip" data-corridor-filter="Merritt">Route 15 / Merritt</button>
+              <button type="button" class="map-chip" data-corridor-filter="I-91">I-91</button>
+              <button type="button" class="map-chip" data-corridor-filter="Route 8">Route 8</button>
+              <button type="button" class="map-chip" data-corridor-filter="Route 25">Route 25</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Full-Color ConnecticutianX Host Showcase + 3-Card 9:16 Vertical Reels Strip -->
+    <section class="conn-reels-band" id="watch-reels" aria-label="ConnecticutianX and Featured Vertical Reels">
+      <div class="container conn-reels-layout">
+        <div class="conn-profile-card">
+          <div class="conn-profile-top">
+            <img
+              src="assets/conn-portrait.jpg"
+              alt="The Connecticutian holding the Connecticut state flag before a stone arch"
+              class="conn-portrait-framed"
+            />
+            <div>
+              <span class="cat-badge" style="background:rgba(220,38,38,0.22);color:#FCA5A5;margin-bottom:6px;">VOICEOVER DISPATCHES</span>
+              <h2 class="conn-band-title">Connecticutian<span style="color:#FCA5A5;">X</span></h2>
+              <div class="conn-band-sub">On Watch Since 1788 &middot; Playable Shorts Synced Hourly</div>
+            </div>
+          </div>
+
+          <p class="conn-band-bio">
+            Dry-witted, matter-of-fact 30-second vertical crime, court, and highway briefings across all 169 Connecticut towns — narrated straight from police releases and Superior Court dockets. <strong>Stay Sharp, Connecticut.</strong>
+          </p>
+
+          <div class="conn-social-row">
+            <a href="https://www.facebook.com/ConnecticutianX" target="_blank" rel="noopener noreferrer" class="conn-social-pill">Facebook &nearr;</a>
+            <a href="https://www.instagram.com/connecticutianx/" target="_blank" rel="noopener noreferrer" class="conn-social-pill">Instagram &nearr;</a>
+            <a href="https://www.tiktok.com/@connecticutianx" target="_blank" rel="noopener noreferrer" class="conn-social-pill">TikTok &nearr;</a>
+            <a href="https://www.youtube.com/@connecticutianx" target="_blank" rel="noopener noreferrer" class="conn-social-pill">YouTube &nearr;</a>
+          </div>
+        </div>
+
+        <div class="conn-reels-right">
+          <div class="reels-strip-grid" id="reels-strip-grid"></div>
+          <div class="reels-strip-footer">
+            <button type="button" class="btn btn-outline btn-xs reels-more-btn" id="reels-toggle-more-btn" hidden>
+              Show 3 More Reels
+            </button>
+            <a
+              href="https://www.youtube.com/@connecticutianx/shorts"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline btn-xs reels-yt-all-btn"
+            >
+              Watch All on YouTube &nearr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Live CT News Wire -->
+    <section class="wire-section" id="live-wire" aria-labelledby="wire-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">
+              <span class="live-dot" aria-hidden="true"></span>
+              Hourly Automated Dispatch Wire
+            </span>
+            <h2 class="section-title" id="wire-heading">Live Connecticut Crime, Traffic &amp; Court Wire</h2>
+            <p class="section-subtitle">
+              Real-time dispatches from WFSB 3, WTNH 8, NBC CT, CT News Junkie, and municipal police &amp; court feeds. Sorted freshest-first with direct outlet links.
+            </p>
+          </div>
+          <span class="font-mono" style="font-size:0.75rem;color:var(--ink-muted);" id="wire-showing-label">Loading dispatches...</span>
+        </div>
+
+        <div class="wire-toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter dispatches by category" id="wire-filter-tabs">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="ALL">
+              All CT <span data-count-for="ALL">(0)</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="CRIME">
+              Crime &amp; Arrests <span data-count-for="CRIME">(0)</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="TRAFFIC">
+              Traffic &amp; Highways <span data-count-for="TRAFFIC">(0)</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="COURT">
+              Court &amp; Docket <span data-count-for="COURT">(0)</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="ALERT">
+              Public Alerts <span data-count-for="ALERT">(0)</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="wire-controls-row">
+          <div>
+            <label for="wire-search" class="sr-only">Search town, highway, or keyword</label>
+            <input
+              type="search"
+              id="wire-search"
+              class="input-field"
+              placeholder="Search Connecticut town, I-95, I-84, Route 15, or keyword..."
+            />
+          </div>
+
+          <div>
+            <label for="wire-county-select" class="sr-only">Filter by Connecticut County</label>
+            <select id="wire-county-select" class="input-field">
+              <option value="ALL">All CT Counties &amp; Highways</option>
+              <option value="Fairfield County">Fairfield County</option>
+              <option value="New Haven County">New Haven County</option>
+              <option value="Hartford County">Hartford County</option>
+              <option value="Middlesex County">Middlesex County</option>
+              <option value="Litchfield County">Litchfield County</option>
+              <option value="New London County">New London County</option>
+              <option value="Tolland County">Tolland County</option>
+              <option value="Windham County">Windham County</option>
+              <option value="Statewide / Highway">Statewide / Highways</option>
+            </select>
+          </div>
+
+          <button type="button" class="btn btn-outline btn-sm" id="wire-reset-btn" hidden>
+            Reset Filters
+          </button>
+        </div>
+
+        <!-- Photo Feature Cards + Rapid-Scan Wire Grid -->
+        <div class="wire-grid" id="wire-grid" aria-live="polite"></div>
+
+        <div class="wire-pagination" id="wire-pagination" hidden>
+          <button type="button" class="btn btn-outline" id="wire-load-more-btn">
+            Load More Dispatches
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Weekly Briefing Newsletter Section -->
+    <section class="briefing-section" id="weekly-briefing" aria-labelledby="briefing-heading">
+      <div class="container">
+        <div class="briefing-card">
+          <div class="briefing-grid">
+            <div>
+              <span class="eyebrow">Delivered Weekly &middot; Sundays 7:00 AM EST &middot; Free</span>
+              <h2 class="briefing-title" id="briefing-heading">
+                The Weekly Briefing: CT Crime, Highway &amp; Court Roundup
+              </h2>
+              <p class="briefing-copy">
+                Get Connecticut’s biggest arrests, highway corridors, and Superior Court docket updates delivered straight to your inbox every Sunday morning.
+              </p>
+              <ul class="briefing-perks">
+                <li><strong>&#10003; Town-by-Town Highlights:</strong> Key arrests &amp; investigations across all 8 counties.</li>
+                <li><strong>&#10003; Court Docket Follow-Ups:</strong> Arraignments, bonds, and sentencings after the headline.</li>
+                <li><strong>&#10003; Commuter Alerts:</strong> Weekly traffic &amp; public safety warnings for I-95, I-84 &amp; Route 15.</li>
+              </ul>
+            </div>
+
+            <div class="briefing-form-box">
+              <h3 style="font-family:var(--font-display);font-size:1.18rem;font-weight:800;margin-bottom:6px;">
+                Subscribe to The Weekly Briefing
+              </h3>
+              <p style="font-size:0.85rem;color:var(--ink-muted);margin-bottom:12px;">
+                100% free. Zero spam. Unsubscribe anytime.
+              </p>
+              <form
+                class="briefing-form-stack"
+                id="banner-newsletter-form"
+                name="newsletter-banner"
+                method="POST"
+                data-netlify="true"
+                netlify-honeypot="bot-field"
+                novalidate
+              >
+                <input type="hidden" name="form-name" value="newsletter-banner" />
+                <input type="hidden" name="source" value="banner-newsletter-form" />
+                <input type="hidden" name="bot-field" />
+                <label for="banner-email" class="sr-only">Your email address</label>
+                <input
+                  type="email"
+                  id="banner-email"
+                  name="email"
+                  class="input-field"
+                  placeholder="you@connecticut.com"
+                  autocomplete="email"
+                  required
+                />
+                <button type="submit" class="btn btn-crimson">Subscribe Free &rarr;</button>
+              </form>
+              <div class="form-feedback" id="banner-newsletter-feedback" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Single Clean Sponsor Banner (Full Rate Card on advertise.html) -->
+    <section class="sponsor-slot-section" id="sponsor-slot" aria-label="Presenting Sponsor">
+      <div class="container">
+        <div class="sponsor-banner" id="sponsor-banner-card"></div>
+      </div>
+    </section>
+
+    <!-- Commuter & Home Safety Gear (Affiliate Picks) -->
+    <section class="gear-section" id="safety-gear" aria-labelledby="gear-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Reader Safety Essentials</span>
+            <h2 class="section-title" id="gear-heading">Commuter &amp; Home Security Gear Picks</h2>
+          </div>
+        </div>
+        <div class="gear-grid" id="gear-grid"></div>
+        <p class="gear-disclosure" id="gear-disclosure"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Newsroom Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="tip-cta-bar">
+        <div>
+          <span class="eyebrow" style="color:#FCA5A5;">24/7 Newsroom Tip Line</span>
+          <h2 class="tip-cta-title">Witnessed a Highway Incident or Have Dashcam Video?</h2>
+          <p class="tip-cta-sub">
+            Send a confidential tip straight to ConnecticutianX — no name or email required. Dial 911 first for active emergencies.
+          </p>
+        </div>
+        <button type="button" class="btn btn-crimson" id="open-tip-modal-btn">
+          Submit Anonymous Tip &rarr;
+        </button>
+      </div>
+
+      <div class="footer-main">
+        <a href="#top" class="brand-lockup" aria-label="ConnecticutianX Top">
+          <img src="assets/crest-emblem.png" alt="ConnecticutianX Crest" class="brand-crest-img" width="38" height="38" />
+          <span>
+            <span class="brand-wordmark" style="color:#FFFFFF;">Connecticutian<span class="brand-x">X</span></span>
+            <span class="brand-sub" style="color:#94A3B8;">Est. 1788 &middot; connecticutianx.com</span>
+          </span>
+        </a>
+
+        <div class="conn-social-row" aria-label="Footer Links">
+          <a href="advertise.html" class="conn-social-pill">Advertise / Media Kit</a>
+          <a href="https://www.facebook.com/ConnecticutianX" target="_blank" rel="noopener noreferrer" class="conn-social-pill">Facebook</a>
+          <a href="https://www.instagram.com/connecticutianx/" target="_blank" rel="noopener noreferrer" class="conn-social-pill">Instagram</a>
+          <a href="https://www.tiktok.com/@connecticutianx" target="_blank" rel="noopener noreferrer" class="conn-social-pill">TikTok</a>
+          <a href="https://www.youtube.com/@connecticutianx" target="_blank" rel="noopener noreferrer" class="conn-social-pill">YouTube</a>
+          <a href="https://x.com/ConnecticutianX" target="_blank" rel="noopener noreferrer" class="conn-social-pill">X</a>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <p class="legal-disclaimer">
+          <strong>Public Safety Reporting Disclaimer:</strong> Dispatches indexed on ConnecticutianX (connecticutianx.com) originate from verified Connecticut news outlets, municipal police logs, Connecticut State Police releases, and public Judicial Branch records. An arrest or criminal charge represents an accusation only; all individuals are presumed innocent until proven guilty in a court of law.
+        </p>
+        <div class="copyright-row">
+          <span>&copy; 2026 ConnecticutianX Media. All rights reserved.</span>
+          <span>STAY SHARP, CONNECTICUT. &middot; EST. 1788</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dispatch Summary & Sources Modal -->
+  <div class="modal-backdrop" id="story-modal" role="dialog" aria-modal="true" aria-labelledby="modal-story-title" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-dispatch">
+      <div class="modal-header">
+        <div class="modal-header-tags">
+          <span class="town-badge" id="modal-town-badge">CONNECTICUT</span>
+          <span class="cat-badge cat-crime" id="modal-category-badge">CRIME</span>
+          <span class="multi-source-badge" id="modal-multi-badge" hidden></span>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="story-modal" aria-label="Close dispatch">
+          CLOSE &times;
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <h2 class="modal-headline" id="modal-story-title"></h2>
+        <div class="modal-submeta">
+          <span id="modal-county"></span>
+          <span>&middot;</span>
+          <span id="modal-timestamp"></span>
+          <span>&middot;</span>
+          <span id="modal-publisher"></span>
+        </div>
+
+        <div class="modal-section-label" id="modal-summary-label">Verified Fact Summary</div>
+        <div class="modal-paragraphs" id="modal-summary-body"></div>
+
+        <div class="modal-note-box" id="modal-historian-note"></div>
+
+        <div class="modal-sources-wrap" id="modal-sources-wrap" hidden>
+          <div class="modal-section-label" style="margin-bottom:4px;">Verified Connecticut Sources</div>
+          <ul class="modal-sources-list" id="modal-sources-list"></ul>
+        </div>
+
+        <div class="modal-callout-box" id="modal-callout-box"></div>
+
+        <div class="modal-action-bar">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-navy btn-sm" id="modal-primary-link">
+            Read Official Source &nearr;
+          </a>
+          <button type="button" class="btn btn-outline btn-sm" id="modal-copy-link-btn">
+            Copy Dispatch Link
+          </button>
+        </div>
+
+        <p class="modal-disclaimer">
+          All arrests and charges represent accusations only. Individuals are presumed innocent until proven guilty in a court of law.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Anonymous Tip Modal -->
+  <div class="modal-backdrop" id="tip-modal" role="dialog" aria-modal="true" aria-labelledby="tip-modal-title" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-sm">
+      <div class="modal-header">
+        <div class="modal-header-tags">
+          <span class="cat-badge cat-crime">ANONYMOUS TIP LINE</span>
+          <span class="font-mono" style="font-size:0.7rem;color:var(--ink-muted);">NO ACCOUNT REQUIRED</span>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="tip-modal" aria-label="Close tip modal">
+          CLOSE &times;
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <h2 class="modal-headline" id="tip-modal-title" style="font-size:1.38rem;">Submit a CT Dispatch Tip or Dashcam Clip</h2>
+        <p style="font-size:0.9rem;color:var(--ink-muted);margin-bottom:16px;">
+          Your tip goes straight to ConnecticutianX. Omit your name unless you wish to be credited. For active emergencies, dial 911 first.
+        </p>
+
+        <form
+          class="briefing-form-stack"
+          id="anonymous-tip-form"
+          name="anonymous-tip"
+          method="POST"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+          novalidate
+        >
+          <input type="hidden" name="form-name" value="anonymous-tip" />
+          <input type="hidden" name="bot-field" />
+
+          <div class="form-group">
+            <label class="form-label" for="tip-location">Town / Highway / Exit <span class="req">*</span></label>
+            <input type="text" id="tip-location" name="location" class="input-field" placeholder="e.g., I-91 North near Exit 24, Rocky Hill" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="tip-details">What happened? <span class="req">*</span></label>
+            <textarea id="tip-details" name="details" class="input-field" placeholder="Include time, visible agencies, and factual details..." required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="tip-media-link">Dashcam / Video Link (Optional)</label>
+            <input type="url" id="tip-media-link" name="mediaLink" class="input-field" placeholder="https://..." />
+          </div>
+
+          <button type="submit" class="btn btn-crimson">Send Anonymous Dispatch</button>
+          <div class="form-feedback" id="tip-form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- First-Visit Full-Screen Email Dispatch Gate -->
+  <div
+    class="welcome-overlay"
+    id="welcome-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="welcome-heading"
+    aria-hidden="true"
+  >
+    <button
+      type="button"
+      class="welcome-close-btn"
+      id="welcome-close-btn"
+      aria-label="Close signup and enter site"
+      title="Close (&times;)"
+    >
+      &times;
+    </button>
+
+    <div class="welcome-panel">
+      <div class="welcome-kicker">EST. 1788 &middot; ALL 169 TOWNS &middot; FREE WEEKLY EDITION</div>
+
+      <div class="welcome-brand">
+        Connecticutian<span class="brand-x">X</span>
+      </div>
+
+      <div class="welcome-portrait-wrap">
+        <img
+          src="assets/conn-portrait.jpg"
+          alt="The Connecticutian holding the Connecticut state flag for ConnecticutianX"
+          class="welcome-portrait-img"
+        />
+      </div>
+
+      <h2 class="welcome-heading" id="welcome-heading">
+        Get Connecticut’s Weekly Crime, Highway &amp; Court Dispatch
+      </h2>
+
+      <p class="welcome-copy">
+        Delivered every Sunday at 7:00 AM with Connecticut’s top municipal police logs, I-95 / I-84 / Route 15 traffic alerts, and Superior Court docket updates — zero paywalls.
+      </p>
+
+      <form
+        class="welcome-form"
+        id="welcome-newsletter-form"
+        name="newsletter-welcome"
+        method="POST"
+        data-netlify="true"
+        netlify-honeypot="bot-field"
+        novalidate
+      >
+        <input type="hidden" name="form-name" value="newsletter-welcome" />
+        <input type="hidden" name="source" value="welcome-fullscreen" />
+        <input type="hidden" name="bot-field" />
+
+        <div class="welcome-form-row">
+          <label for="welcome-email" class="sr-only">Email address</label>
+          <input
+            type="email"
+            id="welcome-email"
+            name="email"
+            class="input-field"
+            placeholder="Enter your email address"
+            autocomplete="email"
+            required
+          />
+          <button type="submit" class="btn btn-crimson">Subscribe Free &rarr;</button>
+        </div>
+        <div class="form-feedback" id="welcome-newsletter-feedback" role="status" aria-live="polite"></div>
+      </form>
+
+      <p class="welcome-footnote">100% FREE &middot; NO SPAM &middot; UNSUBSCRIBE ANYTIME</p>
+
+      <button type="button" class="welcome-skip-btn" id="welcome-skip-btn">
+        No thanks, continue to ConnecticutianX &rarr;
+      </button>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
