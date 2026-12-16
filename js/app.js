@@ -138,16 +138,33 @@ function buildHistorianNote(item) {
   return `Between 1788 and tonight, the charges logged in ${town} prove human impulse evolves far slower than the statutes written to curb it.`;
 }
 
-async function fetchJson(path) {
+async function fetchWithTimeout(url, timeoutMs = 4500) {
+  const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+  const timer = controller ? window.setTimeout(() => controller.abort(), timeoutMs) : null;
   try {
-    const resp = await fetch(`${path}?t=${Date.now()}`, { cache: 'no-store' });
+    const resp = await fetch(url, {
+      cache: 'no-store',
+      signal: controller ? controller.signal : undefined
+    });
     if (resp.ok) {
       return await resp.json();
     }
   } catch {
-    // Ignore when opened via file://
+    // Fall through to fallback source
+  } finally {
+    if (timer) window.clearTimeout(timer);
   }
   return null;
+}
+
+async function fetchJson(path) {
+  const stamp = Date.now();
+  const remoteBase = String(SITE_CONFIG.liveDataBaseUrl || '').replace(/\/+$/, '');
+  if (remoteBase) {
+    const liveData = await fetchWithTimeout(`${remoteBase}/${path}?t=${stamp}`, 4500);
+    if (liveData) return liveData;
+  }
+  return await fetchWithTimeout(`${path}?t=${stamp}`, 5000);
 }
 
 async function submitStaticForm(formEl, formName, externalUrl, payload) {
