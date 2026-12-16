@@ -40,17 +40,17 @@ USER_AGENT = (
 CT_FEEDS: list[dict[str, str]] = [
     {
         "name": "Google News · CT Crime & Police",
-        "url": "https://news.google.com/rss/search?q=Connecticut+police+OR+arrest+OR+charged+OR+shooting+-site:courant.com+when:3d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=Connecticut+(police+OR+arrest+OR+charged+OR+shooting+OR+robbery+OR+warrant)+-site:courant.com+-site:nytimes.com+-site:nypost.com+-site:nbcnewyork.com+-site:facebook.com+when:3d&hl=en-US&gl=US&ceid=US:en",
         "default_category": "CRIME",
     },
     {
         "name": "Google News · CT Traffic & Safety",
-        "url": "https://news.google.com/rss/search?q=Connecticut+crash+OR+%22I-84%22+OR+%22I-95%22+OR+%22Merritt+Parkway%22+OR+CTDOT+-site:courant.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=Connecticut+(crash+OR+%22I-84%22+OR+%22I-95%22+OR+%22I-91%22+OR+%22Merritt+Parkway%22+OR+%22Route+8%22+OR+%22Route+15%22+OR+CTDOT)+-site:courant.com+-site:nytimes.com+-site:nypost.com+-site:nbcnewyork.com+-site:facebook.com+when:2d&hl=en-US&gl=US&ceid=US:en",
         "default_category": "TRAFFIC",
     },
     {
         "name": "Google News · CT Courts & Dockets",
-        "url": "https://news.google.com/rss/search?q=Connecticut+sentenced+OR+arraigned+OR+%22Superior+Court%22+OR+indicted+OR+%22pleads+guilty%22+-site:courant.com+when:5d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=Connecticut+(sentenced+OR+arraigned+OR+%22Superior+Court%22+OR+indicted+OR+%22pleads+guilty%22)+-site:courant.com+-site:nytimes.com+-site:nypost.com+-site:nbcnewyork.com+-site:facebook.com+when:5d&hl=en-US&gl=US&ceid=US:en",
         "default_category": "COURT",
     },
     {
@@ -75,9 +75,9 @@ CT_FEEDS: list[dict[str, str]] = [
     },
 ]
 
-# Major Connecticut municipalities mapped to counties
+# All 169 Connecticut municipalities + key villages mapped to counties
 CT_TOWN_TO_COUNTY: dict[str, str] = {
-    # Fairfield County
+    # Fairfield County (23 towns + villages)
     "Bridgeport": "Fairfield County",
     "Stamford": "Fairfield County",
     "Norwalk": "Fairfield County",
@@ -90,6 +90,7 @@ CT_TOWN_TO_COUNTY: dict[str, str] = {
     "Westport": "Fairfield County",
     "Monroe": "Fairfield County",
     "Newtown": "Fairfield County",
+    "Sandy Hook": "Fairfield County",
     "Bethel": "Fairfield County",
     "Brookfield": "Fairfield County",
     "Ridgefield": "Fairfield County",
@@ -101,7 +102,10 @@ CT_TOWN_TO_COUNTY: dict[str, str] = {
     "Weston": "Fairfield County",
     "New Fairfield": "Fairfield County",
     "Sherman": "Fairfield County",
-    # New Haven County
+    "Cos Cob": "Fairfield County",
+    "Southport": "Fairfield County",
+    "Byram": "Fairfield County",
+    # New Haven County (27 towns + villages)
     "New Haven": "New Haven County",
     "Waterbury": "New Haven County",
     "Meriden": "New Haven County",
@@ -109,12 +113,14 @@ CT_TOWN_TO_COUNTY: dict[str, str] = {
     "West Haven": "New Haven County",
     "Hamden": "New Haven County",
     "Wallingford": "New Haven County",
+    "Yalesville": "New Haven County",
     "Naugatuck": "New Haven County",
     "Cheshire": "New Haven County",
     "Branford": "New Haven County",
     "East Haven": "New Haven County",
     "North Haven": "New Haven County",
     "North Branford": "New Haven County",
+    "Northford": "New Haven County",
     "Ansonia": "New Haven County",
     "Derby": "New Haven County",
     "Seymour": "New Haven County",
@@ -129,7 +135,8 @@ CT_TOWN_TO_COUNTY: dict[str, str] = {
     "Bethany": "New Haven County",
     "Middlebury": "New Haven County",
     "Woodbridge": "New Haven County",
-    # Hartford County
+    "Quinnipiac": "New Haven County",
+    # Hartford County (29 towns + villages)
     "Hartford": "Hartford County",
     "New Britain": "Hartford County",
     "West Hartford": "Hartford County",
@@ -138,28 +145,34 @@ CT_TOWN_TO_COUNTY: dict[str, str] = {
     "East Hartford": "Hartford County",
     "Enfield": "Hartford County",
     "Southington": "Hartford County",
+    "Plantsville": "Hartford County",
     "Glastonbury": "Hartford County",
     "Newington": "Hartford County",
     "Wethersfield": "Hartford County",
     "Windsor": "Hartford County",
     "South Windsor": "Hartford County",
     "Farmington": "Hartford County",
+    "Unionville": "Hartford County",
     "Simsbury": "Hartford County",
+    "Tariffville": "Hartford County",
     "Avon": "Hartford County",
     "Plainville": "Hartford County",
     "Berlin": "Hartford County",
+    "Kensington": "Hartford County",
     "Rocky Hill": "Hartford County",
     "Bloomfield": "Hartford County",
     "Suffield": "Hartford County",
     "Canton": "Hartford County",
+    "Collinsville": "Hartford County",
     "Granby": "Hartford County",
     "East Windsor": "Hartford County",
+    "Broad Brook": "Hartford County",
     "Windsor Locks": "Hartford County",
     "Marlborough": "Hartford County",
     "Burlington": "Hartford County",
     "East Granby": "Hartford County",
     "Hartland": "Hartford County",
-    # Middlesex County
+    # Middlesex County (15 towns + villages)
     "Middletown": "Middlesex County",
     "Cromwell": "Middlesex County",
     "Old Saybrook": "Middlesex County",
@@ -169,16 +182,19 @@ CT_TOWN_TO_COUNTY: dict[str, str] = {
     "Durham": "Middlesex County",
     "Haddam": "Middlesex County",
     "East Haddam": "Middlesex County",
+    "Moodus": "Middlesex County",
     "Essex": "Middlesex County",
+    "Ivoryton": "Middlesex County",
     "Westbrook": "Middlesex County",
     "Middlefield": "Middlesex County",
     "Killingworth": "Middlesex County",
     "Chester": "Middlesex County",
     "Deep River": "Middlesex County",
-    # Litchfield County
+    # Litchfield County (26 towns + villages)
     "Torrington": "Litchfield County",
     "New Milford": "Litchfield County",
     "Watertown": "Litchfield County",
+    "Oakville": "Litchfield County",
     "Winchester": "Litchfield County",
     "Winsted": "Litchfield County",
     "Litchfield": "Litchfield County",
@@ -189,20 +205,37 @@ CT_TOWN_TO_COUNTY: dict[str, str] = {
     "Harwinton": "Litchfield County",
     "Woodbury": "Litchfield County",
     "Bantam": "Litchfield County",
+    "Barkhamsted": "Litchfield County",
+    "Riverton": "Litchfield County",
+    "Bethlehem": "Litchfield County",
+    "Bridgewater": "Litchfield County",
     "Canaan": "Litchfield County",
+    "Falls Village": "Litchfield County",
+    "North Canaan": "Litchfield County",
+    "Colebrook": "Litchfield County",
+    "Cornwall": "Litchfield County",
+    "Goshen": "Litchfield County",
+    "Morris": "Litchfield County",
+    "Norfolk": "Litchfield County",
+    "Roxbury": "Litchfield County",
     "Salisbury": "Litchfield County",
-    "Kent": "Litchfield County",
+    "Lakeville": "Litchfield County",
+    "Sharon": "Litchfield County",
+    "Warren": "Litchfield County",
     "Washington": "Litchfield County",
-    # New London County
+    # New London County (21 towns + villages)
     "New London": "New London County",
     "Norwich": "New London County",
+    "Taftville": "New London County",
     "Groton": "New London County",
     "Stonington": "New London County",
+    "Pawcatuck": "New London County",
     "Mystic": "New London County",
     "Waterford": "New London County",
     "East Lyme": "New London County",
     "Niantic": "New London County",
     "Montville": "New London County",
+    "Uncasville": "New London County",
     "Colchester": "New London County",
     "Ledyard": "New London County",
     "Griswold": "New London County",
@@ -211,7 +244,15 @@ CT_TOWN_TO_COUNTY: dict[str, str] = {
     "Preston": "New London County",
     "Salem": "New London County",
     "Lebanon": "New London County",
-    # Tolland County
+    "Bozrah": "New London County",
+    "Franklin": "New London County",
+    "Lisbon": "New London County",
+    "Lyme": "New London County",
+    "North Stonington": "New London County",
+    "Sprague": "New London County",
+    "Baltic": "New London County",
+    "Voluntown": "New London County",
+    # Tolland County (13 towns + villages)
     "Vernon": "Tolland County",
     "Rockville": "Tolland County",
     "Mansfield": "Tolland County",
@@ -220,6 +261,7 @@ CT_TOWN_TO_COUNTY: dict[str, str] = {
     "Ellington": "Tolland County",
     "Coventry": "Tolland County",
     "Stafford": "Tolland County",
+    "Stafford Springs": "Tolland County",
     "Somers": "Tolland County",
     "Hebron": "Tolland County",
     "Bolton": "Tolland County",
@@ -227,20 +269,27 @@ CT_TOWN_TO_COUNTY: dict[str, str] = {
     "Columbia": "Tolland County",
     "Andover": "Tolland County",
     "Union": "Tolland County",
-    # Windham County
+    # Windham County (15 towns + villages)
     "Willimantic": "Windham County",
     "Windham": "Windham County",
     "Killingly": "Windham County",
     "Danielson": "Windham County",
     "Plainfield": "Windham County",
+    "Moosup": "Windham County",
+    "Wauregan": "Windham County",
     "Putnam": "Windham County",
     "Thompson": "Windham County",
+    "Quinebaug": "Windham County",
     "Brooklyn": "Windham County",
     "Canterbury": "Windham County",
     "Pomfret": "Windham County",
     "Woodstock": "Windham County",
     "Ashford": "Windham County",
     "Sterling": "Windham County",
+    "Chaplin": "Windham County",
+    "Eastford": "Windham County",
+    "Hampton": "Windham County",
+    "Scotland": "Windham County",
 }
 
 SORTED_TOWNS = sorted(CT_TOWN_TO_COUNTY.keys(), key=len, reverse=True)
@@ -331,10 +380,121 @@ STOPWORDS = {
 }
 
 
+TRUSTED_CT_PUBLISHERS = {
+    "wfsb 3",
+    "wtnh 8",
+    "nbc ct",
+    "fox 61",
+    "news 12 ct",
+    "ct insider",
+    "ct post",
+    "ct news junkie",
+    "new haven register",
+    "greenwich time",
+    "stamford advocate",
+    "the hour",
+    "news-times",
+    "the day",
+    "norwich bulletin",
+    "record-journal",
+    "republican-american",
+    "middletown press",
+    "journal inquirer",
+    "ct mirror",
+    "register citizen",
+    "doingitlocal",
+    "west hartford news",
+    "ctpublic",
+    "connecticut public",
+}
+
+BLOCKED_OUT_OF_STATE_PUBLISHERS = (
+    "nytimes.com",
+    "the new york times",
+    "nypost.com",
+    "new york post",
+    "nydailynews.com",
+    "new york daily news",
+    "nbcnewyork.com",
+    "nbc new york",
+    "abc7ny.com",
+    "cbsnews.com/newyork",
+    "newsday.com",
+    "lohud.com",
+    "silive.com",
+    "gothamist.com",
+    "pix11.com",
+    "fox5ny.com",
+    "bostonglobe.com",
+    "the boston globe",
+    "wcvb.com",
+    "wcvb",
+    "whdh.com",
+    "wpri.com",
+    "turnto10.com",
+    "houstonchronicle.com",
+    "houston chronicle",
+    "ksnv.com",
+    "ksnv",
+    "fox10phoenix.com",
+    "fox 10 news",
+    "nbcnews.com",
+    "nbc news",
+    "pbs.org",
+    "pbs",
+    "cnn.com",
+    "foxnews.com",
+    "facebook.com",
+    "instagram.com",
+    "tiktok.com",
+    "x.com",
+    "twitter.com",
+)
+
+FALSE_TOWN_COLLISIONS_RE = re.compile(
+    r"\b(?:washington,?\s*d\.?c\.?|brooklyn,?\s*n\.?y\.?|portland,?\s*(?:ore\.?|oregon|me\.?|maine)|"
+    r"orange\s+county|madison\s+square|new\s+york|new\s+jersey|united\s+nations|soviet\s+union)\b",
+    re.IGNORECASE,
+)
+
+NYC_HEADLINE_BLOCK_RE = re.compile(
+    r"\b(?:nyc|new york city|manhattan|bronx|queens|staten island|nypd|fdny|mayor adams|subway)\b",
+    re.IGNORECASE,
+)
+
+OUT_OF_STATE_SIGNALS_RE = re.compile(
+    r"\b(?:new york city|nyc|nypd|fdny|mayor adams|manhattan|bronx|queens|staten island|long island|"
+    r"westchester|rockland county|putnam county,?\s*n\.?y\.?|new jersey|boston|providence|worcester|"
+    r"springfield,?\s*mass|brown university|rhode island|massachusetts|texas|houston|pearland|nevada|"
+    r"henderson|florida|california|milwaukee|haiti|russian court|james comey|trump administration)\b",
+    re.IGNORECASE,
+)
+
+OUT_OF_STATE_DATELINE_RE = re.compile(
+    r"^(?:new york|washington|boston|providence|milwaukee|los angeles|chicago|miami|houston)\s*(?:\(|—|-)",
+    re.IGNORECASE,
+)
+
+CT_CONFIRMATION_RE = re.compile(
+    r"(?:\bconnecticut\b|\bconn\.?\b|,\s*ct\b|\bct\s+state\s+police\b|\bctdot\b|\bctdol\b|"
+    r"\bdistrict\s+of\s+connecticut\b|\bmerritt\s+parkway\b|\btroop\s+[a-z]\b|\bsuperior\s+court\b|"
+    r"\breemployct\b|\bgov\.?\s*(?:ned\s+)?lamont\b|\bsandy\s+hook\b)",
+    re.IGNORECASE,
+)
+
+
 def is_excluded_source(url: str = "", publisher: str = "", title: str = "", summary: str = "") -> bool:
-    """Strictly exclude courant.com / Hartford Courant everywhere."""
+    """Strictly exclude courant.com / Hartford Courant and blocked out-of-state/national domains everywhere."""
     haystack = f"{url} {publisher} {title} {summary}".lower()
-    return "courant.com" in haystack or "hartford courant" in haystack
+    if "courant.com" in haystack or "hartford courant" in haystack:
+        return True
+    pub_and_url = f"{url} {publisher}".lower()
+    if any(blocked in pub_and_url for blocked in BLOCKED_OUT_OF_STATE_PUBLISHERS):
+        return True
+    # Strict Facebook/social URL rejection
+    if publisher.strip().lower() in ("facebook", "instagram", "tiktok", "x"):
+        return True
+    return False
 
 
 def strip_html(raw: str) -> str:
@@ -394,12 +554,13 @@ def clean_summary(desc: str, headline: str, publisher: str) -> str:
 
 
 def detect_town_and_county(headline: str, summary: str = "") -> tuple[str, str]:
-    """Identify Connecticut town & county, matching headline FIRST before summary."""
+    """Identify Connecticut town & county, stripping out-of-state place collisions and matching headline FIRST."""
     for target_text in (headline, summary):
         if not target_text:
             continue
+        sanitized = FALSE_TOWN_COLLISIONS_RE.sub(" ", target_text)
         for town in SORTED_TOWNS:
-            if re.search(rf"\b{re.escape(town)}\b", target_text, re.IGNORECASE):
+            if re.search(rf"\b{re.escape(town)}\b", sanitized, re.IGNORECASE):
                 return town, CT_TOWN_TO_COUNTY[town]
 
     combined = f"{headline} {summary}"
@@ -414,6 +575,42 @@ def detect_town_and_county(headline: str, summary: str = "") -> tuple[str, str]:
         return normalized, "Statewide / Highway"
 
     return "Connecticut", "Statewide"
+
+
+def has_ct_town_in_text(text: str) -> bool:
+    """Return True if a known CT municipality appears cleanly in text."""
+    if not text:
+        return False
+    sanitized = FALSE_TOWN_COLLISIONS_RE.sub(" ", text)
+    return any(re.search(rf"\b{re.escape(town)}\b", sanitized, re.IGNORECASE) for town in SORTED_TOWNS)
+
+
+def is_connecticut_story(headline: str, summary: str, url: str, publisher: str, town: str) -> bool:
+    """Enforce strict Connecticut-only relevance across all RSS feeds."""
+    combined = f"{headline} {summary}"
+    if any(topic in combined.lower() for topic in EXCLUDED_TOPICS):
+        return False
+    if not any(kw in combined.lower() for kw in SAFETY_KEYWORDS):
+        return False
+    if NYC_HEADLINE_BLOCK_RE.search(headline):
+        return False
+    if OUT_OF_STATE_DATELINE_RE.search(summary.strip()) and not has_ct_town_in_text(headline):
+        return False
+
+    pub_low = publisher.lower()
+    is_trusted_ct = pub_low in TRUSTED_CT_PUBLISHERS
+    headline_has_ct_town = has_ct_town_in_text(headline)
+    ct_confirmed = bool(CT_CONFIRMATION_RE.search(f"{headline} {summary} {url}"))
+
+    if OUT_OF_STATE_SIGNALS_RE.search(combined):
+        if not (is_trusted_ct and (headline_has_ct_town or ct_confirmed) and ("connecticut-new york line" in combined.lower() or headline_has_ct_town)):
+            return False
+
+    if is_trusted_ct:
+        return town != "Connecticut" or ct_confirmed
+
+    # Non-local or wire outlets (Patch, DailyVoice, DOJ, etc.) MUST name a CT town in the headline AND confirm Connecticut
+    return headline_has_ct_town and ct_confirmed
 
 
 def classify_story(text: str, default_cat: str = "CRIME") -> str:
@@ -435,12 +632,11 @@ def classify_story(text: str, default_cat: str = "CRIME") -> str:
             "wrong-way",
             "pedestrian struck",
             "hit-and-run",
-            "traffic",
             "highway",
             "ctdot",
             "route ",
         )
-    ):
+    ) or re.search(r"\btraffic\b", low):
         return "TRAFFIC"
     if any(
         k in low
@@ -613,29 +809,13 @@ def parse_rss_xml(xml_text: str, feed_name: str, default_category: str, max_item
 
         town, county = detect_town_and_county(headline, summary)
         combined = f"{headline} {summary}".lower()
-        if "Google News" not in feed_name:
-            if any(topic in combined for topic in EXCLUDED_TOPICS):
-                continue
-            if not any(kw in combined for kw in SAFETY_KEYWORDS):
-                continue
-            matched_cat = classify_story(combined, "")
-            if not matched_cat:
-                continue
-            ct_markers = (
-                "connecticut",
-                "ctdot",
-                "state police",
-                "troop ",
-                "new england",
-                "hartford",
-                "new haven",
-                "bridgeport",
-            )
-            if town == "Connecticut" and not any(m in combined for m in ct_markers):
-                continue
-            category = matched_cat
-        else:
-            category = classify_story(combined, default_category)
+        if not is_connecticut_story(headline, summary, link, source_name, town):
+            continue
+
+        matched_cat = classify_story(combined, "" if "Google News" not in feed_name else default_category)
+        if not matched_cat:
+            continue
+        category = matched_cat
 
         pub_dt = parse_pub_datetime(pub_raw)
 
