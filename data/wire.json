@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T14:37:52.479570+00:00",
-  "updatedDisplay": "DEC 16 · 9:37 AM EST",
+  "updatedAt": "2026-12-16T15:28:57.142912+00:00",
+  "updatedDisplay": "DEC 16 · 10:28 AM EST",
   "feedsScanned": 7,
   "storyCount": 40,
-  "multiSourceCount": 6,
+  "multiSourceCount": 7,
   "items": [
     {
       "id": "ct-c01da11152",
@@ -95,23 +95,49 @@
       ]
     },
     {
+      "id": "ct-bd532efa81",
+      "headline": "Crash closes Route 8 northbound in Trumbull: State police",
+      "summary": "An adult male was pronounced dead after a crash on Route 8 northbound in Trumbull Monday morning. The crash happened around 8:30 a.m. around Exit 6 and involved two vehicles. According to Connecticut state police, a Volvo tractor trailer was parked in the right shoulder of the highway after a mechanical issue. A...",
+      "imageUrl": "https://media.nbcconnecticut.com/2022/07/connecticut-state-police-generic.jpg?quality=85&strip=all&fit=4032,3024",
+      "town": "Trumbull",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-15T23:35:54+00:00",
+      "publishedDisplay": "Dec 15 · 6:35 PM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "Shelton man dead after Route 8 crash in Trumbull: State Police",
+          "url": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/"
+        },
+        {
+          "publisher": "FOX 61",
+          "title": "Shelton man dies after 2-vehicle crash on Route 8 north in Trumbull: State police",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQWwzanYzOWNjZ3hRV1JLblNFVzhGMTJ0YzVBekVXSk1xbVVMMWtZdHRuZGRiR201UXJ4RDZicWR4aDQyQjNtTjhDUUF2NC16V0J2WnVqUGwySUVqUFQzY0E5YU5rSGdhSDVFSWFiT3pwNnlrbFI0NDFPbk55SnNUNXhHWXhMbEFNM3BvcjFXamI4R0NnX3hsSy01TDhhMTlNM0tsaVNEYldNV2NpYnQwR2s4eEhvYXNzZnQwbHdFaERPQndsZjl6R0hxTURRQVpBZmJ2dGRDUFl0UkFQbndhbFBzNHdpajJU?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-30e82536b0",
       "headline": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
-      "summary": "A 20-year-old man wanted in connection with a fatal Halloween shooting in New Haven was arrested Tuesday in Derby, according to the U.S. Marshals Service.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//YHHTGTPX7FDOPMDGZ4CWVMNHRM.png?auth=8e850146ebcb1763c19218f1633105c118a15fca3c5e12f20ce88fa4d9c36c9d&smart=false",
+      "summary": "",
+      "imageUrl": "",
       "town": "New Haven",
       "county": "New Haven County",
       "category": "CRIME",
-      "publishedAt": "2026-12-15T23:53:15+00:00",
+      "publishedAt": "2026-12-15T23:53:00+00:00",
       "publishedDisplay": "Dec 15 · 6:53 PM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/15/man-arrested-connection-with-fatal-2025-halloween-shooting-new-haven/",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5",
       "primaryPublisher": "WFSB 3",
       "sourceCount": 1,
       "sources": [
         {
           "publisher": "WFSB 3",
           "title": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
-          "url": "https://www.wfsb.com/2026/12/15/man-arrested-connection-with-fatal-2025-halloween-shooting-new-haven/"
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5"
         }
       ]
     },
@@ -159,6 +185,27 @@
           "publisher": "WTNH 8",
           "title": "Court overturns termination of Middlebury officers following flawed and 'secret' investigation",
           "url": "https://www.wtnh.com/news/connecticut/new-haven/court-overturns-termination-of-middlebury-officers-following-flawed-and-secret-investigation/"
+        }
+      ]
+    },
+    {
+      "id": "ct-3a37d1f613",
+      "headline": "Shelton man, 51, dies after hitting parked tractor-trailer along Route 8 in Trumbull, police say",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Trumbull",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-15T17:19:54+00:00",
+      "publishedDisplay": "Dec 15 · 12:19 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZllyREFpdUx1ZE9ZOXJnb2dNUHRmamJMc1lpb29LSTlKMndlbzhEak15clZETXYxLWk5OGVWSjAxRXk0TXN0QjVkMDFBcjZkNUg0dFlMeXlHWWJvUndqWEF6QnNxcmZ4aDNsMTBqMkFBWnZOQkV3U0s5Rl9ET1J2SjAwcHFjYnJMb2Jkd0UwLXozcnUxODBkVW5qN20?oc=5",
+      "primaryPublisher": "New Haven Register",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "New Haven Register",
+          "title": "Shelton man, 51, dies after hitting parked tractor-trailer along Route 8 in Trumbull, police say",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZllyREFpdUx1ZE9ZOXJnb2dNUHRmamJMc1lpb29LSTlKMndlbzhEak15clZETXYxLWk5OGVWSjAxRXk0TXN0QjVkMDFBcjZkNUg0dFlMeXlHWWJvUndqWEF6QnNxcmZ4aDNsMTBqMkFBWnZOQkV3U0s5Rl9ET1J2SjAwcHFjYnJMb2Jkd0UwLXozcnUxODBkVW5qN20?oc=5"
         }
       ]
     },
@@ -264,27 +311,6 @@
           "publisher": "CT Insider",
           "title": "RI man gave 19-year-old whiskey before sex assault at Connecticut park, warrant says",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmFqTGVSLU4wdURLOE1kc0oxaUl5SmNLVGotOGR0a0xCNDEzSjNNdmt0cS1lT3JsLURsbHhMQlBYRmNoRFVHTWhMSG5UaEpZREhVYUZ3QXJqc3VTZXV2YjB3elJYZmRfNjBzb29Zdmh2czZvY0UxczdsZHoxRlF2LVRNUnM4QzlpZ1JDXzVkSjZjc3NQZXNiSWxtOFY?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-bd532efa81",
-      "headline": "Crash closes Route 8 northbound in Trumbull: State police",
-      "summary": "An adult male was pronounced dead after a crash on Route 8 northbound in Trumbull Monday morning. The crash happened around 8:30 a.m. around Exit 6 and involved two vehicles. According to Connecticut state police, a Volvo tractor trailer was parked in the right shoulder of the highway after a mechanical issue. A...",
-      "imageUrl": "https://media.nbcconnecticut.com/2022/07/connecticut-state-police-generic.jpg?quality=85&strip=all&fit=4032,3024",
-      "town": "Trumbull",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T06:35:54+00:00",
-      "publishedDisplay": "Dec 15 · 1:35 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Shelton man dead after Route 8 crash in Trumbull: State Police",
-          "url": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/"
         }
       ]
     },
@@ -441,7 +467,7 @@
       "publishedDisplay": "Dec 14 · 12:53 PM EST",
       "primaryUrl": "https://www.nbcconnecticut.com/news/local/both-directions-of-i-84-in-union-closed-due-to-crash-involving-a-tractor-trailer/3805537/",
       "primaryPublisher": "NBC CT",
-      "sourceCount": 4,
+      "sourceCount": 3,
       "sources": [
         {
           "publisher": "NBC CT",
@@ -452,11 +478,6 @@
           "publisher": "WFSB 3",
           "title": "BODYCAM VIDEO: Tractor-trailer catches fire after crash involving state police cruiser on I-84 in Union",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnA2ODJFbUNWN2JERUF4eDM5NXBmV2ZYUEY0eDUwMFpLWHlnbVdHVUR0VEdDN0toeGVSelp2Z1JjcHpkVDg2X2VETzBoRkNzMDBBM1J2NVE4UHFDeFhuNVNYbG5NaFhzcDB5SlBSUm56bV9aR0RacFhhbmJVYnZoZjlGMTU1VDFX0gGcAUFVX3lxTFBwdlhRRnA4elk0TllUN0dPZkp5cTZ2WExNQ1VlNTE4R0hjQU5vQkw1ZjRZUHl5YVRRS1JaN200dGdrS29zZmVnSHBXMFd4c1hWVEhSTWJDQ25hQWZKVUsxN0t0VzZXUThyYnJKRTJVQTNSSUd5bnVnV1lEZ240Tlc4aXdTREhUWjRaQk5GR1hVa05qMkN1YVh0ajh1Rw?oc=5"
-        },
-        {
-          "publisher": "CT Insider",
-          "title": "Tractor-trailer, trooper cruiser crash closed I-84 in Union: Police",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTd2U3c4S1gyUzlaRnlzLXdBbU5FMHFYbXZGSGxDMEdpQk9BQTBISnd4U1dKLXFET2lVaGtCSEg3YjRpWVNSN1N1dC1NYW1tRVNPalVQaUUtTlJETzRLeHlqVmdOWmVhQVZGTS1MTm9ZVFJEa0prdDZieWg1b0MxQzFERENkUm9DNVFEMDZIRTdGVndsdXh3aQ?oc=5"
         },
         {
           "publisher": "WTNH 8",
@@ -693,27 +714,6 @@
           "publisher": "New Haven Register",
           "title": "Madison mom charged after juvenile at Halloween party hospitalized",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRm9yRlVmdTJNV1JRQ2pyc1lQWHkybFRYYUxTemlJcUUxVTBDbTRXZThySTNJZXhuTlRwZlBqMWFqR0c1VmdUS0hhYkQxYTZ2RVdVT3BxNG9ZbWxCbW94SFdtWU92cmlObjBhdHM5ZF91NkFuZ0NGNGZPSFI0MjYtVFpUMzAyMmYweDN5TkpqWlJ1ajVWaHZCQg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-af4c781526",
-      "headline": "Tractor-trailer crash closes I-84 East in Union",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Union",
-      "county": "Tolland County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-13T13:24:53+00:00",
-      "publishedDisplay": "Dec 13 · 8:24 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRUVzZGlJNkptWF9yNll5NFZQVnFGVXZPSzlJc2g5QTFfOXM0ckl6dklzcGd3TDEtRm9jZUdVOUhhUzlVQTVFQnhPa2NqeVpTTFFyQ3JsMTBaUDBrVEl4eUdqblhKcjNtWThvSXU1cXdvamtidlFVRGUzazdqalg1UHBzMG5OUkh4dUdNaWFTTWRhNXd2OFlqRDZ30gGfAUFVX3lxTE1wcUppeU5YTmRPODNXWDE4ZVJXRm1Ib0lfV21yejlxRTk5QkhaOWV6TktlRk9xMTVaT0JUY0dOaUgyMUFFUWdSakdUczdOYzdCV1c1Um5qRVB1SmdFRmEzVGlSMVRmZlpHa0JCeFAyT0hrb1cybDhQVHBRNUI5Mk93anBUdm9ubnVNUmxkZHl3MFFhbHFvSTVnODNMcGh0QQ?oc=5",
-      "primaryPublisher": "WTNH 8",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WTNH 8",
-          "title": "Tractor-trailer crash closes I-84 East in Union",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRUVzZGlJNkptWF9yNll5NFZQVnFGVXZPSzlJc2g5QTFfOXM0ckl6dklzcGd3TDEtRm9jZUdVOUhhUzlVQTVFQnhPa2NqeVpTTFFyQ3JsMTBaUDBrVEl4eUdqblhKcjNtWThvSXU1cXdvamtidlFVRGUzazdqalg1UHBzMG5OUkh4dUdNaWFTTWRhNXd2OFlqRDZ30gGfAUFVX3lxTE1wcUppeU5YTmRPODNXWDE4ZVJXRm1Ib0lfV21yejlxRTk5QkhaOWV6TktlRk9xMTVaT0JUY0dOaUgyMUFFUWdSakdUczdOYzdCV1c1Um5qRVB1SmdFRmEzVGlSMVRmZlpHa0JCeFAyT0hrb1cybDhQVHBRNUI5Mk93anBUdm9ubnVNUmxkZHl3MFFhbHFvSTVnODNMcGh0QQ?oc=5"
         }
       ]
     },
