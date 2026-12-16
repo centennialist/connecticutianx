@@ -38,8 +38,8 @@ export const SITE_CONFIG = {
   // 1) Free Option: Sign up for Amazon Associates and paste your Store ID into amazonTag (e.g. 'connecticutianx-20').
   // 2) Or replace any item.url directly with a SimpliSafe, Ring, or Vantrue affiliate link.
   affiliates: {
-    amazonTag: '',
-    disclosure: 'Reader Support: Some product links above are affiliate recommendations that help fund ConnecticutianX at no extra cost to you.',
+    amazonTag: 'connecticutia-20',
+    disclosure: 'As an Amazon Associate I earn from qualifying purchases. Reader Support: Some product links above are affiliate recommendations that help fund ConnecticutianX at no extra cost to you.',
     items: [
       {
         key: 'dashcam',
