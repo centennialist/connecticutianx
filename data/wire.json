@@ -1,10 +1,31 @@
 {
-  "updatedAt": "2026-12-16T19:27:55.590469+00:00",
-  "updatedDisplay": "DEC 16 · 2:27 PM EST",
+  "updatedAt": "2026-12-16T20:23:36.462784+00:00",
+  "updatedDisplay": "DEC 16 · 3:23 PM EST",
   "feedsScanned": 7,
   "storyCount": 40,
   "multiSourceCount": 6,
   "items": [
+    {
+      "id": "ct-30e82536b0",
+      "headline": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
+      "summary": "A 20-year-old man wanted in connection with a fatal Halloween shooting in New Haven was arrested Tuesday in Derby, according to the U.S. Marshals Service.",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//YHHTGTPX7FDOPMDGZ4CWVMNHRM.png?auth=8e850146ebcb1763c19218f1633105c118a15fca3c5e12f20ce88fa4d9c36c9d&smart=false",
+      "town": "New Haven",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-16T19:51:34+00:00",
+      "publishedDisplay": "Dec 16 · 2:51 PM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/15/man-arrested-connection-with-fatal-2025-halloween-shooting-new-haven/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
+          "url": "https://www.wfsb.com/2026/12/15/man-arrested-connection-with-fatal-2025-halloween-shooting-new-haven/"
+        }
+      ]
+    },
     {
       "id": "ct-b067f058f1",
       "headline": "Person hospitalized after crashing into Portland storefront",
@@ -90,27 +111,6 @@
       ]
     },
     {
-      "id": "ct-f5c9c077fb",
-      "headline": "Former East Windsor teacher due in court as attorney seeks dismissal of child sexual abuse material charge",
-      "summary": "A judge will hear arguments Wednesday morning on whether to dismiss the case against a former East Windsor High School teacher charged with possessing child sexual abuse material.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//ELAHR5W4SFGMFNZ73VR6FL5CX4.jpg?auth=2b99d1613e04eaf704c3b80705b99056789967773a35923750f1c084e31e62ce&smart=false",
-      "town": "East Windsor",
-      "county": "Hartford County",
-      "category": "COURT",
-      "publishedAt": "2026-12-16T12:00:18+00:00",
-      "publishedDisplay": "Dec 16 · 7:00 AM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/16/former-east-windsor-teacher-due-court-attorney-seeks-dismissal-ai-image-charge/",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Former East Windsor teacher due in court as attorney seeks dismissal of child sexual abuse material charge",
-          "url": "https://www.wfsb.com/2026/12/16/former-east-windsor-teacher-due-court-attorney-seeks-dismissal-ai-image-charge/"
-        }
-      ]
-    },
-    {
       "id": "ct-c01da11152",
       "headline": "Crash closes Route 272 in both directions in Torrington",
       "summary": "Both sides of Route 272 in Torrington remain closed after a crash overnight. The crash was first reported by CTRoads around 11:20 p.m. on Tuesday. As of Wednesday morning, Route 272 still remains closed in both directions between Stillwater Pond Road and Hodges Hill Road. There is no estimate for the duration of...",
@@ -153,6 +153,27 @@
       ]
     },
     {
+      "id": "ct-f5c9c077fb",
+      "headline": "Former East Windsor teacher due in court as attorney seeks dismissal of child sexual abuse material charge",
+      "summary": "",
+      "imageUrl": "",
+      "town": "East Windsor",
+      "county": "Hartford County",
+      "category": "COURT",
+      "publishedAt": "2026-12-16T08:56:00+00:00",
+      "publishedDisplay": "Dec 16 · 3:56 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjl6RVUteTJ3eFprNktRQm54b2diQ3FYcm9HQm5EUmpJMS1qc0x1eEIzNk1tcUxWaV9kazFNaWxvLXJlb0FlSnNPNkZhVmpSemZtRm5ua0FXOWU3QUlCV0xRaERUcjd2eFM1cnhYRUZYM3NrVjhxRTZaMHhUNVJ2SVR4WmRJVFZ0Z3Z2SG9OekMxQWF3NzJ6Zk1TMXRIUmNvRmtXY2NZZWV0WUtfd2FlSw?oc=5",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Former East Windsor teacher due in court as attorney seeks dismissal of child sexual abuse material charge",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjl6RVUteTJ3eFprNktRQm54b2diQ3FYcm9HQm5EUmpJMS1qc0x1eEIzNk1tcUxWaV9kazFNaWxvLXJlb0FlSnNPNkZhVmpSemZtRm5ua0FXOWU3QUlCV0xRaERUcjd2eFM1cnhYRUZYM3NrVjhxRTZaMHhUNVJ2SVR4WmRJVFZ0Z3Z2SG9OekMxQWF3NzJ6Zk1TMXRIUmNvRmtXY2NZZWV0WUtfd2FlSw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-bd532efa81",
       "headline": "Crash closes Route 8 northbound in Trumbull: State police",
       "summary": "An adult male was pronounced dead after a crash on Route 8 northbound in Trumbull Monday morning. The crash happened around 8:30 a.m. around Exit 6 and involved two vehicles. According to Connecticut state police, a Volvo tractor trailer was parked in the right shoulder of the highway after a mechanical issue. A...",
@@ -179,23 +200,23 @@
       ]
     },
     {
-      "id": "ct-30e82536b0",
-      "headline": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
-      "summary": "",
-      "imageUrl": "",
-      "town": "New Haven",
-      "county": "New Haven County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-15T23:53:00+00:00",
-      "publishedDisplay": "Dec 15 · 6:53 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5",
-      "primaryPublisher": "WFSB 3",
+      "id": "ct-d158e7d94f",
+      "headline": "Kosta Diamantis' attorney says he plans to return to the US in January",
+      "summary": "Former Connecticut official Kosta Diamantis intends to return to the United States in early January after he fled to Greece to avoid imprisonment for his public corruption convictions , according to new court documents. Diamantis was supposed to face sentencing in September on federal charges, but Attorney Norm...",
+      "imageUrl": "https://media.nbcconnecticut.com/2026/09/GettyImages-2239818138.jpg?quality=85&strip=all&fit=3000,2138",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "COURT",
+      "publishedAt": "2026-12-16T02:27:44+00:00",
+      "publishedDisplay": "Dec 15 · 9:27 PM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/kosta-diamantis-attorney-says-he-plans-to-return-to-the-us-in-january/3806448/",
+      "primaryPublisher": "NBC CT",
       "sourceCount": 1,
       "sources": [
         {
-          "publisher": "WFSB 3",
-          "title": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5"
+          "publisher": "NBC CT",
+          "title": "Kosta Diamantis' attorney says he plans to return to the US in January",
+          "url": "https://www.nbcconnecticut.com/news/local/kosta-diamantis-attorney-says-he-plans-to-return-to-the-us-in-january/3806448/"
         }
       ]
     },
@@ -247,27 +268,6 @@
       ]
     },
     {
-      "id": "ct-3a37d1f613",
-      "headline": "Shelton man, 51, dies after hitting parked tractor-trailer along Route 8 in Trumbull, police say",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Trumbull",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T17:19:54+00:00",
-      "publishedDisplay": "Dec 15 · 12:19 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZllyREFpdUx1ZE9ZOXJnb2dNUHRmamJMc1lpb29LSTlKMndlbzhEak15clZETXYxLWk5OGVWSjAxRXk0TXN0QjVkMDFBcjZkNUg0dFlMeXlHWWJvUndqWEF6QnNxcmZ4aDNsMTBqMkFBWnZOQkV3U0s5Rl9ET1J2SjAwcHFjYnJMb2Jkd0UwLXozcnUxODBkVW5qN20?oc=5",
-      "primaryPublisher": "New Haven Register",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "New Haven Register",
-          "title": "Shelton man, 51, dies after hitting parked tractor-trailer along Route 8 in Trumbull, police say",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZllyREFpdUx1ZE9ZOXJnb2dNUHRmamJMc1lpb29LSTlKMndlbzhEak15clZETXYxLWk5OGVWSjAxRXk0TXN0QjVkMDFBcjZkNUg0dFlMeXlHWWJvUndqWEF6QnNxcmZ4aDNsMTBqMkFBWnZOQkV3U0s5Rl9ET1J2SjAwcHFjYnJMb2Jkd0UwLXozcnUxODBkVW5qN20?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-122efd0245",
       "headline": "Serious injuries reported in Route 34 crash in Seymour, police say",
       "summary": "",
@@ -291,21 +291,21 @@
     {
       "id": "ct-c3b579bbbc",
       "headline": "Multi-vehicle crash shuts down Route 15 North in New Haven",
-      "summary": "NEW HAVEN, Conn. (WTNH) — Minor injuries have been reported after a crash that temporarily shut down Route 15 North in New Haven Tuesday morning, according to Connecticut State Police. The crash was reported around 8:11 a.m. in the area of Exit 46. State police said two or more patients were transported to a...",
-      "imageUrl": "https://www.wtnh.com/wp-content/uploads/sites/100/2026/12/Screenshot-2026-12-15-131705.png?w=900",
+      "summary": "",
+      "imageUrl": "",
       "town": "New Haven",
       "county": "New Haven County",
       "category": "TRAFFIC",
       "publishedAt": "2026-12-15T14:03:48+00:00",
       "publishedDisplay": "Dec 15 · 9:03 AM EST",
-      "primaryUrl": "https://www.wtnh.com/news/connecticut/new-haven/multi-vehicle-crash-shuts-down-route-15-north-in-new-haven/",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG1sZE9UMjhmeTBlck5hYTNYbWpvbWI4Y21lNHc1UUlaUGk0ZkFIdnZaYkRHWTZnazFXSmxLNl9IbUI2TkI1b0lxakIwUWZ4Qmc0TDJua29tMEVfVjZYZTFpUWg0dXNHdEpmRGVReEtwRlh3SHZBUi1xZHFtWi1tdzRKaHRoUm1VVXUyanlvNmNuaWpWRUE3cDZxeG91bjhoMVBTSE8wdEJDeXfSAbABQVVfeXFMTkxMZ3J4V2ljWG9PZmpKOVhoTDBERnEzbXhSOW1YOGxzVDZMdFlSa3J2ZlNYR1M5d1doa3hjRjRDUzBBMi1raE5fR2o1RUx0eG5EdjBCZURTVTdfR19Dejc4dWZhaDZkUGNQWWtEdHdpZVEwVWRIbkRzRXp5dUVsUjFvUDFubnBNUk96TEdyQlA4T1RUTV8xa1U2RHk2OTFFNmMtNkpDZ3hXdTNuMmtZS00?oc=5",
       "primaryPublisher": "WTNH 8",
       "sourceCount": 1,
       "sources": [
         {
           "publisher": "WTNH 8",
           "title": "Multi-vehicle crash shuts down Route 15 North in New Haven",
-          "url": "https://www.wtnh.com/news/connecticut/new-haven/multi-vehicle-crash-shuts-down-route-15-north-in-new-haven/"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG1sZE9UMjhmeTBlck5hYTNYbWpvbWI4Y21lNHc1UUlaUGk0ZkFIdnZaYkRHWTZnazFXSmxLNl9IbUI2TkI1b0lxakIwUWZ4Qmc0TDJua29tMEVfVjZYZTFpUWg0dXNHdEpmRGVReEtwRlh3SHZBUi1xZHFtWi1tdzRKaHRoUm1VVXUyanlvNmNuaWpWRUE3cDZxeG91bjhoMVBTSE8wdEJDeXfSAbABQVVfeXFMTkxMZ3J4V2ljWG9PZmpKOVhoTDBERnEzbXhSOW1YOGxzVDZMdFlSa3J2ZlNYR1M5d1doa3hjRjRDUzBBMi1raE5fR2o1RUx0eG5EdjBCZURTVTdfR19Dejc4dWZhaDZkUGNQWWtEdHdpZVEwVWRIbkRzRXp5dUVsUjFvUDFubnBNUk96TEdyQlA4T1RUTV8xa1U2RHk2OTFFNmMtNkpDZ3hXdTNuMmtZS00?oc=5"
         }
       ]
     },
@@ -425,6 +425,27 @@
       ]
     },
     {
+      "id": "ct-4c8a983851",
+      "headline": "Groton police investigating alleged larceny at Walmart",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Groton",
+      "county": "New London County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-15T01:38:26+00:00",
+      "publishedDisplay": "Dec 14 · 8:38 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUhsTlhVWGZyM2dwajRBMnV6b1lacjBYQmdrcWNzSnp0alBtc1RtOTltT3BTTGhiaHFYX2Q2d1RtcW5EcGFOazRoUkpCMmJ1QUVvTmVKM2llRjU4aFZPcXRubGwxY3lnMXladDdseC15aDlQUl92b1pLQWM3R1FWeVJHQTZ1ZE9QTlhuelZNd1RjSklKcVQ3ZFN4U0lYaHFxRXF6Znl6N2pyUEtwVmN1bnZINU9adDRZTVQwctIBwgFBVV95cUxPSGh6bUVneVluQ0N2VU14T3VqMmV2ZTJ2bnNMT3BfeF9RTEZUVnVvVW81LW9TSUZPRm13enFsUUl4aGRvSU9zZHljYnlUUFVieWVGOWc4MnVWaTBpWWVoMk0xbEI2QVFvWTBBN2VsbWtXek9pQTN1YWJkc1JSaGM3ZVJZS1VSdzZjNzRwOXNwX0xXT3FQd3BLZ1R2dHdCRThpYzR3SkljT2pBcHBxTnBmWnBpZXVRXzktbkxQVWtHc2xvQQ?oc=5",
+      "primaryPublisher": "WTNH 8",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "Groton police investigating alleged larceny at Walmart",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUhsTlhVWGZyM2dwajRBMnV6b1lacjBYQmdrcWNzSnp0alBtc1RtOTltT3BTTGhiaHFYX2Q2d1RtcW5EcGFOazRoUkpCMmJ1QUVvTmVKM2llRjU4aFZPcXRubGwxY3lnMXladDdseC15aDlQUl92b1pLQWM3R1FWeVJHQTZ1ZE9QTlhuelZNd1RjSklKcVQ3ZFN4U0lYaHFxRXF6Znl6N2pyUEtwVmN1bnZINU9adDRZTVQwctIBwgFBVV95cUxPSGh6bUVneVluQ0N2VU14T3VqMmV2ZTJ2bnNMT3BfeF9RTEZUVnVvVW81LW9TSUZPRm13enFsUUl4aGRvSU9zZHljYnlUUFVieWVGOWc4MnVWaTBpWWVoMk0xbEI2QVFvWTBBN2VsbWtXek9pQTN1YWJkc1JSaGM3ZVJZS1VSdzZjNzRwOXNwX0xXT3FQd3BLZ1R2dHdCRThpYzR3SkljT2pBcHBxTnBmWnBpZXVRXzktbkxQVWtHc2xvQQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-d4405acd8c",
       "headline": "Probable cause hearing still undecided for Danbury woman charged in 2018 newborn death",
       "summary": "",
@@ -536,27 +557,6 @@
           "publisher": "WTNH 8",
           "title": "Bodycam footage released of Union crash involving state police cruiser and tractor-trailer: WATCH",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVTR0VHl6cGRVX2c2SlhqTFl5WGVFUzVVNEJBRGtiS20wR0NWWFRNeWh5WDZGbkI5WWd4QTNDT3pSNVltM1BHdTVHNW5TM3hqQWJ3Z3laMmlKZDVOSDBLaG9pYnpVbkhjMU44d3NHeno5dkJqVWw3LUtRS1hRa1A5dGZGTDlQSWNUTFkwcFdRenZidUV1WHBjOExvMF9RNjljYkg4NS1IY1ZPZmhOSjd0S2gzYzROMG9nU2FYX01zamJKOE90RGtOSjJGQl8xVHRvUWFBV2ZjQ3Njek3SAeABQVVfeXFMTzNUS0F3NHBqbFNrYzdmdWN1TlMtU3FXRGRLcW02YzdOeHBxUi1ud0RfcUFBblMzTWF4MW5uWnFmOWJPUE4xdHJTNUh4NkRpYmxyVmEwUGJfWGdFTFhYSF9veHdnREtHM1BVNlg5d0dxeDIwYjdEWW9GcUVBb2I1ejNRSGtmc21OSVBkeHpSa2pxbEVkWndVUlp0ckZMNnJXSGljUl8wb3dRS19UTFJQcS1id3phdFVFXzhGaUt6dUI3cERVa1hmY1JMY0lKZkJ3MWVOX1M1V01EMlcwem5JdmU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-55f2afa62e",
-      "headline": "How police say they traced AI photo of gunman during Quinnipiac lockdown to student",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Quinnipiac",
-      "county": "New Haven County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T16:46:55+00:00",
-      "publishedDisplay": "Dec 14 · 11:46 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0ZUS2pSU2UtSFB4cWM1a0JMdENQajhQNWxJSjdZUUhRTGZvclkwd05EYnBPV3VCdzdUcW1mMWZWQXotV1YtRzFiUzhGX1JEdGtVWHczZWJaUExicVd6RDVvWkFjbXVxd1V0QTJ5bHZ1TkNhd2k5Q3VsVXV6d0hTWG1XYkNIc0FkMVlMSEd0cng5SUZPalhua0VGRUg?oc=5",
-      "primaryPublisher": "New Haven Register",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "New Haven Register",
-          "title": "How police say they traced AI photo of gunman during Quinnipiac lockdown to student",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0ZUS2pSU2UtSFB4cWM1a0JMdENQajhQNWxJSjdZUUhRTGZvclkwd05EYnBPV3VCdzdUcW1mMWZWQXotV1YtRzFiUzhGX1JEdGtVWHczZWJaUExicVd6RDVvWkFjbXVxd1V0QTJ5bHZ1TkNhd2k5Q3VsVXV6d0hTWG1XYkNIc0FkMVlMSEd0cng5SUZPalhua0VGRUg?oc=5"
         }
       ]
     },
@@ -771,6 +771,27 @@
       ]
     },
     {
+      "id": "ct-af4c781526",
+      "headline": "Tractor-trailer crash closes I-84 East in Union",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Union",
+      "county": "Tolland County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-13T13:24:53+00:00",
+      "publishedDisplay": "Dec 13 · 8:24 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRUVzZGlJNkptWF9yNll5NFZQVnFGVXZPSzlJc2g5QTFfOXM0ckl6dklzcGd3TDEtRm9jZUdVOUhhUzlVQTVFQnhPa2NqeVpTTFFyQ3JsMTBaUDBrVEl4eUdqblhKcjNtWThvSXU1cXdvamtidlFVRGUzazdqalg1UHBzMG5OUkh4dUdNaWFTTWRhNXd2OFlqRDZ30gGfAUFVX3lxTE1wcUppeU5YTmRPODNXWDE4ZVJXRm1Ib0lfV21yejlxRTk5QkhaOWV6TktlRk9xMTVaT0JUY0dOaUgyMUFFUWdSakdUczdOYzdCV1c1Um5qRVB1SmdFRmEzVGlSMVRmZlpHa0JCeFAyT0hrb1cybDhQVHBRNUI5Mk93anBUdm9ubnVNUmxkZHl3MFFhbHFvSTVnODNMcGh0QQ?oc=5",
+      "primaryPublisher": "WTNH 8",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "Tractor-trailer crash closes I-84 East in Union",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRUVzZGlJNkptWF9yNll5NFZQVnFGVXZPSzlJc2g5QTFfOXM0ckl6dklzcGd3TDEtRm9jZUdVOUhhUzlVQTVFQnhPa2NqeVpTTFFyQ3JsMTBaUDBrVEl4eUdqblhKcjNtWThvSXU1cXdvamtidlFVRGUzazdqalg1UHBzMG5OUkh4dUdNaWFTTWRhNXd2OFlqRDZ30gGfAUFVX3lxTE1wcUppeU5YTmRPODNXWDE4ZVJXRm1Ib0lfV21yejlxRTk5QkhaOWV6TktlRk9xMTVaT0JUY0dOaUgyMUFFUWdSakdUczdOYzdCV1c1Um5qRVB1SmdFRmEzVGlSMVRmZlpHa0JCeFAyT0hrb1cybDhQVHBRNUI5Mk93anBUdm9ubnVNUmxkZHl3MFFhbHFvSTVnODNMcGh0QQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-4e2ae09c37",
       "headline": "Memorial service held for Norwich firefighter who died of cancer last month",
       "summary": "A Norwich firefighter who died last month after a battle with cancer is being honored on Sunday. Family, friends and fellow firefighters are expected to gather to remember Kafi Davis and her years of service to the community. Sunday is about remembering who Davis was, not just as a firefighter, but as a mother,...",
@@ -856,27 +877,6 @@
           "publisher": "NBC CT",
           "title": "Waterbury man killed in fiery crash on I-84 in Southington",
           "url": "https://www.nbcconnecticut.com/news/local/waterbury-man-killed-in-fiery-crash-on-i-84-in-southington/3805464/"
-        }
-      ]
-    },
-    {
-      "id": "ct-bc74d2c894",
-      "headline": "2 correctional officers injured during incident at Corrigan Correctional Center",
-      "summary": "Two correctional officers were injured during an incident at Corrigan Correctional Center in Uncasville on Friday. Department of Correction officials said a correctional officer was assaulted by an incarcerated individual and prompted staff to activate emergency response protocols. The responding staff were able to...",
-      "imageUrl": "https://media.nbcconnecticut.com/2022/02/corrigan-correctional-e1797094889883.jpg?quality=85&strip=all&fit=2735,1687",
-      "town": "Uncasville",
-      "county": "New London County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-12T12:03:37+00:00",
-      "publishedDisplay": "Dec 12 · 7:03 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/2-correctional-officers-injured-during-incident-at-corrigan-correctional-center/3805451/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "2 correctional officers injured during incident at Corrigan Correctional Center",
-          "url": "https://www.nbcconnecticut.com/news/local/2-correctional-officers-injured-during-incident-at-corrigan-correctional-center/3805451/"
         }
       ]
     }
