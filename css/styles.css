@@ -89,13 +89,16 @@ html {
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
   background: var(--bg-canvas);
   color: var(--ink);
   line-height: 1.58;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
   min-height: 100vh;
 }
 
@@ -106,6 +109,11 @@ body.modal-open {
 img {
   max-width: 100%;
   display: block;
+}
+
+a,
+button {
+  touch-action: manipulation;
 }
 
 a {
@@ -600,14 +608,26 @@ button {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 22px;
   align-items: stretch;
 }
 
+.hero-grid > *,
+.lead-feature-card,
+.map-panel,
+.conn-reels-layout > *,
+.briefing-grid > *,
+.briefing-card,
+.wire-toolbar,
+.wire-controls-row > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
 @media (min-width: 1020px) {
   .hero-grid {
-    grid-template-columns: 1.48fr 1fr;
+    grid-template-columns: minmax(0, 1.48fr) minmax(0, 1fr);
     gap: 24px;
   }
 }
@@ -2428,16 +2448,61 @@ textarea.input-field {
   }
 
   .site-header {
-    position: fixed;
+    position: sticky;
     top: 0;
-    left: 0;
-    right: 0;
     width: 100%;
     z-index: 60;
   }
 
-  body {
-    padding-top: 66px;
+  .hero-section {
+    padding: 14px 0 22px;
+  }
+
+  .lead-body {
+    padding: 15px 16px;
+  }
+
+  .map-panel {
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .ct-county-svg {
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+  }
+
+  .conn-reels-band {
+    padding: 28px 0;
+  }
+
+  .wire-section {
+    padding: 30px 0;
+  }
+
+  .briefing-card {
+    padding: 20px 16px;
+  }
+
+  .welcome-skip-btn {
+    padding: 10px 12px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* 16px minimum prevents iOS Safari from auto-zooming on input/select focus */
+  .input-field,
+  input[type="text"],
+  input[type="email"],
+  input[type="search"],
+  input[type="url"],
+  select,
+  textarea,
+  .share-link-input {
+    font-size: 16px;
   }
 
   .filter-tabs {
@@ -2459,6 +2524,29 @@ textarea.input-field {
     font-size: 0.74rem;
     white-space: nowrap;
     flex-shrink: 0;
+  }
+}
+
+@media (max-width: 659px) {
+  .reels-strip-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 6px;
+  }
+
+  .reels-strip-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .vertical-reel-card {
+    flex: 0 0 74%;
+    max-width: 260px;
+    scroll-snap-align: start;
   }
 }
 
@@ -2501,9 +2589,6 @@ textarea.input-field {
 }
 
 @media (max-width: 520px) {
-  body {
-    padding-top: 58px;
-  }
   .header-inner {
     min-height: 58px;
     gap: 8px;
