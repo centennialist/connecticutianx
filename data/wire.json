@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T03:28:25.316288+00:00",
-  "updatedDisplay": "DEC 15 · 10:28 PM EST",
+  "updatedAt": "2026-12-16T04:31:36.388445+00:00",
+  "updatedDisplay": "DEC 15 · 11:31 PM EST",
   "feedsScanned": 7,
   "storyCount": 40,
   "multiSourceCount": 6,
@@ -50,15 +50,15 @@
     {
       "id": "ct-f0403e8020",
       "headline": "Driver killed in Newtown head-on crash on Toddy Hill Road, police say",
-      "summary": "One driver was killed and another was injured in a head-on crash Tuesday morning on Toddy Hill Road, according to Newtown police.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//ZKNHSZ7CSNEELA63IAZRQZQUYY.jpg?auth=963b4c5e387b9793e796e7d6dec54319cbfab5408792faf5ec58b37ca05fa46c&smart=false",
+      "summary": "",
+      "imageUrl": "",
       "town": "Newtown",
       "county": "Fairfield County",
       "category": "TRAFFIC",
       "publishedAt": "2026-12-15T20:48:22+00:00",
       "publishedDisplay": "Dec 15 · 3:48 PM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/15/one-killed-head-on-crash-toddy-hill-road-newtown-police-say/",
-      "primaryPublisher": "WFSB 3",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnFuTURFaHpJTWRpREx5WTFtLUM5eG1uSEJ4N192ZWRHS1BqQkt1Vi16WWNpczhPSWRBYUZiTHdvd0gwYlVtLUNqZnRoNUNZZTJIT01zMjBZN0NXN1Y3Q2xnZDBjQzRZV1JFUnFEdjdpTjNzS0ptaTNJTW54TE9qVWhjY0ppLWc0V2dsazFTYVQ1NzhoQnFwTnZmOA?oc=5",
+      "primaryPublisher": "News-Times",
       "sourceCount": 2,
       "sources": [
         {
@@ -69,7 +69,7 @@
         {
           "publisher": "WFSB 3",
           "title": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
-          "url": "https://www.wfsb.com/2026/12/15/one-killed-head-on-crash-toddy-hill-road-newtown-police-say/"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dxRTR6VkUxZ2NWa2dGWlZHbE03N0tNd2tfQnljRXRvNUFmRlNFcTZacEN4bkwtZFVyT3dmaW1IX2VfaG1fWEhhQmtOMTRQaFVPeHg3UlNKWFE0aE5sM2VQSU1VNTNwZDRxUVZ4Y3d2MHlzVlgwTHBoLVMzN25KMVFUakJTOHItZ3REdEVxemNKLVVadFFn0gGrAUFVX3lxTE5BQXhwOE5CWlNpZTFFcXd5b2tOMTgzckFVM0RYNmJJZk9jV1hzMmF0REdadVRlb1dXa2FwMWNhTjJxMW5CV0hXbEs0UVM0MVVHMkFwUVMydjJtUHMzanJ3OUQ5MFUwMmlLdXlQejNIeXNnQkM4Y2lWejdqYU5uclc1R3A1WXJ2eTJob0VGX2VJZWJpWm41bWkzRUZ5U1hudEpyT2Q0R08xOEl1UQ?oc=5"
         }
       ]
     },
@@ -362,27 +362,6 @@
       ]
     },
     {
-      "id": "ct-2b8f357390",
-      "headline": "Missing Woodstock man found dead after multi-day search, state police say",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Woodstock",
-      "county": "Windham County",
-      "category": "ALERT",
-      "publishedAt": "2026-12-14T22:07:00+00:00",
-      "publishedDisplay": "Dec 14 · 5:07 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONlgwNm9ENTh4ZHFYN3VXdk9Gc1RQX0hjbzE1NmhweTZ2bnNOOS1jOHdCSWFGbkVGWURkSXhLU2tfOXdfMEtCTzREemhmVzVYcnpWOEtxb2pOYkFsRjRpbXpCSmtrdFgtNk94cUpvSXgyQjcwTHlOM0tHZy1UMC1Ob2RYOEJtd9IBmgFBVV95cUxQcndSbnJ5SWJPVUpQTjZLRXdFOVlJMXRSZ19EaUl0aTJ5SmxXbDNQSFN4MEdtaGR4ck9qQnJxc2VLX3pyUTJkU2NXWEVlRzhkWlVxVzZOUnZyTUVuQjdKZDBFNXdmaDlRLWo5cHdleUtkaEN5Tl9kN0hhTFh5bHgxWVQteG9NajNIc0M0RTlNb1RUeHFJenBMMDh3?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Missing Woodstock man found dead after multi-day search, state police say",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONlgwNm9ENTh4ZHFYN3VXdk9Gc1RQX0hjbzE1NmhweTZ2bnNOOS1jOHdCSWFGbkVGWURkSXhLU2tfOXdfMEtCTzREemhmVzVYcnpWOEtxb2pOYkFsRjRpbXpCSmtrdFgtNk94cUpvSXgyQjcwTHlOM0tHZy1UMC1Ob2RYOEJtd9IBmgFBVV95cUxQcndSbnJ5SWJPVUpQTjZLRXdFOVlJMXRSZ19EaUl0aTJ5SmxXbDNQSFN4MEdtaGR4ck9qQnJxc2VLX3pyUTJkU2NXWEVlRzhkWlVxVzZOUnZyTUVuQjdKZDBFNXdmaDlRLWo5cHdleUtkaEN5Tl9kN0hhTFh5bHgxWVQteG9NajNIc0M0RTlNb1RUeHFJenBMMDh3?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-9c0fb36a67",
       "headline": "District of Connecticut | Middletown Man Who Operated Unlawful Money Transmitting Business is Sentenced",
       "summary": "",
@@ -655,27 +634,6 @@
       ]
     },
     {
-      "id": "ct-e0051f4476",
-      "headline": "Firefighters extricate occupants after head-on crash in Canton, officials say",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Canton",
-      "county": "Hartford County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-13T15:45:00+00:00",
-      "publishedDisplay": "Dec 13 · 10:45 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUktSX0VlSXZoaU94SzZsbURFM3pRQ1JxVXdUSC1od3N3VmtBYnVoT1piN19OR2UyOUhsX0ttOEViVEg3MlNYUjR3cm1ITW1sSjdzWHZEWTA4VWllTDRIaDZVbUYtdkdyOWdPREUxS2Jwd18yUjItMWx1YzBEWTVGYlJuYzk3NXFGVFI0VWlyUExXbVFnV2xuN2F4cHF2RUtFQ2hRZFVNU19IZ9IBvgFBVV95cUxQQVljQ2ZVTFR5UFB0MHBjWnR2b0s1cXd6MndPRjB4bko5X1hJRmFGY192bzFWdlFIWEVPYlVqLXRub2EySV8zWURhbklZOUMzUFNiNDZFZGNGZ2piTnF6c0pTNzNFekx5WGtBRV9acG1hZTY2M0dfV3ZpV3VVUXlSVk1NTU9UOGZ5aW9VcDNZcFpJWnF3WTE1WFhJM2JpcU1FNTFwT09iQmlVS1VUVm5Xa19MX1JMcGNzN1RibkR3?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Firefighters extricate occupants after head-on crash in Canton, officials say",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUktSX0VlSXZoaU94SzZsbURFM3pRQ1JxVXdUSC1od3N3VmtBYnVoT1piN19OR2UyOUhsX0ttOEViVEg3MlNYUjR3cm1ITW1sSjdzWHZEWTA4VWllTDRIaDZVbUYtdkdyOWdPREUxS2Jwd18yUjItMWx1YzBEWTVGYlJuYzk3NXFGVFI0VWlyUExXbVFnV2xuN2F4cHF2RUtFQ2hRZFVNU19IZ9IBvgFBVV95cUxQQVljQ2ZVTFR5UFB0MHBjWnR2b0s1cXd6MndPRjB4bko5X1hJRmFGY192bzFWdlFIWEVPYlVqLXRub2EySV8zWURhbklZOUMzUFNiNDZFZGNGZ2piTnF6c0pTNzNFekx5WGtBRV9acG1hZTY2M0dfV3ZpV3VVUXlSVk1NTU9UOGZ5aW9VcDNZcFpJWnF3WTE1WFhJM2JpcU1FNTFwT09iQmlVS1VUVm5Xa19MX1JMcGNzN1RibkR3?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-4e2ae09c37",
       "headline": "Memorial service held for Norwich firefighter who died of cancer last month",
       "summary": "A Norwich firefighter who died last month after a battle with cancer is being honored on Sunday. Family, friends and fellow firefighters are expected to gather to remember Kafi Davis and her years of service to the community. Sunday is about remembering who Davis was, not just as a firefighter, but as a mother,...",
@@ -887,6 +845,48 @@
           "publisher": "News 12 CT",
           "title": "Merritt Parkway closed at Connecticut-New York border after propane truck hits King Street bridge",
           "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdnBQTnN6WmJ6OERWcWNsYTVJS2M1alU1VUF4Ujl6VTRKWFFYSDAtV1M4TEFrb1c3QjV3S0VLNWNqa2hKcksydkozVlJQejlwRnMwa3d5QzdOaE4tZWQteGZnbElUal9pREgycGFfX1BaLTJqLVo3cVZDWDlGelhuNWFhbk1QTTFwRWVYQlBXVzlzQjQtMUVjeHdReHB4bC1nYTRiY2R4TDVGc1BKTjExX3lBZ0JaUjhWZW5hNmJrUkZ5cWJiSjN5c2lCam5jZGl0bzFLZU9Eczk1ZTJxNTlaVW9MNXNFa0RIV2tLcGJjVllYcG9s?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-bf8a5685b2",
+      "headline": "The southbound Merritt Parkway near Greenwich reopened around 5 a.m.",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Greenwich",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-11T22:54:46+00:00",
+      "publishedDisplay": "Dec 11 · 5:54 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWV4ZWllN050bTN0M1Z5d3hiN0xLWHRaS05ybjhDM0xxalJmZ2pzU082RGl2cU8wUUhZLUJCTmZLeUtZRFQyUGlBSGhVWWYwQkVtYklRWTNBRTFNVVJlclpBRVItbHl0cHNBdkJQZVpqYS1KX2RZVXJzX3IzaU5DYW5KM3pwMHBNSXBGWmZpWHk?oc=5",
+      "primaryPublisher": "Greenwich Time",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "Greenwich Time",
+          "title": "The southbound Merritt Parkway near Greenwich reopened around 5 a.m.",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWV4ZWllN050bTN0M1Z5d3hiN0xLWHRaS05ybjhDM0xxalJmZ2pzU082RGl2cU8wUUhZLUJCTmZLeUtZRFQyUGlBSGhVWWYwQkVtYklRWTNBRTFNVVJlclpBRVItbHl0cHNBdkJQZVpqYS1KX2RZVXJzX3IzaU5DYW5KM3pwMHBNSXBGWmZpWHk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-3d57e68e3f",
+      "headline": "Brookfield man faces felony assault, firearm charges in shopping plaza shooting",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Brookfield",
+      "county": "Fairfield County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-11T19:09:34+00:00",
+      "publishedDisplay": "Dec 11 · 2:09 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2locWZTVW1WbS14Z3VyRzc0VWRmS3RhVURvSS1zN2hhWE14NzdiR2I2Z3JYX3l2dmlBb3NzbldvM3BMU3pnUmhtVzhfMVhEVXE4cmR1OWdRVzk5XzJWVUwybU9pQnV2d2FZTTlqRXVpZXlCM2R5RHQ4SmlkM1RHSDZhUy1nb3RkcHZ3aWNQSkFuM2EwSEx4RGhuUVVhTV9qanBv?oc=5",
+      "primaryPublisher": "News-Times",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "News-Times",
+          "title": "Brookfield man faces felony assault, firearm charges in shopping plaza shooting",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2locWZTVW1WbS14Z3VyRzc0VWRmS3RhVURvSS1zN2hhWE14NzdiR2I2Z3JYX3l2dmlBb3NzbldvM3BMU3pnUmhtVzhfMVhEVXE4cmR1OWdRVzk5XzJWVUwybU9pQnV2d2FZTTlqRXVpZXlCM2R5RHQ4SmlkM1RHSDZhUy1nb3RkcHZ3aWNQSkFuM2EwSEx4RGhuUVVhTV9qanBv?oc=5"
         }
       ]
     }
