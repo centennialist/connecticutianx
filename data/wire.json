@@ -1,10 +1,31 @@
 {
-  "updatedAt": "2026-12-16T02:29:44.954179+00:00",
-  "updatedDisplay": "DEC 15 · 9:29 PM EST",
+  "updatedAt": "2026-12-16T03:28:25.316288+00:00",
+  "updatedDisplay": "DEC 15 · 10:28 PM EST",
   "feedsScanned": 7,
   "storyCount": 40,
   "multiSourceCount": 6,
   "items": [
+    {
+      "id": "ct-0e5a33cbcd",
+      "headline": "CT State Police K-9 to receive protective vest honoring slain trooper",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "CRIME",
+      "publishedAt": "2026-12-16T00:05:04+00:00",
+      "publishedDisplay": "Dec 15 · 7:05 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUno0U2xxbjVmU2lraVg2SmRoTl9xeVpKOWx6aENwY2ZCTjROblJZaGNTcEMxMVRzcnBqbWVBbGVJTGRYT29uZkwwODBZa2psU2pxYXRGbmxEY1RGdUVzTEF6eFVBRmoxUW9YSHROTkdBY0JxbjExMmVHVjY5RkRvNzJTSlpvU28tY0ZPa0FOczRpNW42?oc=5",
+      "primaryPublisher": "CT Insider",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "CT State Police K-9 to receive protective vest honoring slain trooper",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUno0U2xxbjVmU2lraVg2SmRoTl9xeVpKOWx6aENwY2ZCTjROblJZaGNTcEMxMVRzcnBqbWVBbGVJTGRYT29uZkwwODBZa2psU2pxYXRGbmxEY1RGdUVzTEF6eFVBRmoxUW9YSHROTkdBY0JxbjExMmVHVjY5RkRvNzJTSlpvU28tY0ZPa0FOczRpNW42?oc=5"
+        }
+      ]
+    },
     {
       "id": "ct-30e82536b0",
       "headline": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
@@ -159,6 +180,27 @@
           "publisher": "Patch",
           "title": "Troop C Log: The Latest CT State Police Arrests In Tolland County",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb2ZBWFNsN2VVR19UUFdGcnRIX0NoUmo4RkhUQWFIY0FpZW1JamFMUXhhYjdQM2pSczlMVUctWEtoaTZmczFqVnRYQkVGR2pFVTFCTEROVm0wZnNqU0tTczRoMEFfRTVZZk80UXluRm9aaERxNWMydlk5dXltMWVoZ0dhOHB3WjdpUHZSV1M2VFpNeV82U1ZvY0k0NXBNUG_SAbYBQVVfeXFMTWFhc1hRS0h2NDA1VzhYWW9ES3NTYV9xRjhiSUljcEhiXzg4WGM0UVVvMVdtay01UV9IM0hhV2swSUdxZXoxWkIwVTFZOWVjOWlDeWJXeGRoTFcyWUJGVlZJdks2Z21MMWlrOHIyZlM2QTVibG5kSVJvUzktZzBsbmx4WXA2bGc5ODd5UTNORUxBektkODNQMlFNRFlQS1dEOU9XazVvSC0xbkVWeFlwcFFzTXY0LWc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-b1b1a825e2",
+      "headline": "RI man gave 19-year-old whiskey before sex assault at Connecticut park, warrant says",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "CRIME",
+      "publishedAt": "2026-12-15T09:04:40+00:00",
+      "publishedDisplay": "Dec 15 · 4:04 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmFqTGVSLU4wdURLOE1kc0oxaUl5SmNLVGotOGR0a0xCNDEzSjNNdmt0cS1lT3JsLURsbHhMQlBYRmNoRFVHTWhMSG5UaEpZREhVYUZ3QXJqc3VTZXV2YjB3elJYZmRfNjBzb29Zdmh2czZvY0UxczdsZHoxRlF2LVRNUnM4QzlpZ1JDXzVkSjZjc3NQZXNiSWxtOFY?oc=5",
+      "primaryPublisher": "CT Insider",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "RI man gave 19-year-old whiskey before sex assault at Connecticut park, warrant says",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmFqTGVSLU4wdURLOE1kc0oxaUl5SmNLVGotOGR0a0xCNDEzSjNNdmt0cS1lT3JsLURsbHhMQlBYRmNoRFVHTWhMSG5UaEpZREhVYUZ3QXJqc3VTZXV2YjB3elJYZmRfNjBzb29Zdmh2czZvY0UxczdsZHoxRlF2LVRNUnM4QzlpZ1JDXzVkSjZjc3NQZXNiSWxtOFY?oc=5"
         }
       ]
     },
@@ -845,48 +887,6 @@
           "publisher": "News 12 CT",
           "title": "Merritt Parkway closed at Connecticut-New York border after propane truck hits King Street bridge",
           "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdnBQTnN6WmJ6OERWcWNsYTVJS2M1alU1VUF4Ujl6VTRKWFFYSDAtV1M4TEFrb1c3QjV3S0VLNWNqa2hKcksydkozVlJQejlwRnMwa3d5QzdOaE4tZWQteGZnbElUal9pREgycGFfX1BaLTJqLVo3cVZDWDlGelhuNWFhbk1QTTFwRWVYQlBXVzlzQjQtMUVjeHdReHB4bC1nYTRiY2R4TDVGc1BKTjExX3lBZ0JaUjhWZW5hNmJrUkZ5cWJiSjN5c2lCam5jZGl0bzFLZU9Eczk1ZTJxNTlaVW9MNXNFa0RIV2tLcGJjVllYcG9s?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-bf8a5685b2",
-      "headline": "The southbound Merritt Parkway near Greenwich reopened around 5 a.m.",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Greenwich",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-11T22:54:46+00:00",
-      "publishedDisplay": "Dec 11 · 5:54 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWV4ZWllN050bTN0M1Z5d3hiN0xLWHRaS05ybjhDM0xxalJmZ2pzU082RGl2cU8wUUhZLUJCTmZLeUtZRFQyUGlBSGhVWWYwQkVtYklRWTNBRTFNVVJlclpBRVItbHl0cHNBdkJQZVpqYS1KX2RZVXJzX3IzaU5DYW5KM3pwMHBNSXBGWmZpWHk?oc=5",
-      "primaryPublisher": "Greenwich Time",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "Greenwich Time",
-          "title": "The southbound Merritt Parkway near Greenwich reopened around 5 a.m.",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWV4ZWllN050bTN0M1Z5d3hiN0xLWHRaS05ybjhDM0xxalJmZ2pzU082RGl2cU8wUUhZLUJCTmZLeUtZRFQyUGlBSGhVWWYwQkVtYklRWTNBRTFNVVJlclpBRVItbHl0cHNBdkJQZVpqYS1KX2RZVXJzX3IzaU5DYW5KM3pwMHBNSXBGWmZpWHk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-3d57e68e3f",
-      "headline": "Brookfield man faces felony assault, firearm charges in shopping plaza shooting",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Brookfield",
-      "county": "Fairfield County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-11T19:09:34+00:00",
-      "publishedDisplay": "Dec 11 · 2:09 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2locWZTVW1WbS14Z3VyRzc0VWRmS3RhVURvSS1zN2hhWE14NzdiR2I2Z3JYX3l2dmlBb3NzbldvM3BMU3pnUmhtVzhfMVhEVXE4cmR1OWdRVzk5XzJWVUwybU9pQnV2d2FZTTlqRXVpZXlCM2R5RHQ4SmlkM1RHSDZhUy1nb3RkcHZ3aWNQSkFuM2EwSEx4RGhuUVVhTV9qanBv?oc=5",
-      "primaryPublisher": "News-Times",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "News-Times",
-          "title": "Brookfield man faces felony assault, firearm charges in shopping plaza shooting",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2locWZTVW1WbS14Z3VyRzc0VWRmS3RhVURvSS1zN2hhWE14NzdiR2I2Z3JYX3l2dmlBb3NzbldvM3BMU3pnUmhtVzhfMVhEVXE4cmR1OWdRVzk5XzJWVUwybU9pQnV2d2FZTTlqRXVpZXlCM2R5RHQ4SmlkM1RHSDZhUy1nb3RkcHZ3aWNQSkFuM2EwSEx4RGhuUVVhTV9qanBv?oc=5"
         }
       ]
     }
