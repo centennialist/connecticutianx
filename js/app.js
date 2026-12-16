@@ -54,6 +54,14 @@ const FALLBACK_FEATURED = [
   }
 ];
 
+const SHARE_ICON_SVG = `<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>`;
+
+function getCanonicalStoryUrl(story) {
+  const base = String(SITE_CONFIG.siteUrl || 'https://connecticutianx.com').replace(/\/+$/, '');
+  const id = String(story?.id || '').trim();
+  return id ? `${base}/#${encodeURIComponent(id)}` : `${base}/`;
+}
+
 function escapeHtml(value) {
   return String(value ?? '')
     .replace(/&/g, '&amp;')
@@ -431,10 +439,15 @@ document.addEventListener('DOMContentLoaded', async () => {
           <button type="button" class="btn btn-outline btn-sm" id="front-lead-open-btn">
             Full Summary &amp; All Sources &rarr;
           </button>
+          <button type="button" class="btn btn-outline btn-sm share-btn-inline" id="front-lead-share-btn" aria-label="Share lead dispatch">
+            ${SHARE_ICON_SVG}
+            <span>Share</span>
+          </button>
         </div>
       </div>
     `;
     document.getElementById('front-lead-open-btn')?.addEventListener('click', () => openDispatchModal(leadStory));
+    document.getElementById('front-lead-share-btn')?.addEventListener('click', () => openShareSheet(leadStory));
   }
 
   if (frontSubstripEl) {
@@ -449,13 +462,24 @@ document.addEventListener('DOMContentLoaded', async () => {
               <span class="cat-badge ${catClass}">${escapeHtml(CATEGORY_LABEL[item.category] || 'WIRE')}</span>
             </div>
             <h2 class="substrip-title">${escapeHtml(item.headline)}</h2>
-            <div class="substrip-meta">${escapeHtml(item.primaryPublisher || 'CT')} &middot; ${escapeHtml(
-          item.publishedDisplay || ''
-        )}</div>
+            <div class="substrip-meta">
+              <span>${escapeHtml(item.primaryPublisher || 'CT')} &middot; ${escapeHtml(item.publishedDisplay || '')}</span>
+              <button type="button" class="card-share-btn" data-share-id="${escapeHtml(item.id)}" aria-label="Share ${escapeHtml(item.headline)}" title="Share story">
+                ${SHARE_ICON_SVG}
+              </button>
+            </div>
           </article>
         `;
       })
       .join('');
+
+    frontSubstripEl.querySelectorAll('[data-share-id]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const found = wireItems.find((i) => i.id === btn.dataset.shareId);
+        if (found) openShareSheet(found);
+      });
+    });
 
     frontSubstripEl.querySelectorAll('.substrip-card').forEach((card) => {
       card.addEventListener('click', () => {
@@ -749,7 +773,12 @@ document.addEventListener('DOMContentLoaded', async () => {
             </div>
             <div class="news-card-footer">
               <span style="color:var(--ink-muted);font-weight:600;">${escapeHtml(item.primaryPublisher || 'CT News')}</span>
-              <span style="color:var(--crimson);font-weight:700;">Summary &amp; Sources &rarr;</span>
+              <div class="news-card-footer-actions">
+                <button type="button" class="card-share-btn" data-share-id="${escapeHtml(item.id)}" data-stop-card="true" aria-label="Share ${escapeHtml(item.headline)}" title="Share story">
+                  ${SHARE_ICON_SVG}
+                </button>
+                <span style="color:var(--crimson);font-weight:700;">Summary &amp; Sources &rarr;</span>
+              </div>
             </div>
           </article>
         `;
@@ -760,8 +789,16 @@ document.addEventListener('DOMContentLoaded', async () => {
       paginationWrap.hidden = visible.length >= filtered.length;
     }
 
-    wireGrid.querySelectorAll('[data-stop-card]').forEach((link) => {
-      link.addEventListener('click', (e) => e.stopPropagation());
+    wireGrid.querySelectorAll('[data-stop-card]').forEach((el) => {
+      el.addEventListener('click', (e) => e.stopPropagation());
+    });
+
+    wireGrid.querySelectorAll('[data-share-id]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const found = wireItems.find((item) => item.id === btn.dataset.shareId);
+        if (found) openShareSheet(found);
+      });
     });
 
     wireGrid.querySelectorAll('.news-card').forEach((card) => {
@@ -871,10 +908,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     gearDisclosure.textContent = SITE_CONFIG.affiliates.disclosure;
   }
 
-  // 7. Modals (Story Dossier & Anonymous Tip)
+  // 7. Modals (Story Dossier, Anonymous Tip & Slide-Up Share Sheet)
   const storyModal = document.getElementById('story-modal');
   const tipModal = document.getElementById('tip-modal');
+  const shareModal = document.getElementById('share-modal');
   let activeModalStory = null;
+  let activeShareStory = null;
 
   function openModalElement(modalEl) {
     if (!modalEl) return;
@@ -890,7 +929,48 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (!modalEl) return;
     modalEl.classList.remove('is-open');
     modalEl.setAttribute('aria-hidden', 'true');
-    document.body.classList.remove('modal-open');
+    const stillOpen = document.querySelector('.modal-backdrop.is-open, .welcome-overlay.is-open, .mobile-drawer.is-open');
+    if (!stillOpen) document.body.classList.remove('modal-open');
+  }
+
+  function openShareSheet(story) {
+    if (!shareModal || !story) return;
+    activeShareStory = story;
+    const shareUrl = getCanonicalStoryUrl(story);
+    const headline = String(story.headline || 'ConnecticutianX Dispatch').trim();
+    const town = String(story.town || 'Connecticut').trim();
+    const smsText = `${headline} — via ConnecticutianX ${shareUrl}`;
+    const emailSubject = `${town && town !== 'Connecticut' ? `${town}: ` : ''}${headline} | ConnecticutianX`;
+    const emailBody = `${headline}\n\nRead full Connecticut dispatch & official sources:\n${shareUrl}\n\n— ConnecticutianX (connecticutianx.com)`;
+    const xText = `${headline} via @ConnecticutianX`;
+
+    const shareTownBadge = document.getElementById('share-town-badge');
+    const shareTitleEl = document.getElementById('share-modal-title');
+    const shareLinkInput = document.getElementById('share-link-input');
+    const shareCopyBtn = document.getElementById('share-copy-btn');
+
+    if (shareTownBadge) shareTownBadge.textContent = town;
+    if (shareTitleEl) shareTitleEl.textContent = headline;
+    if (shareLinkInput) shareLinkInput.value = shareUrl;
+    if (shareCopyBtn) shareCopyBtn.textContent = 'Copy';
+
+    const setHref = (id, href) => {
+      const el = document.getElementById(id);
+      if (el) el.setAttribute('href', href);
+    };
+    setHref('share-sms-link', `sms:?&body=${encodeURIComponent(smsText)}`);
+    setHref('share-email-link', `mailto:?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`);
+    setHref('share-fb-link', `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`);
+    setHref('share-x-link', `https://twitter.com/intent/tweet?text=${encodeURIComponent(xText)}&url=${encodeURIComponent(shareUrl)}`);
+    setHref('share-wa-link', `https://wa.me/?text=${encodeURIComponent(smsText)}`);
+    setHref('share-reddit-link', `https://www.reddit.com/submit?url=${encodeURIComponent(shareUrl)}&title=${encodeURIComponent(headline)}`);
+
+    const nativeBtn = document.getElementById('share-native-btn');
+    if (nativeBtn) {
+      nativeBtn.hidden = typeof navigator.share !== 'function';
+    }
+
+    openModalElement(shareModal);
   }
 
   function buildReelModalStory(reel) {
@@ -1004,9 +1084,47 @@ document.addEventListener('DOMContentLoaded', async () => {
     openModalElement(storyModal);
   }
 
+  document.getElementById('modal-share-btn')?.addEventListener('click', () => {
+    if (activeModalStory) openShareSheet(activeModalStory);
+  });
+
+  document.getElementById('share-copy-btn')?.addEventListener('click', async () => {
+    const shareInput = document.getElementById('share-link-input');
+    const copyBtn = document.getElementById('share-copy-btn');
+    const url = shareInput?.value || getCanonicalStoryUrl(activeShareStory);
+    try {
+      await navigator.clipboard.writeText(url);
+    } catch {
+      if (shareInput) {
+        shareInput.focus();
+        shareInput.select();
+        document.execCommand?.('copy');
+      }
+    }
+    if (copyBtn) {
+      copyBtn.textContent = 'Copied ✓';
+      window.setTimeout(() => {
+        copyBtn.textContent = 'Copy';
+      }, 2200);
+    }
+  });
+
+  document.getElementById('share-native-btn')?.addEventListener('click', async () => {
+    if (typeof navigator.share !== 'function' || !activeShareStory) return;
+    try {
+      await navigator.share({
+        title: activeShareStory.headline || 'ConnecticutianX Dispatch',
+        text: `${activeShareStory.headline || ''} — ConnecticutianX`,
+        url: getCanonicalStoryUrl(activeShareStory)
+      });
+    } catch {
+      // User dismissed native share sheet
+    }
+  });
+
   document.getElementById('modal-copy-link-btn')?.addEventListener('click', async () => {
     const copyBtn = document.getElementById('modal-copy-link-btn');
-    const url = `${window.location.origin}${window.location.pathname}#${activeModalStory?.id || ''}`;
+    const url = getCanonicalStoryUrl(activeModalStory);
     try {
       await navigator.clipboard.writeText(url);
       copyBtn.textContent = 'Link Copied ✓';
@@ -1024,7 +1142,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
   });
 
-  [storyModal, tipModal].forEach((backdrop) => {
+  [storyModal, tipModal, shareModal].forEach((backdrop) => {
     backdrop?.addEventListener('click', (e) => {
       if (e.target === backdrop) closeModalElement(backdrop);
     });
@@ -1130,6 +1248,10 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
+      if (shareModal?.classList.contains('is-open')) {
+        closeModalElement(shareModal);
+        return;
+      }
       if (welcomeModal?.classList.contains('is-open')) dismissWelcomeModal();
       if (storyModal?.classList.contains('is-open')) closeModalElement(storyModal);
       if (tipModal?.classList.contains('is-open')) closeModalElement(tipModal);
