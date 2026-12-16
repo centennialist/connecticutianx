@@ -1,24 +1,50 @@
 {
-  "updatedAt": "2026-12-15T22:21:48.089131+00:00",
-  "updatedDisplay": "DEC 15 · 5:21 PM EST",
+  "updatedAt": "2026-12-16T00:57:19.484400+00:00",
+  "updatedDisplay": "DEC 15 · 7:57 PM EST",
   "feedsScanned": 7,
   "storyCount": 40,
-  "multiSourceCount": 10,
+  "multiSourceCount": 9,
   "items": [
     {
-      "id": "ct-c235bec371",
-      "headline": "Person pronounced dead at scene after crash on Toddy Hill Road in Newtown",
+      "id": "ct-30e82536b0",
+      "headline": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
+      "summary": "A 20-year-old man wanted in connection with a fatal Halloween shooting in New Haven was arrested Tuesday in Derby, according to the U.S. Marshals Service.",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//YHHTGTPX7FDOPMDGZ4CWVMNHRM.png?auth=8e850146ebcb1763c19218f1633105c118a15fca3c5e12f20ce88fa4d9c36c9d&smart=false",
+      "town": "New Haven",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-15T23:53:15+00:00",
+      "publishedDisplay": "Dec 15 · 6:53 PM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/15/man-arrested-connection-with-fatal-2025-halloween-shooting-new-haven/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
+          "url": "https://www.wfsb.com/2026/12/15/man-arrested-connection-with-fatal-2025-halloween-shooting-new-haven/"
+        }
+      ]
+    },
+    {
+      "id": "ct-f0403e8020",
+      "headline": "Driver killed in Newtown head-on crash on Toddy Hill Road, police say",
       "summary": "One driver was killed and another was injured in a head-on crash Tuesday morning on Toddy Hill Road, according to Newtown police.",
       "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//ZKNHSZ7CSNEELA63IAZRQZQUYY.jpg?auth=963b4c5e387b9793e796e7d6dec54319cbfab5408792faf5ec58b37ca05fa46c&smart=false",
       "town": "Newtown",
       "county": "Fairfield County",
       "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T20:38:31+00:00",
-      "publishedDisplay": "Dec 15 · 3:38 PM EST",
+      "publishedAt": "2026-12-15T20:48:22+00:00",
+      "publishedDisplay": "Dec 15 · 3:48 PM EST",
       "primaryUrl": "https://www.wfsb.com/2026/12/15/one-killed-head-on-crash-toddy-hill-road-newtown-police-say/",
       "primaryPublisher": "WFSB 3",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "sources": [
+        {
+          "publisher": "News-Times",
+          "title": "Driver killed in Newtown head-on crash on Toddy Hill Road, police say",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnFuTURFaHpJTWRpREx5WTFtLUM5eG1uSEJ4N192ZWRHS1BqQkt1Vi16WWNpczhPSWRBYUZiTHdvd0gwYlVtLUNqZnRoNUNZZTJIT01zMjBZN0NXN1Y3Q2xnZDBjQzRZV1JFUnFEdjdpTjNzS0ptaTNJTW54TE9qVWhjY0ppLWc0V2dsazFTYVQ1NzhoQnFwTnZmOA?oc=5"
+        },
         {
           "publisher": "WTNH 8",
           "title": "Person pronounced dead at scene after crash on Toddy Hill Road in Newtown",
@@ -28,6 +54,48 @@
           "publisher": "WFSB 3",
           "title": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
           "url": "https://www.wfsb.com/2026/12/15/one-killed-head-on-crash-toddy-hill-road-newtown-police-say/"
+        }
+      ]
+    },
+    {
+      "id": "ct-54f5798815",
+      "headline": "Buildings Commissioner Under Mayor Adams Convicted of Taking Bribes",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "COURT",
+      "publishedAt": "2026-12-15T22:42:51+00:00",
+      "publishedDisplay": "Dec 15 · 5:42 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGNqVDVBSnpiYkx1NEZhUktQVzZsMVVFYlNzRTA0cUVVVXJjUFpuMnVCd1UyY0RpUU52dWotTF96R3YzNTRaVFdDLTVGQUx4STJBaF9XLUNOOWtSZ1QxTk9EYjhqM1JMRE1MQnFoQ1Ziam0yXzB6UVpTUUZ2bjJOcTNVRDM?oc=5",
+      "primaryPublisher": "The New York Times",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "The New York Times",
+          "title": "Buildings Commissioner Under Mayor Adams Convicted of Taking Bribes",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGNqVDVBSnpiYkx1NEZhUktQVzZsMVVFYlNzRTA0cUVVVXJjUFpuMnVCd1UyY0RpUU52dWotTF96R3YzNTRaVFdDLTVGQUx4STJBaF9XLUNOOWtSZ1QxTk9EYjhqM1JMRE1MQnFoQ1Ziam0yXzB6UVpTUUZ2bjJOcTNVRDM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-45f4198fd5",
+      "headline": "Groton man charged after cyber tip leads to child sexual abuse material investigation",
+      "summary": "A Groton man has been arrested following an investigation into child sexual abuse material that began with a cyber tip, town police said.",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//AJA52QJSEFEUTJGXCR2OYQDRZY.png?auth=59b1fe95e89e2de45d51d6b00cb1a0103111dcafa4d8e8fa6ca06245e164c71a&smart=false",
+      "town": "Groton",
+      "county": "New London County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-15T22:38:33+00:00",
+      "publishedDisplay": "Dec 15 · 5:38 PM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/15/groton-man-charged-after-cyber-tip-leads-child-sexual-abuse-material-investigation/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Groton man charged after cyber tip leads to child sexual abuse material investigation",
+          "url": "https://www.wfsb.com/2026/12/15/groton-man-charged-after-cyber-tip-leads-child-sexual-abuse-material-investigation/"
         }
       ]
     },
@@ -53,8 +121,8 @@
       ]
     },
     {
-      "id": "ct-862837afcd",
-      "headline": "Police ID Shelton Driver Killed in Route 8 Tractor-Trailer Crash in Trumbull",
+      "id": "ct-3a37d1f613",
+      "headline": "Shelton man, 51, dies after hitting parked tractor-trailer along Route 8 in Trumbull, police say",
       "summary": "",
       "imageUrl": "",
       "town": "Trumbull",
@@ -62,19 +130,19 @@
       "category": "TRAFFIC",
       "publishedAt": "2026-12-15T18:24:56+00:00",
       "publishedDisplay": "Dec 15 · 1:24 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2FDVGdaQU5oVElHX1kxb3dVUFZ3Q3NlNkQ3SUhJMUR3aHdfb1VIR1lHakZKOEhfVXFONTdNSnZKMTZDYk4wZERlYnJWc1BEdjlhckM3ZDAxOHVwRlBmZ3ZJal8zeHlSaTAyRXVyWXpMVzNMMHo4WVFBSi05TDgyNlpuSXN2d3VDVllmcDBSRXI4dw?oc=5",
-      "primaryPublisher": "DailyVoice.com",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZllyREFpdUx1ZE9ZOXJnb2dNUHRmamJMc1lpb29LSTlKMndlbzhEak15clZETXYxLWk5OGVWSjAxRXk0TXN0QjVkMDFBcjZkNUg0dFlMeXlHWWJvUndqWEF6QnNxcmZ4aDNsMTBqMkFBWnZOQkV3U0s5Rl9ET1J2SjAwcHFjYnJMb2Jkd0UwLXozcnUxODBkVW5qN20?oc=5",
+      "primaryPublisher": "New Haven Register",
       "sourceCount": 2,
       "sources": [
+        {
+          "publisher": "New Haven Register",
+          "title": "Shelton man, 51, dies after hitting parked tractor-trailer along Route 8 in Trumbull, police say",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZllyREFpdUx1ZE9ZOXJnb2dNUHRmamJMc1lpb29LSTlKMndlbzhEak15clZETXYxLWk5OGVWSjAxRXk0TXN0QjVkMDFBcjZkNUg0dFlMeXlHWWJvUndqWEF6QnNxcmZ4aDNsMTBqMkFBWnZOQkV3U0s5Rl9ET1J2SjAwcHFjYnJMb2Jkd0UwLXozcnUxODBkVW5qN20?oc=5"
+        },
         {
           "publisher": "DailyVoice.com",
           "title": "Police ID Shelton Driver Killed in Route 8 Tractor-Trailer Crash in Trumbull",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2FDVGdaQU5oVElHX1kxb3dVUFZ3Q3NlNkQ3SUhJMUR3aHdfb1VIR1lHakZKOEhfVXFONTdNSnZKMTZDYk4wZERlYnJWc1BEdjlhckM3ZDAxOHVwRlBmZ3ZJal8zeHlSaTAyRXVyWXpMVzNMMHo4WVFBSi05TDgyNlpuSXN2d3VDVllmcDBSRXI4dw?oc=5"
-        },
-        {
-          "publisher": "WTNH 8",
-          "title": "Man dies after rear-ending tractor-trailer on Route 8 North in Trumbull",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQemFiTWRaMS1uMjdlSWJSOFlpMUhYbXIyZ3k0OUVqU2MxeGVxR0NvQ1k1bG9tS0VIcHBBVzJPUTFacjZRSEpMaUR4elc5SWt3WHl4R2dmM2I2RjlTcnhldWItVlY2MUplSVZveGJ4X1dBVkZpdHp1WVdUZlR3bkxUdWtrenBhZFI2NDZFUFpmalRGalcyaXEzTm9fNldiVGNtYmhZQWhnNXZkQlI1cUFMaVFCVdIBuAFBVV95cUxPTVVydnNuTUVkYU9kdzcwd0ZMS01tYnl1WnBhRE5DbTNsOTVjUmhtRHAyRnBTVEM0bFpnN0U5ejJuMG8tT2ZsN2FQSzNMNEpOZjdJYjdmMHlCbG1icmVxbXRFMDI0c2NiMmI2RUlpYTg4cGRseGR2ZjQ4Mmh1WV9yeldCWDZHZkExY0FHMmtZRDh2bThQZFUweUZLODBkWUVsTkdjRXpRcFZQRm5qcWNkaXBaVGUyNVN0?oc=5"
         }
       ]
     },
@@ -96,6 +164,27 @@
           "publisher": "The Boston Globe",
           "title": "Man misidentified as person of interest in Brown University mass shooting files lawsuit against school, newspapers",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZm5YSGVHMHNpN1dmNF96c24zSkxjSXdKR3ctSE5xVjg1WFEyNkpGbjdRbzh2UnJzWWRPazEzVm1zWjY2ampOZUFYMGhndVRuTTdmYUxjTW1iUjlwdTRtc3N1R2lUNkNTUmV0TFJ3d1NraVlsa0VMQ0txWS1feF80UU44T3VPQUxwMW03NXA4WkhZSjQ0Qy0td252NWNSSkpMR1E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-db28cd8ff7",
+      "headline": "Pearland band community mourns color guard member and mom killed in crash",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-15T18:48:05+00:00",
+      "publishedDisplay": "Dec 15 · 1:48 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUmh1dk1aRERWdF9DQk9MYkZsYThlY2hPY2NINTFKQ0xWNVlfcUhTX0ZfWUUtLVNLUnQtODdXYmdUd01DRnpQdzBLSGhpZ3N0aTJlczluRzZRMjV6WUZXT0ZlLWZYTTJmMVlzeVZ2d1g4Y2NLcUV2c2tIdHFOV1ZiTFVWZmIxNmxoOEE1T1YwODBKQUJpb3ZLSDQ3WHN4Rlk?oc=5",
+      "primaryPublisher": "Houston Chronicle",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "Houston Chronicle",
+          "title": "Pearland band community mourns color guard member and mom killed in crash",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUmh1dk1aRERWdF9DQk9MYkZsYThlY2hPY2NINTFKQ0xWNVlfcUhTX0ZfWUUtLVNLUnQtODdXYmdUd01DRnpQdzBLSGhpZ3N0aTJlczluRzZRMjV6WUZXT0ZlLWZYTTJmMVlzeVZ2d1g4Y2NLcUV2c2tIdHFOV1ZiTFVWZmIxNmxoOEE1T1YwODBKQUJpb3ZLSDQ3WHN4Rlk?oc=5"
         }
       ]
     },
@@ -147,65 +236,23 @@
       ]
     },
     {
-      "id": "ct-62909cdbb5",
-      "headline": "Serious Crash Prompts Road Closure In Newtown: Police",
+      "id": "ct-6d71fca1f7",
+      "headline": "Popular brands of bread sold at Aldi and Walmart recalled over possible metal fragments",
       "summary": "",
       "imageUrl": "",
-      "town": "Newtown",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T16:48:42+00:00",
-      "publishedDisplay": "Dec 15 · 11:48 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUTYzajRtSTNBa2NBcm56ZlRCY0I2QTNCTmlTRWVmeEZMMjhHZEx0ZGRLUTYyWlE0dkd1bzFpZVJHajNJLUpJQkl0RkFkX3pBbDRrcHp3eWJtVnZKMjlOWEdTaUxnMXpPY0NMaDV1ckFxamMzcjg4OXZvZms3aVNVRmJzTHU1UzZxVmZlSDZKdEfSAaYBQVVfeXFMTUtHRHBCb0F2TWhqRUp2TFhJeFN0Qmx2WjFqWHgxTDZHdjZqaUdyNUZTYWt5ekhGUmQ2dHpOYjVqcm1pdktZUWVHN2dFcnZMbS04OXZzdXJuQ3FoT2pUR0pSb1o3d3gtRmM0b2ljcXlDa3J1SEc2UTJIczZUc0pjSG8xSlhCSFdPdXpzV0t3RUFzRzFTc2cyOTFzQzJwZVE2bnpTaWhDZw?oc=5",
-      "primaryPublisher": "Patch",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "COURT",
+      "publishedAt": "2026-12-15T17:02:00+00:00",
+      "publishedDisplay": "Dec 15 · 12:02 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcW02UkREd1hwNG0zVjlpSVRXc0ZfdU9IZTF0cUcyRGtVMDJpdFVQOVN5dUhXajEyaFYwY0ctOWtwa3NzbXowT1hlM0wtdm5PYk10QWxaRy1DOG5Qa3d1RnVYR2Q1YTZkd2hLSlZzeGtyVkRLRm5iYnE2aVZPNE1lbHZiQWh1QXBQT01NdHp0MHdwYUFaTU5PVFZUMW9UQVc3M2JoN3VQVmZyU3ZuTlRydFd5QdIBxwFBVV95cUxOcUdTN0hPSmpYVXlJaUd3NUxDN1lzRHFVNU54OW1LQmhRVFJiSG9UTmJkdTc1TnVIWmN5dGhwd0dhekRSN1lKSFdiQWZhbVBqaWpxbFJnckhXQlNIQVp4bWNhWWFrUlhGNURuanlCZmJzcWR6dHdWM3hSaUp2VmNldmtkd1NIazNHbU1BQUlQRUNfd3VKT2cyeG4zU0cycFl2RlBCTENiQjk2UmVfR19Vc2s3bE1aUlp6S1Zmb2FpVTZqY3lHWHk4?oc=5",
+      "primaryPublisher": "Fox 10 News",
       "sourceCount": 1,
       "sources": [
         {
-          "publisher": "Patch",
-          "title": "Serious Crash Prompts Road Closure In Newtown: Police",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUTYzajRtSTNBa2NBcm56ZlRCY0I2QTNCTmlTRWVmeEZMMjhHZEx0ZGRLUTYyWlE0dkd1bzFpZVJHajNJLUpJQkl0RkFkX3pBbDRrcHp3eWJtVnZKMjlOWEdTaUxnMXpPY0NMaDV1ckFxamMzcjg4OXZvZms3aVNVRmJzTHU1UzZxVmZlSDZKdEfSAaYBQVVfeXFMTUtHRHBCb0F2TWhqRUp2TFhJeFN0Qmx2WjFqWHgxTDZHdjZqaUdyNUZTYWt5ekhGUmQ2dHpOYjVqcm1pdktZUWVHN2dFcnZMbS04OXZzdXJuQ3FoT2pUR0pSb1o3d3gtRmM0b2ljcXlDa3J1SEc2UTJIczZUc0pjSG8xSlhCSFdPdXpzV0t3RUFzRzFTc2cyOTFzQzJwZVE2bnpTaWhDZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-adef230efe",
-      "headline": "2 drivers hospitalized after head-on crash in Seymour, police say",
-      "summary": "A head-on crash in Seymour sent two drivers to the hospital on Tuesday morning.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//UTANVN4ESNFK3HQKYHVCPSOU3U.png?auth=7b69149dd277897cd5dbd4c1765a7f9772375194da26606ab40058f3b87cdfef&smart=false",
-      "town": "Seymour",
-      "county": "New Haven County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T16:17:20+00:00",
-      "publishedDisplay": "Dec 15 · 11:17 AM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/15/2-drivers-hospitalized-after-head-on-crash-seymour-police-say/",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "2 drivers hospitalized after head-on crash in Seymour, police say",
-          "url": "https://www.wfsb.com/2026/12/15/2-drivers-hospitalized-after-head-on-crash-seymour-police-say/"
-        }
-      ]
-    },
-    {
-      "id": "ct-2b8f357390",
-      "headline": "Missing Woodstock man found dead after multi-day search, state police say",
-      "summary": "A Woodstock man who had been missing since Saturday was found dead Monday.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//H5PYIVKANVD7BISDSASMDWRIEI.png?auth=fec5828941605d614477e95db3b73b2c4a0fa713142c9c7afb2e3daecc2ac037&smart=false",
-      "town": "Woodstock",
-      "county": "Windham County",
-      "category": "ALERT",
-      "publishedAt": "2026-12-15T16:01:12+00:00",
-      "publishedDisplay": "Dec 15 · 11:01 AM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/14/state-police-searching-missing-70-year-old-man/",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Missing Woodstock man found dead after multi-day search, state police say",
-          "url": "https://www.wfsb.com/2026/12/14/state-police-searching-missing-70-year-old-man/"
+          "publisher": "Fox 10 News",
+          "title": "Popular brands of bread sold at Aldi and Walmart recalled over possible metal fragments",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcW02UkREd1hwNG0zVjlpSVRXc0ZfdU9IZTF0cUcyRGtVMDJpdFVQOVN5dUhXajEyaFYwY0ctOWtwa3NzbXowT1hlM0wtdm5PYk10QWxaRy1DOG5Qa3d1RnVYR2Q1YTZkd2hLSlZzeGtyVkRLRm5iYnE2aVZPNE1lbHZiQWh1QXBQT01NdHp0MHdwYUFaTU5PVFZUMW9UQVc3M2JoN3VQVmZyU3ZuTlRydFd5QdIBxwFBVV95cUxOcUdTN0hPSmpYVXlJaUd3NUxDN1lzRHFVNU54OW1LQmhRVFJiSG9UTmJkdTc1TnVIWmN5dGhwd0dhekRSN1lKSFdiQWZhbVBqaWpxbFJnckhXQlNIQVp4bWNhWWFrUlhGNURuanlCZmJzcWR6dHdWM3hSaUp2VmNldmtkd1NIazNHbU1BQUlQRUNfd3VKT2cyeG4zU0cycFl2RlBCTENiQjk2UmVfR19Vc2s3bE1aUlp6S1Zmb2FpVTZqY3lHWHk4?oc=5"
         }
       ]
     },
@@ -236,6 +283,90 @@
       ]
     },
     {
+      "id": "ct-d173ecfca0",
+      "headline": "Troop C Log: The Latest CT State Police Arrests In Tolland County",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Tolland",
+      "county": "Tolland County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-15T14:02:38+00:00",
+      "publishedDisplay": "Dec 15 · 9:02 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb2ZBWFNsN2VVR19UUFdGcnRIX0NoUmo4RkhUQWFIY0FpZW1JamFMUXhhYjdQM2pSczlMVUctWEtoaTZmczFqVnRYQkVGR2pFVTFCTEROVm0wZnNqU0tTczRoMEFfRTVZZk80UXluRm9aaERxNWMydlk5dXltMWVoZ0dhOHB3WjdpUHZSV1M2VFpNeV82U1ZvY0k0NXBNUG_SAbYBQVVfeXFMTWFhc1hRS0h2NDA1VzhYWW9ES3NTYV9xRjhiSUljcEhiXzg4WGM0UVVvMVdtay01UV9IM0hhV2swSUdxZXoxWkIwVTFZOWVjOWlDeWJXeGRoTFcyWUJGVlZJdks2Z21MMWlrOHIyZlM2QTVibG5kSVJvUzktZzBsbmx4WXA2bGc5ODd5UTNORUxBektkODNQMlFNRFlQS1dEOU9XazVvSC0xbkVWeFlwcFFzTXY0LWc?oc=5",
+      "primaryPublisher": "Patch",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "Patch",
+          "title": "Troop C Log: The Latest CT State Police Arrests In Tolland County",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb2ZBWFNsN2VVR19UUFdGcnRIX0NoUmo4RkhUQWFIY0FpZW1JamFMUXhhYjdQM2pSczlMVUctWEtoaTZmczFqVnRYQkVGR2pFVTFCTEROVm0wZnNqU0tTczRoMEFfRTVZZk80UXluRm9aaERxNWMydlk5dXltMWVoZ0dhOHB3WjdpUHZSV1M2VFpNeV82U1ZvY0k0NXBNUG_SAbYBQVVfeXFMTWFhc1hRS0h2NDA1VzhYWW9ES3NTYV9xRjhiSUljcEhiXzg4WGM0UVVvMVdtay01UV9IM0hhV2swSUdxZXoxWkIwVTFZOWVjOWlDeWJXeGRoTFcyWUJGVlZJdks2Z21MMWlrOHIyZlM2QTVibG5kSVJvUzktZzBsbmx4WXA2bGc5ODd5UTNORUxBektkODNQMlFNRFlQS1dEOU9XazVvSC0xbkVWeFlwcFFzTXY0LWc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-16dc446886",
+      "headline": "Russian court jails U.S. citizen for 7.5 years in drug smuggling case",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "COURT",
+      "publishedAt": "2026-12-15T11:05:46+00:00",
+      "publishedDisplay": "Dec 15 · 6:05 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN1hsamM0OEdJU0pZbHdBdTN3bmxHSGhTMWxmRm1UUGplWURvbml4TlQxb04ydnZaRU54b2wyNC1fNDQ0NHFMTFBWcEZHTWlzSUJ5RVZVT2g4ZExYREMwN1lER2pHQ1NTRzA1bkpBRVpZXzd4M1NvRkxWTllQYVItRnZSNXNHQVp2WWFTUFBhSXJ0M2NPWTVHeHdMVzBZU1lweU1xWGtveVRFZw?oc=5",
+      "primaryPublisher": "NBC News",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "NBC News",
+          "title": "Russian court jails U.S. citizen for 7.5 years in drug smuggling case",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN1hsamM0OEdJU0pZbHdBdTN3bmxHSGhTMWxmRm1UUGplWURvbml4TlQxb04ydnZaRU54b2wyNC1fNDQ0NHFMTFBWcEZHTWlzSUJ5RVZVT2g4ZExYREMwN1lER2pHQ1NTRzA1bkpBRVpZXzd4M1NvRkxWTllQYVItRnZSNXNHQVp2WWFTUFBhSXJ0M2NPWTVHeHdMVzBZU1lweU1xWGtveVRFZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-ac0d08458d",
+      "headline": "Henderson families question CCSD plan to close C.T. Sewell Elementary",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-15T06:38:20+00:00",
+      "publishedDisplay": "Dec 15 · 1:38 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRFQ3RkZlSnRKcTRfVlJ5ZG9VM3pQWW9MbDJFVmxQN1U1OGpId3ZpMEZDMG02OTRoVnVicjI3bE9Yb3pkeE1BYmJtSHJkUkxHS1dxNndRNG10UFVRd1g3c3A5Z3JIUXJfWFZpQ0NwSkdNTWR1d0I0SG50LVk4OFQ1ODdCYVIzYmpFTS1CSExSNmhNamZBRWQ2Nmg0UE1QdTQ?oc=5",
+      "primaryPublisher": "KSNV",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "KSNV",
+          "title": "Henderson families question CCSD plan to close C.T. Sewell Elementary",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRFQ3RkZlSnRKcTRfVlJ5ZG9VM3pQWW9MbDJFVmxQN1U1OGpId3ZpMEZDMG02OTRoVnVicjI3bE9Yb3pkeE1BYmJtSHJkUkxHS1dxNndRNG10UFVRd1g3c3A5Z3JIUXJfWFZpQ0NwSkdNTWR1d0I0SG50LVk4OFQ1ODdCYVIzYmpFTS1CSExSNmhNamZBRWQ2Nmg0UE1QdTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-bd532efa81",
+      "headline": "Crash closes Route 8 northbound in Trumbull: State police",
+      "summary": "An adult male was pronounced dead after a crash on Route 8 northbound in Trumbull Monday morning. The crash happened around 8:30 a.m. around Exit 6 and involved two vehicles. According to Connecticut state police, a Volvo tractor trailer was parked in the right shoulder of the highway after a mechanical issue. A...",
+      "imageUrl": "https://media.nbcconnecticut.com/2022/07/connecticut-state-police-generic.jpg?quality=85&strip=all&fit=4032,3024",
+      "town": "Trumbull",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-15T06:35:54+00:00",
+      "publishedDisplay": "Dec 15 · 1:35 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "Shelton man dead after Route 8 crash in Trumbull: State Police",
+          "url": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/"
+        }
+      ]
+    },
+    {
       "id": "ct-9bba87dbf3",
       "headline": "Investigation underway after untimely death of incarcerated individual",
       "summary": "",
@@ -253,27 +384,6 @@
           "publisher": "NBC CT",
           "title": "Investigation underway after untimely death of incarcerated individual",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbEVMbjNsdkZYN0M0blVRdTRfVlhLbVFiandNMjdOWW9DUTJPTXBDdlJVODI3aW1JNTZ1SzdhSHp3RnEtY2c3RGZ3cE1SMnZUVDh3dTE0cTFBYl9LaDFTZFZhR1VoQkhSWjZJZGRERm5JOWtBOFZsZHRvTk9HRDE4YUVvREl3NFp1MkNQMDVHcnc1QkJBdUZaOWUwUklNd0pPaU5kY1VZOEdGbDVUWERwT09aUTduSFFSU3ZHeDhB0gHGAUFVX3lxTE4zYjRDSnN1V2k0OXBCc2poYkktSHlRWnloeHhCS2VTdzRDN2FzZ29RcTlWWTBWZ2RxZ0V3aTBpN29BU3RVeDhqTXBJMEZZdnY2WVE2SHZTR1dkbGFhQVNYR2Rnc3BiTUxyQlB3OEE4bWtEV3dWN0lCTmkwZk5jV0ZIQS1uS05IenFGdHc5ZFNrZmlMbW40ekhKb21xd0JLREx5aVpWaW1WSnBPTUdDZWx4T0VzR2JmNkNEdFhCeU5lM0N0aHNUQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-aaa17abc57",
-      "headline": "Video shows moments leading up to fatal NYC subway attack involving Connecticut girl",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Connecticut",
-      "county": "Statewide",
-      "category": "CRIME",
-      "publishedAt": "2026-12-15T02:54:22+00:00",
-      "publishedDisplay": "Dec 14 · 9:54 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU1p4S0txNzg3aG5ONGpCN0ZScThWMWs2aThnWUdJdHFyV0RpV3AwUmFRRWtfOWxyTzJaVEtpSUxDWThmd1FUZzdDOHZhaGNwMXpNNlg1UFJGYlhMTW5XYTA1YXduWkhJc19ONTFKUlFvV0JrVXBjLXNEb01PNGgyUFlXUENxcXpsUXdLbDJCMDkwMWU3NU9UTA?oc=5",
-      "primaryPublisher": "CT Insider",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "CT Insider",
-          "title": "Video shows moments leading up to fatal NYC subway attack involving Connecticut girl",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU1p4S0txNzg3aG5ONGpCN0ZScThWMWs2aThnWUdJdHFyV0RpV3AwUmFRRWtfOWxyTzJaVEtpSUxDWThmd1FUZzdDOHZhaGNwMXpNNlg1UFJGYlhMTW5XYTA1YXduWkhJc19ONTFKUlFvV0JrVXBjLXNEb01PNGgyUFlXUENxcXpsUXdLbDJCMDkwMWU3NU9UTA?oc=5"
         }
       ]
     },
@@ -330,53 +440,6 @@
       ]
     },
     {
-      "id": "ct-4549293e35",
-      "headline": "Judge rules 17-year-old charged in NYC subway killing should be tried in adult court",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Connecticut",
-      "county": "Statewide",
-      "category": "COURT",
-      "publishedAt": "2026-12-14T22:47:45+00:00",
-      "publishedDisplay": "Dec 14 · 5:47 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRjUzdFo2aENYcDZENGpvRmVVYnl1U0RaSktZTXY2dWZSUXB4U2dlN3hXcUp5VzliMEVmaGJvRFQzOVBiVTVyb2E5WHZyRnE2aEUxel9lQlN3Tk9rNnc2OG1kT0JOb1VJRjV3UzhzY0NIYWN2bk5iTTZERGxfeC1GbGk3Tms1RXJCaTU4OURTVHNZaTN0eWxHSjhmRDIyOEwzZTBnQ01ENS1DY3EyTmx0M0hHUDltWFBrYmZTYw?oc=5",
-      "primaryPublisher": "PBS",
-      "sourceCount": 2,
-      "sources": [
-        {
-          "publisher": "PBS",
-          "title": "Judge rules 17-year-old charged in NYC subway killing should be tried in adult court",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRjUzdFo2aENYcDZENGpvRmVVYnl1U0RaSktZTXY2dWZSUXB4U2dlN3hXcUp5VzliMEVmaGJvRFQzOVBiVTVyb2E5WHZyRnE2aEUxel9lQlN3Tk9rNnc2OG1kT0JOb1VJRjV3UzhzY0NIYWN2bk5iTTZERGxfeC1GbGk3Tms1RXJCaTU4OURTVHNZaTN0eWxHSjhmRDIyOEwzZTBnQ01ENS1DY3EyTmx0M0hHUDltWFBrYmZTYw?oc=5"
-        },
-        {
-          "publisher": "NBC News",
-          "title": "17-year-old will be tried as an adult in Liang ‘Jacky’ Jie Cai’s killing, judge rules as tears flow in court",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1BmbVhHUUNLemlzLXNrRWp3RF9vaDZXSmYxX1JGeGkzUGYybHpFQ3J4eXJnSnp2R040NElVSWVPTHRXcTd4Z0YxZG9TbHFBSUJnZkQtZk9kdkRZTndoMWVLOG05QVh6TkxVUlRnT0ptU19OcjQxX0NUeFJ4NngwSmd3YXMzSmxqRmNKQXVDZXVTZ2VnejVQWXc3aEZGSThvV0Fj?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-4c8a983851",
-      "headline": "Groton police investigating alleged larceny at Walmart",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Groton",
-      "county": "New London County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T01:38:26+00:00",
-      "publishedDisplay": "Dec 14 · 8:38 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUhsTlhVWGZyM2dwajRBMnV6b1lacjBYQmdrcWNzSnp0alBtc1RtOTltT3BTTGhiaHFYX2Q2d1RtcW5EcGFOazRoUkpCMmJ1QUVvTmVKM2llRjU4aFZPcXRubGwxY3lnMXladDdseC15aDlQUl92b1pLQWM3R1FWeVJHQTZ1ZE9QTlhuelZNd1RjSklKcVQ3ZFN4U0lYaHFxRXF6Znl6N2pyUEtwVmN1bnZINU9adDRZTVQwctIBwgFBVV95cUxPSGh6bUVneVluQ0N2VU14T3VqMmV2ZTJ2bnNMT3BfeF9RTEZUVnVvVW81LW9TSUZPRm13enFsUUl4aGRvSU9zZHljYnlUUFVieWVGOWc4MnVWaTBpWWVoMk0xbEI2QVFvWTBBN2VsbWtXek9pQTN1YWJkc1JSaGM3ZVJZS1VSdzZjNzRwOXNwX0xXT3FQd3BLZ1R2dHdCRThpYzR3SkljT2pBcHBxTnBmWnBpZXVRXzktbkxQVWtHc2xvQQ?oc=5",
-      "primaryPublisher": "WTNH 8",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WTNH 8",
-          "title": "Groton police investigating alleged larceny at Walmart",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUhsTlhVWGZyM2dwajRBMnV6b1lacjBYQmdrcWNzSnp0alBtc1RtOTltT3BTTGhiaHFYX2Q2d1RtcW5EcGFOazRoUkpCMmJ1QUVvTmVKM2llRjU4aFZPcXRubGwxY3lnMXladDdseC15aDlQUl92b1pLQWM3R1FWeVJHQTZ1ZE9QTlhuelZNd1RjSklKcVQ3ZFN4U0lYaHFxRXF6Znl6N2pyUEtwVmN1bnZINU9adDRZTVQwctIBwgFBVV95cUxPSGh6bUVneVluQ0N2VU14T3VqMmV2ZTJ2bnNMT3BfeF9RTEZUVnVvVW81LW9TSUZPRm13enFsUUl4aGRvSU9zZHljYnlUUFVieWVGOWc4MnVWaTBpWWVoMk0xbEI2QVFvWTBBN2VsbWtXek9pQTN1YWJkc1JSaGM3ZVJZS1VSdzZjNzRwOXNwX0xXT3FQd3BLZ1R2dHdCRThpYzR3SkljT2pBcHBxTnBmWnBpZXVRXzktbkxQVWtHc2xvQQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-52aa66ddbf",
       "headline": "East Lyme community mourn the loss of local Firefighter after sudden passing",
       "summary": "NIANTIC, Conn. (WTNH) - The East Lyme Fire Department is mourning the loss of one of its own after the line-of-duty death of firefighter William \"Wick\" Haylon. “You'll see how tremendously he'll be missed because of the impact he's had,\" Chief William Bundy of the East Lyme Fire Service said. \"I don't think we...",
@@ -394,6 +457,32 @@
           "publisher": "WTNH 8",
           "title": "East Lyme community mourn the loss of local Firefighter after sudden passing",
           "url": "https://www.wtnh.com/news/east-lyme-community-mourn-the-loss-of-local-firefighter-after-sudden-passing/"
+        }
+      ]
+    },
+    {
+      "id": "ct-afb7159069",
+      "headline": "Judge tosses another Trump administration effort to charge James Comey",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "COURT",
+      "publishedAt": "2026-12-14T21:36:17+00:00",
+      "publishedDisplay": "Dec 14 · 4:36 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMUJWNWxIeDZQR0NWd2FfSllyUm0wa1JMaTliTldOaWRoWF95cDdQaG81VUxva1A2akJlWUh2QmJnUy1qbUVKYlJqM1RkODZYdU1vNE1JUkloNDgxQlAyN3drMzJoWlhIYlNxcG1SYkZCOXdIR1NjcU40ZlJfSHJHaXNPOTdtMXVtR2drX3FNV2NMd29RQmVQT1ZDeHlDX29NMjkyekllX0VxN1dqZU14eE83aWJPNTNQN0tnTVRQYVBDb0lSdHJiNjBR?oc=5",
+      "primaryPublisher": "NBC News",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "publisher": "NBC News",
+          "title": "Judge tosses another Trump administration effort to charge James Comey",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMUJWNWxIeDZQR0NWd2FfSllyUm0wa1JMaTliTldOaWRoWF95cDdQaG81VUxva1A2akJlWUh2QmJnUy1qbUVKYlJqM1RkODZYdU1vNE1JUkloNDgxQlAyN3drMzJoWlhIYlNxcG1SYkZCOXdIR1NjcU40ZlJfSHJHaXNPOTdtMXVtR2drX3FNV2NMd29RQmVQT1ZDeHlDX29NMjkyekllX0VxN1dqZU14eE83aWJPNTNQN0tnTVRQYVBDb0lSdHJiNjBR?oc=5"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "Judge dismisses DOJ's latest attempt to charge James Comey",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQThuRDA0X2NxTXBzR05CMVROaE9TOHZNdzJRUUsxN0thSUlsMUpET1BET25iT2xZRmF5QkRXZGtPUy04SUtMVm9TMWhIM1JuWUVHZ2E0cHNLUUkwMzl2TDE1X0QwenhoaUxlNkFSUXVZaWIwbkhfUXpqTjBtaEUxV0F3?oc=5"
         }
       ]
     },
@@ -419,65 +508,23 @@
       ]
     },
     {
-      "id": "ct-7b152f68bb",
-      "headline": "Canton cop allegedly assaults former Governor’s Councilor, wife in Quincy break-in",
+      "id": "ct-2b8f357390",
+      "headline": "Missing Woodstock man found dead after multi-day search, state police say",
       "summary": "",
       "imageUrl": "",
-      "town": "Canton",
-      "county": "Hartford County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T22:37:39+00:00",
-      "publishedDisplay": "Dec 14 · 5:37 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3BkRVNPSzIxeFJGVkhzWDk0X0EtTDFQT2hPeWNfelQtWnZqWXc1ZzZreFhIR2pTa0s0WUNMaERNTnlKZDdLc2VOWTVsd2NydTRaLVVsNmVxeFdhTW9yNWtIY1hqU3lmYTBVSHRNVU5rc0FUUU5tZU1GdXUtZGJRWERYLVRHVW1wdXZhb3d3WGlvZVVDVE9qOGtHZGpVTEc1RDBtelRFb25ZV2ZZZmhsMERCSWFwWXZwR0dBTmtn?oc=5",
-      "primaryPublisher": "Boston Herald",
+      "town": "Woodstock",
+      "county": "Windham County",
+      "category": "ALERT",
+      "publishedAt": "2026-12-14T22:07:00+00:00",
+      "publishedDisplay": "Dec 14 · 5:07 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONlgwNm9ENTh4ZHFYN3VXdk9Gc1RQX0hjbzE1NmhweTZ2bnNOOS1jOHdCSWFGbkVGWURkSXhLU2tfOXdfMEtCTzREemhmVzVYcnpWOEtxb2pOYkFsRjRpbXpCSmtrdFgtNk94cUpvSXgyQjcwTHlOM0tHZy1UMC1Ob2RYOEJtd9IBmgFBVV95cUxQcndSbnJ5SWJPVUpQTjZLRXdFOVlJMXRSZ19EaUl0aTJ5SmxXbDNQSFN4MEdtaGR4ck9qQnJxc2VLX3pyUTJkU2NXWEVlRzhkWlVxVzZOUnZyTUVuQjdKZDBFNXdmaDlRLWo5cHdleUtkaEN5Tl9kN0hhTFh5bHgxWVQteG9NajNIc0M0RTlNb1RUeHFJenBMMDh3?oc=5",
+      "primaryPublisher": "WFSB 3",
       "sourceCount": 1,
       "sources": [
         {
-          "publisher": "Boston Herald",
-          "title": "Canton cop allegedly assaults former Governor’s Councilor, wife in Quincy break-in",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3BkRVNPSzIxeFJGVkhzWDk0X0EtTDFQT2hPeWNfelQtWnZqWXc1ZzZreFhIR2pTa0s0WUNMaERNTnlKZDdLc2VOWTVsd2NydTRaLVVsNmVxeFdhTW9yNWtIY1hqU3lmYTBVSHRNVU5rc0FUUU5tZU1GdXUtZGJRWERYLVRHVW1wdXZhb3d3WGlvZVVDVE9qOGtHZGpVTEc1RDBtelRFb25ZV2ZZZmhsMERCSWFwWXZwR0dBTmtn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-57da146376",
-      "headline": "Wilton man accused of stealing $37K from company for personal use",
-      "summary": "WILTON, Conn. (WTNH) — A Wilton man turned himself in Thursday for allegedly stealing $37,000 from a company he held a minority ownership interest in, according to the Wilton Police Department. Shawn Kreloff, 63, turned himself in on an active arrest warrant charging him with first-degree larceny. His arrest...",
-      "imageUrl": "https://www.wtnh.com/wp-content/uploads/sites/100/2026/12/Shawn-Kreloff.png?w=900",
-      "town": "Wilton",
-      "county": "Fairfield County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T22:14:27+00:00",
-      "publishedDisplay": "Dec 14 · 5:14 PM EST",
-      "primaryUrl": "https://www.wtnh.com/news/connecticut/fairfield/wilton-man-accused-of-stealing-37k-from-company-for-personal-use/",
-      "primaryPublisher": "WTNH 8",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WTNH 8",
-          "title": "Wilton man accused of stealing $37K from company for personal use",
-          "url": "https://www.wtnh.com/news/connecticut/fairfield/wilton-man-accused-of-stealing-37k-from-company-for-personal-use/"
-        }
-      ]
-    },
-    {
-      "id": "ct-afb7159069",
-      "headline": "Judge tosses another Trump administration effort to charge James Comey",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Connecticut",
-      "county": "Statewide",
-      "category": "COURT",
-      "publishedAt": "2026-12-14T21:36:17+00:00",
-      "publishedDisplay": "Dec 14 · 4:36 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMUJWNWxIeDZQR0NWd2FfSllyUm0wa1JMaTliTldOaWRoWF95cDdQaG81VUxva1A2akJlWUh2QmJnUy1qbUVKYlJqM1RkODZYdU1vNE1JUkloNDgxQlAyN3drMzJoWlhIYlNxcG1SYkZCOXdIR1NjcU40ZlJfSHJHaXNPOTdtMXVtR2drX3FNV2NMd29RQmVQT1ZDeHlDX29NMjkyekllX0VxN1dqZU14eE83aWJPNTNQN0tnTVRQYVBDb0lSdHJiNjBR?oc=5",
-      "primaryPublisher": "NBC News",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC News",
-          "title": "Judge tosses another Trump administration effort to charge James Comey",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMUJWNWxIeDZQR0NWd2FfSllyUm0wa1JMaTliTldOaWRoWF95cDdQaG81VUxva1A2akJlWUh2QmJnUy1qbUVKYlJqM1RkODZYdU1vNE1JUkloNDgxQlAyN3drMzJoWlhIYlNxcG1SYkZCOXdIR1NjcU40ZlJfSHJHaXNPOTdtMXVtR2drX3FNV2NMd29RQmVQT1ZDeHlDX29NMjkyekllX0VxN1dqZU14eE83aWJPNTNQN0tnTVRQYVBDb0lSdHJiNjBR?oc=5"
+          "publisher": "WFSB 3",
+          "title": "Missing Woodstock man found dead after multi-day search, state police say",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONlgwNm9ENTh4ZHFYN3VXdk9Gc1RQX0hjbzE1NmhweTZ2bnNOOS1jOHdCSWFGbkVGWURkSXhLU2tfOXdfMEtCTzREemhmVzVYcnpWOEtxb2pOYkFsRjRpbXpCSmtrdFgtNk94cUpvSXgyQjcwTHlOM0tHZy1UMC1Ob2RYOEJtd9IBmgFBVV95cUxQcndSbnJ5SWJPVUpQTjZLRXdFOVlJMXRSZ19EaUl0aTJ5SmxXbDNQSFN4MEdtaGR4ck9qQnJxc2VLX3pyUTJkU2NXWEVlRzhkWlVxVzZOUnZyTUVuQjdKZDBFNXdmaDlRLWo5cHdleUtkaEN5Tl9kN0hhTFh5bHgxWVQteG9NajNIc0M0RTlNb1RUeHFJenBMMDh3?oc=5"
         }
       ]
     },
@@ -592,37 +639,6 @@
       ]
     },
     {
-      "id": "ct-bd532efa81",
-      "headline": "Crash closes Route 8 northbound in Trumbull: State police",
-      "summary": "A crash on Route 8 in Trumbull has closed part of the northbound side of the highway, state police said. The crash happened around 8:30 a.m. around Exit 7 and involved two vehicles according to the Department of Transportation. State police said serious injuries were reported, and one person was taken to an area...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/11/GettyImages-1202429977.jpg?quality=85&strip=all&fit=6077,4051",
-      "town": "Trumbull",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-14T17:50:52+00:00",
-      "publishedDisplay": "Dec 14 · 12:50 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/trumbull-connecticut-route-8-crash-investigation/3805710/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 3,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Crash closes Route 8 northbound in Trumbull: State police",
-          "url": "https://www.nbcconnecticut.com/news/local/trumbull-connecticut-route-8-crash-investigation/3805710/"
-        },
-        {
-          "publisher": "Patch",
-          "title": "Route 8 North Closed In Trumbull Due To Crash With 'Serious Injuries': State Police",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjRmWUJTWkszRTZOZzdyY2hXazdLd3Y1d25uV1JnSW1za0Y3UTg1Rmx0emRxQlhUNUw0bmk0Uy11NzlZcUxVamZORmV5M1dCVGtFZl80dGZISnljLTRuRURyNXFCZjNIcVlYZFRzRWI2YUxjWWYxNVk3Szhic0Z6QjRYRjYyZ1h3cXdXd1l5N0daZEJQeVZYdHpXVHVHM0l4RkZKN0k3UmlNU1E50gHMAUFVX3lxTFAtcmo3M19WTldJTGN5S21CU1BSTXlWeGtyNWdfenp3Z19qQlRhTzFqV3B4NmMwcnNkY3NuallkVlZwRFJVMnpVODd1Uk04NmEtWTZKazhDZkdIZmh6ajJnOEp0QWRzR3RWWkNZTlU3TXhfeEdxSDN5aW1zdUNHUm04Ujd1WTBRX2hMTmw3b0NvR0JIWUtOTmZOWWVnODRvNV80R05ZUFNCVk1OamxnOGh5YlRRd3hzUzRVVGs3Si1nZTBMLXBWVkthR0JmUw?oc=5"
-        },
-        {
-          "publisher": "Stamford Advocate",
-          "title": "Route 8 north in Trumbull closed after crash with serious injuries Monday morning, police say",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRVdYOWtuUWY3cnkzbkhRVmhORU51a2RmLXh1M1RZUU9QT3ZERGNYVTV3Q2oyVGNhOGQ3RXhFYThScDFwZmtnZHEyVWZWS3RaS0p2ZVhMQ21xa1pBUzdibmRKZlVoTE9EQXVWbkVJbFJuSWhsSWxVXzRPcWxWQ2JnaDdIeUhxdG9UaGVWTGRFX2JFeHQ0UUhRaHh6SEVGeG5jQUN2ZG9VLV9TSk1FanZHX1VB?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-1e7218606a",
       "headline": "Lesley Groff’s FBI interview about Jeffrey Epstein was in the files after all",
       "summary": "",
@@ -670,6 +686,58 @@
       ]
     },
     {
+      "id": "ct-05e4923069",
+      "headline": "Today marks 14 years since Sandy Hook Elementary School shooting",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "CRIME",
+      "publishedAt": "2026-12-14T15:55:15+00:00",
+      "publishedDisplay": "Dec 14 · 10:55 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWR3aXVPWnZna2xwOUtSRW5mMFdEN1hudWJoMVA2Q2ZXYTZud2JlUnFwT0hOX3NiR0pBX0tJMUZpZjA3M0haRjEwd2p3TTd3TjAzZ2ZxblM4NWhPLXU0azNScWpLM01qR1Y3RXI1bGRhbFVMcHZMWXlndDNUc3FyOW8zZlg5OWtSSXRWQnk0WkpsZUtRNnBFek9jdTVibWFsQzNtUW1mVjRpbHN3OEJ4R0R1cWVRZ3JxRm5qSncwSndHRVZF?oc=5",
+      "primaryPublisher": "WCVB",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "publisher": "WCVB",
+          "title": "Today marks 14 years since Sandy Hook Elementary School shooting",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWR3aXVPWnZna2xwOUtSRW5mMFdEN1hudWJoMVA2Q2ZXYTZud2JlUnFwT0hOX3NiR0pBX0tJMUZpZjA3M0haRjEwd2p3TTd3TjAzZ2ZxblM4NWhPLXU0azNScWpLM01qR1Y3RXI1bGRhbFVMcHZMWXlndDNUc3FyOW8zZlg5OWtSSXRWQnk0WkpsZUtRNnBFek9jdTVibWFsQzNtUW1mVjRpbHN3OEJ4R0R1cWVRZ3JxRm5qSncwSndHRVZF?oc=5"
+        },
+        {
+          "publisher": "WTNH 8",
+          "title": "Remembering the victims of the Sandy Hook shooting, 14 years later",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWlFneDZGZFZVUDN3Tlo3aVZSaVNOU1g4Ync4cERKV1l5akhWMHhzZVl3cERMbmwwZ1k2VW5lbnRHdXdlT2l0ZEZKSEJQS0VUWEVPT1paVEsxMXpuSFFUTmdqZkZEMTVvT0JZQlJibnpPLWtaUzVFVlRuZkJmY1hfR2xPcGlwUmJjTHFKT1ZaZlFoNjRoOWRpaGhkaW1iUkxDV3ZoU2NR0gGrAUFVX3lxTE50c2x2TmM1Q2x1N0tjYzktSlRLaTJBNV96X1RWLVlXaVU0SUpKWFNkeUFmSUdGTHpfM2Zac2w0ZlZhT2hCeUlxYTd2aVhuNkN5ZWRpNHJReUg1MTdEMHp5UXRaSy1UVHl0d1ItY09UcE15Vm1oZTBCQnNzRmFMam1NdDRXaEhXSUVqMVB3WVMzY09RM1hIdU15Tkp3N1V2bktIamJ1N3F1aXdPSQ?oc=5"
+        },
+        {
+          "publisher": "WPRI.com",
+          "title": "Remembering the victims of the Sandy Hook shooting, 14 years later",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmhJVGZCdlJFbFE0amhwQnV1Vlc5RC01Y2RVLWhXNlZ1UWdOLVhkZ1lIbFVuYXRCU202MGx0TUg3cmVqb3djMG5kWUJVb3R2d0JqSklOV1Q4UTNUYl9oRk9QWlN0SUxuajB6WG9HMGlMeUFJMzE0aHV6cllBLVpkejhkcXpscHdTYTVBQWZ2ZVJ0RzNLSjZyaE1OZWZKUGNWTnpWOHhMb3hGOFBBd1FSM9IBtgFBVV95cUxQWFl4UXhzcTVsLVoyNlVVcmhESHBPbkVmcVpyeGRxM0VUMS1JX2prOTAydnk4a2xoWllkWXJadnZpZFNFbWJSc3g3ZjdQU0RITkJBNFNHRWRFM0ZIWjg0blkxTnFvVDNycjJxa29TYlRvdUNtRXVreE1aSnZRX082ZWV2M3pWN3dmN253aWo1RTlWS0lsQ1BXZUlZcHhOTGtRcE9QQ0FKN1MzOHNwdXFKTWRiOFlSZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-4549293e35",
+      "headline": "Judge rules 17-year-old charged in NYC subway killing should be tried in adult court",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "COURT",
+      "publishedAt": "2026-12-14T18:41:15+00:00",
+      "publishedDisplay": "Dec 14 · 1:41 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRjUzdFo2aENYcDZENGpvRmVVYnl1U0RaSktZTXY2dWZSUXB4U2dlN3hXcUp5VzliMEVmaGJvRFQzOVBiVTVyb2E5WHZyRnE2aEUxel9lQlN3Tk9rNnc2OG1kT0JOb1VJRjV3UzhzY0NIYWN2bk5iTTZERGxfeC1GbGk3Tms1RXJCaTU4OURTVHNZaTN0eWxHSjhmRDIyOEwzZTBnQ01ENS1DY3EyTmx0M0hHUDltWFBrYmZTYw?oc=5",
+      "primaryPublisher": "PBS",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "PBS",
+          "title": "Judge rules 17-year-old charged in NYC subway killing should be tried in adult court",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRjUzdFo2aENYcDZENGpvRmVVYnl1U0RaSktZTXY2dWZSUXB4U2dlN3hXcUp5VzliMEVmaGJvRFQzOVBiVTVyb2E5WHZyRnE2aEUxel9lQlN3Tk9rNnc2OG1kT0JOb1VJRjV3UzhzY0NIYWN2bk5iTTZERGxfeC1GbGk3Tms1RXJCaTU4OURTVHNZaTN0eWxHSjhmRDIyOEwzZTBnQ01ENS1DY3EyTmx0M0hHUDltWFBrYmZTYw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-55f2afa62e",
       "headline": "How police say they traced AI photo of gunman during Quinnipiac lockdown to student",
       "summary": "",
@@ -687,32 +755,6 @@
           "publisher": "New Haven Register",
           "title": "How police say they traced AI photo of gunman during Quinnipiac lockdown to student",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0ZUS2pSU2UtSFB4cWM1a0JMdENQajhQNWxJSjdZUUhRTGZvclkwd05EYnBPV3VCdzdUcW1mMWZWQXotV1YtRzFiUzhGX1JEdGtVWHczZWJaUExicVd6RDVvWkFjbXVxd1V0QTJ5bHZ1TkNhd2k5Q3VsVXV6d0hTWG1XYkNIc0FkMVlMSEd0cng5SUZPalhua0VGRUg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-5f5292a24f",
-      "headline": "Remembering the victims of the Sandy Hook shooting, 14 years later",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Connecticut",
-      "county": "Statewide",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T13:43:00+00:00",
-      "publishedDisplay": "Dec 14 · 8:43 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWlFneDZGZFZVUDN3Tlo3aVZSaVNOU1g4Ync4cERKV1l5akhWMHhzZVl3cERMbmwwZ1k2VW5lbnRHdXdlT2l0ZEZKSEJQS0VUWEVPT1paVEsxMXpuSFFUTmdqZkZEMTVvT0JZQlJibnpPLWtaUzVFVlRuZkJmY1hfR2xPcGlwUmJjTHFKT1ZaZlFoNjRoOWRpaGhkaW1iUkxDV3ZoU2NR0gGrAUFVX3lxTE50c2x2TmM1Q2x1N0tjYzktSlRLaTJBNV96X1RWLVlXaVU0SUpKWFNkeUFmSUdGTHpfM2Zac2w0ZlZhT2hCeUlxYTd2aVhuNkN5ZWRpNHJReUg1MTdEMHp5UXRaSy1UVHl0d1ItY09UcE15Vm1oZTBCQnNzRmFMam1NdDRXaEhXSUVqMVB3WVMzY09RM1hIdU15Tkp3N1V2bktIamJ1N3F1aXdPSQ?oc=5",
-      "primaryPublisher": "WTNH 8",
-      "sourceCount": 2,
-      "sources": [
-        {
-          "publisher": "WTNH 8",
-          "title": "Remembering the victims of the Sandy Hook shooting, 14 years later",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWlFneDZGZFZVUDN3Tlo3aVZSaVNOU1g4Ync4cERKV1l5akhWMHhzZVl3cERMbmwwZ1k2VW5lbnRHdXdlT2l0ZEZKSEJQS0VUWEVPT1paVEsxMXpuSFFUTmdqZkZEMTVvT0JZQlJibnpPLWtaUzVFVlRuZkJmY1hfR2xPcGlwUmJjTHFKT1ZaZlFoNjRoOWRpaGhkaW1iUkxDV3ZoU2NR0gGrAUFVX3lxTE50c2x2TmM1Q2x1N0tjYzktSlRLaTJBNV96X1RWLVlXaVU0SUpKWFNkeUFmSUdGTHpfM2Zac2w0ZlZhT2hCeUlxYTd2aVhuNkN5ZWRpNHJReUg1MTdEMHp5UXRaSy1UVHl0d1ItY09UcE15Vm1oZTBCQnNzRmFMam1NdDRXaEhXSUVqMVB3WVMzY09RM1hIdU15Tkp3N1V2bktIamJ1N3F1aXdPSQ?oc=5"
-        },
-        {
-          "publisher": "WCVB",
-          "title": "Today marks 14 years since Sandy Hook Elementary School shooting",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWR3aXVPWnZna2xwOUtSRW5mMFdEN1hudWJoMVA2Q2ZXYTZud2JlUnFwT0hOX3NiR0pBX0tJMUZpZjA3M0haRjEwd2p3TTd3TjAzZ2ZxblM4NWhPLXU0azNScWpLM01qR1Y3RXI1bGRhbFVMcHZMWXlndDNUc3FyOW8zZlg5OWtSSXRWQnk0WkpsZUtRNnBFek9jdTVibWFsQzNtUW1mVjRpbHN3OEJ4R0R1cWVRZ3JxRm5qSncwSndHRVZF?oc=5"
         }
       ]
     },
@@ -801,27 +843,6 @@
       ]
     },
     {
-      "id": "ct-3c0706a4ee",
-      "headline": "A 17-year-old faces arraignment on murder charges in death of Liang Jie Cai",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Connecticut",
-      "county": "Statewide",
-      "category": "COURT",
-      "publishedAt": "2026-12-14T09:00:53+00:00",
-      "publishedDisplay": "Dec 14 · 4:00 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0Nnb0NVY2dUMVZlb2RGSGZ2V2ZRdkhtbVBKSS13cklfeVZld0N0cFFHRElOYWxGaTZsWUZtRHpvSnAtY21qZkxFbEZyazk2WEVGZFVkcktMdjRpR3VMMENOTG9PS19MWFMwdlRjVEhGRW9RVXNEanozN2FMdkx0cEtpdmk3NnduWXVXeklKN3NvdWtobmlobGdBcU9keE5qUVNSRGJxYWluLWZNOFNUTHRB?oc=5",
-      "primaryPublisher": "NBC News",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC News",
-          "title": "A 17-year-old faces arraignment on murder charges in death of Liang Jie Cai",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0Nnb0NVY2dUMVZlb2RGSGZ2V2ZRdkhtbVBKSS13cklfeVZld0N0cFFHRElOYWxGaTZsWUZtRHpvSnAtY21qZkxFbEZyazk2WEVGZFVkcktMdjRpR3VMMENOTG9PS19MWFMwdlRjVEhGRW9RVXNEanozN2FMdkx0cEtpdmk3NnduWXVXeklKN3NvdWtobmlobGdBcU9keE5qUVNSRGJxYWluLWZNOFNUTHRB?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-ea92ca7075",
       "headline": "Southington Town Council tables decision to add more firefighter staffing after deadly fire",
       "summary": "A deadly house fire in Southington has renewed calls for more firefighters as the Town Council met to reconsider a $3.03 million federal grant that could provide around-the-clock staffing at one of the town’s fire stations. The council met Monday night to revisit its decision to seek a reduction in a federal...",
@@ -881,27 +902,6 @@
           "publisher": "WFSB 3",
           "title": "Injuries reported in multi-car crash on I-91 in New Haven",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMG9XczBaVUZ5REZ6emFPNWlTdjJEamZid0MtZU02SS0xQTVVR1BQT1RpSG0tUTRRZVNkZlFWbzYtbVZ2VThmTTJPNG44NXFGYl9jRUltbTZ1ZjVkRWRBRm4wamRrRlZ1WElXdHhFLTBYQ2dHMEJWSGg3R3hzOFJDcjdoR3o0UUJp0gGcAUFVX3lxTE93SjNtQkt2VHo4Z28xQ01VT3I4d0hQZVYwY0pYZUFzR1NwUHpQVE45ZmE0VWZ2ckU5VDJoVkpUQUpKVHpxaEJDYWpsUVJCbS1lR3VLREpJYU1wWWlsMmNOYThESmxuNWM2b0d3U0NVdjdlcGJHQWJKaTRvVmVYZ0hvb2paY2Rfc2JjUk9oM0ZHRFVrakxQdUZvYzNucQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-11b16c76c7",
-      "headline": "Heating oil truck, greenhouse fire closes Summit Road in Cheshire",
-      "summary": "A heating oil truck and greenhouse fire has closed Summit Road in Cheshire on Sunday. Police said officers are on the scene of the fire at a Summit Road address. Firefighters, fire marshals and officials with the Department of Energy and Environmental Protection are also there. According to police, both the...",
-      "imageUrl": "https://media.nbcconnecticut.com/2019/09/cheshire-police-generic.jpg?quality=85&strip=all&fit=1200,675",
-      "town": "Cheshire",
-      "county": "New Haven County",
-      "category": "ALERT",
-      "publishedAt": "2026-12-13T20:28:45+00:00",
-      "publishedDisplay": "Dec 13 · 3:28 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/heating-oil-truck-greenhouse-fire-closes-summit-road-in-cheshire/3805613/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Heating oil truck, greenhouse fire closes Summit Road in Cheshire",
-          "url": "https://www.nbcconnecticut.com/news/local/heating-oil-truck-greenhouse-fire-closes-summit-road-in-cheshire/3805613/"
         }
       ]
     }
