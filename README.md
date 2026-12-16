@@ -2,7 +2,9 @@
 
 **Live Connecticut Crime, Highway & Public Safety Wire — Zero API Keys, Zero Monthly Hosting Cost.**
 
-Hosted by **ConnecticutianX**, this static site combines a **Modern Newsroom** design (`connecticutianx.com`) with an **hourly automated Connecticut News Wire** (`data/wire.json`), Day/Night Edition mode, and ready-to-monetize slots for email capture, local business sponsors, and commuter/home safety gear.
+Hosted by **ConnecticutianX**, this static site combines a **Modern Newsroom** design (`connecticutianx.com`) with an **hourly automated 169-town Connecticut News Wire** (`data/wire.json`), auto-synced playable **YouTube Shorts** (`data/featured.json`), a mobile-first **Slide-Up Share Sheet**, Night/Day Edition mode (Night default), and ready-to-monetize slots for email capture, local business sponsors, and commuter/home safety gear.
+
+Every hourly GitHub Actions update uses `[skip ci]` so Netlify builds cost **$0 / 0 credits**, while the site fetches the newest `wire.json` and `featured.json` straight from GitHub with automatic local fallback.
 
 ---
 
