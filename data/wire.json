@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T15:28:57.142912+00:00",
-  "updatedDisplay": "DEC 16 · 10:28 AM EST",
+  "updatedAt": "2026-12-16T16:20:18.904278+00:00",
+  "updatedDisplay": "DEC 16 · 11:20 AM EST",
   "feedsScanned": 7,
   "storyCount": 40,
   "multiSourceCount": 7,
@@ -252,27 +252,6 @@
       ]
     },
     {
-      "id": "ct-d173ecfca0",
-      "headline": "Troop C Log: The Latest CT State Police Arrests In Tolland County",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Tolland",
-      "county": "Tolland County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-15T14:02:38+00:00",
-      "publishedDisplay": "Dec 15 · 9:02 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb2ZBWFNsN2VVR19UUFdGcnRIX0NoUmo4RkhUQWFIY0FpZW1JamFMUXhhYjdQM2pSczlMVUctWEtoaTZmczFqVnRYQkVGR2pFVTFCTEROVm0wZnNqU0tTczRoMEFfRTVZZk80UXluRm9aaERxNWMydlk5dXltMWVoZ0dhOHB3WjdpUHZSV1M2VFpNeV82U1ZvY0k0NXBNUG_SAbYBQVVfeXFMTWFhc1hRS0h2NDA1VzhYWW9ES3NTYV9xRjhiSUljcEhiXzg4WGM0UVVvMVdtay01UV9IM0hhV2swSUdxZXoxWkIwVTFZOWVjOWlDeWJXeGRoTFcyWUJGVlZJdks2Z21MMWlrOHIyZlM2QTVibG5kSVJvUzktZzBsbmx4WXA2bGc5ODd5UTNORUxBektkODNQMlFNRFlQS1dEOU9XazVvSC0xbkVWeFlwcFFzTXY0LWc?oc=5",
-      "primaryPublisher": "Patch",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "Patch",
-          "title": "Troop C Log: The Latest CT State Police Arrests In Tolland County",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb2ZBWFNsN2VVR19UUFdGcnRIX0NoUmo4RkhUQWFIY0FpZW1JamFMUXhhYjdQM2pSczlMVUctWEtoaTZmczFqVnRYQkVGR2pFVTFCTEROVm0wZnNqU0tTczRoMEFfRTVZZk80UXluRm9aaERxNWMydlk5dXltMWVoZ0dhOHB3WjdpUHZSV1M2VFpNeV82U1ZvY0k0NXBNUG_SAbYBQVVfeXFMTWFhc1hRS0h2NDA1VzhYWW9ES3NTYV9xRjhiSUljcEhiXzg4WGM0UVVvMVdtay01UV9IM0hhV2swSUdxZXoxWkIwVTFZOWVjOWlDeWJXeGRoTFcyWUJGVlZJdks2Z21MMWlrOHIyZlM2QTVibG5kSVJvUzktZzBsbmx4WXA2bGc5ODd5UTNORUxBektkODNQMlFNRFlQS1dEOU9XazVvSC0xbkVWeFlwcFFzTXY0LWc?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-11ab7005d5",
       "headline": "Former Connecticut lawmaker appeals campaign finance fraud conviction",
       "summary": "",
@@ -431,6 +410,27 @@
           "publisher": "House.gov",
           "title": "RELEASE: On Sandy Hook Anniversary, Gottheimer Introduces New Legislation to Keep Guns Out of Children's Hands",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlduM0NWNnR4YkNpREZ5TUtDR3JKdDJBZEwzNUtDV2d3LWpUMFF5THotNUc3VS0zaGFYZU9RenAyVXlxYkFjaGlqbnNjYlZ0VFZSYzhtSzVreWItZHZNd1BxZWpzRWZ4dk1Xb3V6d0Z3cHVkQUY5cmNMRVY0WjhVYjFEZ0dGSlA5cjVwNmV3bWprcWlUZWJvYzBzd2RJN3I4eHQ5LUVpSkhkUzNKQ3dCcUVNU3hJbDZjNGRKWjYyU0dsTHpNVElFUkYxdHJBWFlPTTExUHRJUEd3QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-2b8f357390",
+      "headline": "Missing Woodstock man found dead after multi-day search, state police say",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Woodstock",
+      "county": "Windham County",
+      "category": "ALERT",
+      "publishedAt": "2026-12-14T22:07:00+00:00",
+      "publishedDisplay": "Dec 14 · 5:07 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONlgwNm9ENTh4ZHFYN3VXdk9Gc1RQX0hjbzE1NmhweTZ2bnNOOS1jOHdCSWFGbkVGWURkSXhLU2tfOXdfMEtCTzREemhmVzVYcnpWOEtxb2pOYkFsRjRpbXpCSmtrdFgtNk94cUpvSXgyQjcwTHlOM0tHZy1UMC1Ob2RYOEJtd9IBmgFBVV95cUxQcndSbnJ5SWJPVUpQTjZLRXdFOVlJMXRSZ19EaUl0aTJ5SmxXbDNQSFN4MEdtaGR4ck9qQnJxc2VLX3pyUTJkU2NXWEVlRzhkWlVxVzZOUnZyTUVuQjdKZDBFNXdmaDlRLWo5cHdleUtkaEN5Tl9kN0hhTFh5bHgxWVQteG9NajNIc0M0RTlNb1RUeHFJenBMMDh3?oc=5",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Missing Woodstock man found dead after multi-day search, state police say",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONlgwNm9ENTh4ZHFYN3VXdk9Gc1RQX0hjbzE1NmhweTZ2bnNOOS1jOHdCSWFGbkVGWURkSXhLU2tfOXdfMEtCTzREemhmVzVYcnpWOEtxb2pOYkFsRjRpbXpCSmtrdFgtNk94cUpvSXgyQjcwTHlOM0tHZy1UMC1Ob2RYOEJtd9IBmgFBVV95cUxQcndSbnJ5SWJPVUpQTjZLRXdFOVlJMXRSZ19EaUl0aTJ5SmxXbDNQSFN4MEdtaGR4ck9qQnJxc2VLX3pyUTJkU2NXWEVlRzhkWlVxVzZOUnZyTUVuQjdKZDBFNXdmaDlRLWo5cHdleUtkaEN5Tl9kN0hhTFh5bHgxWVQteG9NajNIc0M0RTlNb1RUeHFJenBMMDh3?oc=5"
         }
       ]
     },
