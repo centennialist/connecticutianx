@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,7 +8,7 @@
     name="description"
     content="ConnecticutianX (connecticutianx.com) — live Connecticut crime, highway traffic, and Superior Court dispatches across all 169 towns, plus 30-second vertical reels and The Weekly Briefing."
   />
-  <meta name="theme-color" content="#F5F7FA" id="meta-theme-color" />
+  <meta name="theme-color" content="#0B1120" id="meta-theme-color" />
   <link rel="icon" type="image/png" href="assets/crest-emblem.png" />
   <link rel="canonical" href="https://connecticutianx.com/" />
 
@@ -51,14 +51,14 @@
     }
   </script>
 
-  <!-- Prevent flash on Night Mode reload -->
+  <!-- Default to Dark Mode; switch to Light Mode only if saved -->
   <script>
     (function () {
       try {
-        if (localStorage.getItem('ctx-theme') === 'dark') {
-          document.documentElement.setAttribute('data-theme', 'dark');
+        if (localStorage.getItem('ctx-theme') === 'light') {
+          document.documentElement.removeAttribute('data-theme');
           var meta = document.getElementById('meta-theme-color');
-          if (meta) meta.setAttribute('content', '#0B1120');
+          if (meta) meta.setAttribute('content', '#F5F7FA');
         }
       } catch (e) {}
     })();
@@ -126,10 +126,10 @@
           type="button"
           class="btn btn-outline btn-xs"
           id="theme-toggle-btn"
-          aria-pressed="false"
-          aria-label="Toggle night mode"
+          aria-pressed="true"
+          aria-label="Toggle day or night mode"
         >
-          NIGHT MODE
+          DAY MODE
         </button>
         <a href="#weekly-briefing" class="btn btn-crimson btn-xs header-cta-btn">Weekly Briefing</a>
         <button
@@ -146,17 +146,24 @@
     </div>
   </header>
 
-  <!-- Mobile Navigation Drawer -->
-  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
-    <ul class="mobile-drawer-links">
-      <li><a href="#top" class="drawer-link">Front Page <span>&rarr;</span></a></li>
-      <li><a href="#ct-map-panel" class="drawer-link">CT County Map <span>&rarr;</span></a></li>
-      <li><a href="#watch-reels" class="drawer-link">Featured Reels <span>&rarr;</span></a></li>
-      <li><a href="#live-wire" class="drawer-link">Live CT Wire <span>&rarr;</span></a></li>
-      <li><a href="#weekly-briefing" class="drawer-link">Weekly Briefing <span>&rarr;</span></a></li>
-      <li><a href="advertise.html" class="drawer-link">Advertise / Media Kit <span>&rarr;</span></a></li>
-    </ul>
-    <a href="#weekly-briefing" class="btn btn-crimson drawer-link">Get the Weekly Briefing Free</a>
+  <!-- Mobile Slide-Over Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Navigation menu" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-header">
+        <span class="brand-wordmark" style="font-size:1.12rem;">Connecticutian<span class="brand-x">X</span></span>
+        <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close navigation menu">&times;</button>
+      </div>
+      <ul class="mobile-drawer-links">
+        <li><a href="#top" class="drawer-link">Front Page <span>&rarr;</span></a></li>
+        <li><a href="#ct-map-panel" class="drawer-link">CT County Map <span>&rarr;</span></a></li>
+        <li><a href="#watch-reels" class="drawer-link">Featured Reels <span>&rarr;</span></a></li>
+        <li><a href="#live-wire" class="drawer-link">Live CT Wire <span>&rarr;</span></a></li>
+        <li><a href="#weekly-briefing" class="drawer-link">Weekly Briefing <span>&rarr;</span></a></li>
+        <li><a href="advertise.html" class="drawer-link">Advertise / Media Kit <span>&rarr;</span></a></li>
+      </ul>
+      <a href="#weekly-briefing" class="btn btn-crimson drawer-link">Get the Weekly Briefing Free</a>
+    </div>
   </div>
 
   <main>

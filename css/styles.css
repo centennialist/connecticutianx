@@ -505,57 +505,77 @@ button {
   }
 }
 
+#ct-map-panel,
+#watch-reels,
+#live-wire,
+#weekly-briefing,
+#sponsor-inquiry,
+#advertise {
+  scroll-margin-top: 76px;
+}
+
 .mobile-drawer {
   display: none;
   position: fixed;
-  top: 66px;
-  left: 0;
-  right: 0;
-  z-index: 44;
-  background: var(--surface);
-  border-bottom: 1px solid var(--border-strong);
-  box-shadow: var(--shadow-md);
-  padding: 16px;
-  flex-direction: column;
-  gap: 12px;
-}
-
-@media (max-width: 520px) {
-  .header-inner {
-    min-height: 58px;
-    gap: 8px;
-  }
-  .brand-lockup {
-    gap: 8px;
-    min-width: 0;
-    flex-shrink: 1;
-  }
-  .brand-crest-img {
-    width: 32px;
-    height: 32px;
-  }
-  .brand-wordmark {
-    font-size: 1.04rem;
-  }
-  .brand-sub {
-    font-size: 0.54rem;
-  }
-  .header-actions {
-    gap: 6px;
-    flex-shrink: 0;
-  }
-  .header-actions .btn-xs,
-  .mobile-menu-btn {
-    padding: 5px 8px;
-    font-size: 0.64rem;
-  }
-  .mobile-drawer {
-    top: 58px;
-  }
+  inset: 0;
+  z-index: 95;
+  overscroll-behavior: contain;
 }
 
 .mobile-drawer.is-open {
   display: flex;
+  justify-content: flex-end;
+}
+
+.mobile-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.mobile-drawer-panel {
+  position: relative;
+  z-index: 2;
+  width: min(320px, 86vw);
+  height: 100vh;
+  height: 100dvh;
+  overflow-y: auto;
+  background: var(--surface);
+  border-left: 1px solid var(--border-strong);
+  padding: 18px 18px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: -12px 0 36px rgba(0, 0, 0, 0.45);
+}
+
+.mobile-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.mobile-drawer-close {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--surface-tint);
+  color: var(--ink);
+  font-size: 1.4rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-drawer-close:hover {
+  background: var(--crimson);
+  border-color: var(--crimson);
+  color: #FFFFFF;
 }
 
 .mobile-drawer-links {
@@ -2190,4 +2210,119 @@ textarea.input-field {
 
 .welcome-skip-btn:hover {
   color: var(--crimson);
+}
+
+/* ==========================================================================
+   Mobile Responsive Overrides (Placed Last to Win Cascade Cleanly)
+   ========================================================================== */
+@media (max-width: 767px) {
+  .top-wire-bar {
+    display: none;
+  }
+
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 60;
+  }
+
+  body {
+    padding-top: 66px;
+  }
+
+  .filter-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    max-width: 100%;
+    padding-bottom: 2px;
+  }
+
+  .filter-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filter-tab {
+    min-height: 32px;
+    padding: 5px 10px;
+    font-size: 0.74rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .news-card-sources {
+    display: none;
+  }
+
+  .town-badge,
+  .cat-badge,
+  .multi-source-badge {
+    font-size: 0.58rem;
+    padding: 2px 6px;
+  }
+
+  .lead-photo-badges {
+    top: 10px;
+    left: 10px;
+    gap: 4px;
+  }
+
+  .map-corridor-chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    max-width: 100%;
+    padding-bottom: 2px;
+  }
+
+  .map-corridor-chips::-webkit-scrollbar {
+    display: none;
+  }
+
+  .map-chip {
+    padding: 3px 7px;
+    font-size: 0.62rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  body {
+    padding-top: 58px;
+  }
+  .header-inner {
+    min-height: 58px;
+    gap: 8px;
+  }
+  .brand-lockup {
+    gap: 8px;
+    min-width: 0;
+    flex-shrink: 1;
+  }
+  .brand-crest-img {
+    width: 32px;
+    height: 32px;
+  }
+  .brand-wordmark {
+    font-size: 1.04rem;
+  }
+  .brand-sub {
+    font-size: 0.54rem;
+  }
+  .header-actions {
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .header-actions .btn-xs,
+  .mobile-menu-btn {
+    padding: 5px 8px;
+    font-size: 0.64rem;
+  }
 }

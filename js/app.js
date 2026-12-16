@@ -241,19 +241,30 @@ document.addEventListener('DOMContentLoaded', async () => {
   // Mobile Menu Drawer (shared across index.html and advertise.html)
   const mobileToggle = document.getElementById('mobile-menu-toggle');
   const mobileDrawer = document.getElementById('mobile-drawer');
+  const mobileDrawerClose = document.getElementById('mobile-drawer-close');
 
   function setDrawerOpen(open) {
-    mobileDrawer?.classList.toggle('is-open', open);
-    mobileDrawer?.setAttribute('aria-hidden', String(!open));
+    if (!mobileDrawer) return;
+    mobileDrawer.classList.toggle('is-open', open);
+    mobileDrawer.setAttribute('aria-hidden', String(!open));
     mobileToggle?.setAttribute('aria-expanded', String(open));
+    if (open) {
+      document.body.classList.add('modal-open');
+      mobileDrawerClose?.focus();
+    } else {
+      const anyModalOpen = document.querySelector('.modal-backdrop.is-open, .welcome-overlay.is-open');
+      if (!anyModalOpen) document.body.classList.remove('modal-open');
+    }
   }
 
   mobileToggle?.addEventListener('click', () => {
-    setDrawerOpen(!mobileDrawer.classList.contains('is-open'));
+    setDrawerOpen(!mobileDrawer?.classList.contains('is-open'));
   });
 
-  document.querySelectorAll('.drawer-link').forEach((link) => {
-    link.addEventListener('click', () => setDrawerOpen(false));
+  mobileDrawerClose?.addEventListener('click', () => setDrawerOpen(false));
+
+  mobileDrawer?.querySelectorAll('[data-close-drawer], .drawer-link').forEach((el) => {
+    el.addEventListener('click', () => setDrawerOpen(false));
   });
 
   document.addEventListener('keydown', (e) => {

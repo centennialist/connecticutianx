@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,17 +8,17 @@
     name="description"
     content="Sponsor ConnecticutianX (connecticutianx.com) — reach 285K+ monthly local Connecticut viewers across Fairfield, New Haven & Hartford counties."
   />
-  <meta name="theme-color" content="#F5F7FA" id="meta-theme-color" />
+  <meta name="theme-color" content="#0B1120" id="meta-theme-color" />
   <link rel="icon" type="image/png" href="assets/crest-emblem.png" />
   <link rel="canonical" href="https://connecticutianx.com/advertise.html" />
 
   <script>
     (function () {
       try {
-        if (localStorage.getItem('ctx-theme') === 'dark') {
-          document.documentElement.setAttribute('data-theme', 'dark');
+        if (localStorage.getItem('ctx-theme') === 'light') {
+          document.documentElement.removeAttribute('data-theme');
           var meta = document.getElementById('meta-theme-color');
-          if (meta) meta.setAttribute('content', '#0B1120');
+          if (meta) meta.setAttribute('content', '#F5F7FA');
         }
       } catch (e) {}
     })();
@@ -63,8 +63,8 @@
       </nav>
 
       <div class="header-actions">
-        <button type="button" class="btn btn-outline btn-xs" id="theme-toggle-btn" aria-pressed="false">
-          NIGHT MODE
+        <button type="button" class="btn btn-outline btn-xs" id="theme-toggle-btn" aria-pressed="true">
+          DAY MODE
         </button>
         <a href="#sponsor-inquiry" class="btn btn-crimson btn-xs header-cta-btn">Request Media Kit</a>
         <button type="button" class="mobile-menu-btn" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">
@@ -74,14 +74,21 @@
     </div>
   </header>
 
-  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
-    <ul class="mobile-drawer-links">
-      <li><a href="index.html" class="drawer-link">Front Page <span>&rarr;</span></a></li>
-      <li><a href="index.html#live-wire" class="drawer-link">Live CT Wire <span>&rarr;</span></a></li>
-      <li><a href="index.html#watch-reels" class="drawer-link">Featured Reels <span>&rarr;</span></a></li>
-      <li><a href="#sponsor-inquiry" class="drawer-link">Reserve Sponsorship <span>&rarr;</span></a></li>
-    </ul>
-    <a href="#sponsor-inquiry" class="btn btn-crimson drawer-link">Request Media Kit &rarr;</a>
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Navigation menu" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-header">
+        <span class="brand-wordmark" style="font-size:1.12rem;">Connecticutian<span class="brand-x">X</span></span>
+        <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close navigation menu">&times;</button>
+      </div>
+      <ul class="mobile-drawer-links">
+        <li><a href="index.html" class="drawer-link">Front Page <span>&rarr;</span></a></li>
+        <li><a href="index.html#live-wire" class="drawer-link">Live CT Wire <span>&rarr;</span></a></li>
+        <li><a href="index.html#watch-reels" class="drawer-link">Featured Reels <span>&rarr;</span></a></li>
+        <li><a href="#sponsor-inquiry" class="drawer-link">Reserve Sponsorship <span>&rarr;</span></a></li>
+      </ul>
+      <a href="#sponsor-inquiry" class="btn btn-crimson drawer-link">Request Media Kit &rarr;</a>
+    </div>
   </div>
 
   <main>
