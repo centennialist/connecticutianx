@@ -20,7 +20,7 @@ export const SITE_CONFIG = {
   // Optional Traffic & View Tracking (leave blank if using Cloudflare Web Analytics auto-inject or Netlify Analytics)
   analytics: {
     cloudflareBeaconToken: '',
-    ga4MeasurementId: ''
+    ga4MeasurementId: 'G-ZHJ2CS9PHK'
   },
   // Presenting Sponsor Banner (displayed cleanly below the Live CT News Wire)
   // Swap these fields when a Connecticut business books the slot:
