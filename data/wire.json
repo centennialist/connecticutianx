@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17T08:37:45.940314+00:00",
-  "updatedDisplay": "DEC 17 · 3:37 AM EST",
+  "updatedAt": "2026-12-17T09:33:15.994058+00:00",
+  "updatedDisplay": "DEC 17 · 4:33 AM EST",
   "feedsScanned": 7,
-  "storyCount": 34,
+  "storyCount": 33,
   "multiSourceCount": 6,
   "items": [
     {
@@ -201,6 +201,27 @@
           "publisher": "NBC CT",
           "title": "Crash closes Route 272 in both directions in Torrington",
           "url": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/"
+        }
+      ]
+    },
+    {
+      "id": "ct-30e82536b0",
+      "headline": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
+      "summary": "",
+      "imageUrl": "",
+      "town": "New Haven",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-15T23:53:00+00:00",
+      "publishedDisplay": "Dec 15 · 6:53 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5"
         }
       ]
     },
@@ -566,27 +587,6 @@
       ]
     },
     {
-      "id": "ct-72aedca9a3",
-      "headline": "Today in History: Sandy Hook Elementary School shooting",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Sandy Hook",
-      "county": "Fairfield County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T09:30:13+00:00",
-      "publishedDisplay": "Dec 14 · 4:30 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU0tQRE42S2JjbWtjbkxhSlBMQ2hNYkc0aFF5emNZeVVaUFhieGFBaFYteTI3bC02TEJxcFJXeGNXcnZEbzRIMTIzUUNGVEllc21vM21LeGh5WlpBYi1WY200elJrNy16VFhvVmNmdktENVhVS2dMWGxkeTF1QXRwT0NNLU05dDg?oc=5",
-      "primaryPublisher": "Chicago Tribune",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "Chicago Tribune",
-          "title": "Today in History: Sandy Hook Elementary School shooting",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU0tQRE42S2JjbWtjbkxhSlBMQ2hNYkc0aFF5emNZeVVaUFhieGFBaFYteTI3bC02TEJxcFJXeGNXcnZEbzRIMTIzUUNGVEllc21vM21LeGh5WlpBYi1WY200elJrNy16VFhvVmNmdktENVhVS2dMWGxkeTF1QXRwT0NNLU05dDg?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-f6eba1cef6",
       "headline": "Connecticut unemployment system shutdown leaves claimants worried about payments",
       "summary": "The system was taken offline to prevent the theft of unemployment funds and could remain down for several days. Less than two weeks before Christmas, thousands of people who rely on unemployment benefits in Connecticut are left wondering when they’ll receive their next payment after the state shut down its...",
@@ -604,27 +604,6 @@
           "publisher": "NBC CT",
           "title": "Connecticut unemployment system shutdown leaves claimants worried about payments",
           "url": "https://www.nbcconnecticut.com/news/local/connecticut-unemployment-system-shutdown-leaves-claimants-worried-about-payments/3805889/"
-        }
-      ]
-    },
-    {
-      "id": "ct-5f5292a24f",
-      "headline": "Remembering the victims of the Sandy Hook shooting, 14 years later",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Sandy Hook",
-      "county": "Fairfield County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T09:07:14+00:00",
-      "publishedDisplay": "Dec 14 · 4:07 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWlFneDZGZFZVUDN3Tlo3aVZSaVNOU1g4Ync4cERKV1l5akhWMHhzZVl3cERMbmwwZ1k2VW5lbnRHdXdlT2l0ZEZKSEJQS0VUWEVPT1paVEsxMXpuSFFUTmdqZkZEMTVvT0JZQlJibnpPLWtaUzVFVlRuZkJmY1hfR2xPcGlwUmJjTHFKT1ZaZlFoNjRoOWRpaGhkaW1iUkxDV3ZoU2NR0gGrAUFVX3lxTE50c2x2TmM1Q2x1N0tjYzktSlRLaTJBNV96X1RWLVlXaVU0SUpKWFNkeUFmSUdGTHpfM2Zac2w0ZlZhT2hCeUlxYTd2aVhuNkN5ZWRpNHJReUg1MTdEMHp5UXRaSy1UVHl0d1ItY09UcE15Vm1oZTBCQnNzRmFMam1NdDRXaEhXSUVqMVB3WVMzY09RM1hIdU15Tkp3N1V2bktIamJ1N3F1aXdPSQ?oc=5",
-      "primaryPublisher": "WTNH 8",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WTNH 8",
-          "title": "Remembering the victims of the Sandy Hook shooting, 14 years later",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWlFneDZGZFZVUDN3Tlo3aVZSaVNOU1g4Ync4cERKV1l5akhWMHhzZVl3cERMbmwwZ1k2VW5lbnRHdXdlT2l0ZEZKSEJQS0VUWEVPT1paVEsxMXpuSFFUTmdqZkZEMTVvT0JZQlJibnpPLWtaUzVFVlRuZkJmY1hfR2xPcGlwUmJjTHFKT1ZaZlFoNjRoOWRpaGhkaW1iUkxDV3ZoU2NR0gGrAUFVX3lxTE50c2x2TmM1Q2x1N0tjYzktSlRLaTJBNV96X1RWLVlXaVU0SUpKWFNkeUFmSUdGTHpfM2Zac2w0ZlZhT2hCeUlxYTd2aVhuNkN5ZWRpNHJReUg1MTdEMHp5UXRaSy1UVHl0d1ItY09UcE15Vm1oZTBCQnNzRmFMam1NdDRXaEhXSUVqMVB3WVMzY09RM1hIdU15Tkp3N1V2bktIamJ1N3F1aXdPSQ?oc=5"
         }
       ]
     },
