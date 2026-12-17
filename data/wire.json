@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T15:28:08.545302+00:00",
-  "updatedDisplay": "DEC 17 · 10:28 AM EST",
+  "updatedAt": "2026-12-17T16:27:36.834110+00:00",
+  "updatedDisplay": "DEC 17 · 11:27 AM EST",
   "feedsScanned": 7,
-  "storyCount": 37,
-  "multiSourceCount": 7,
+  "storyCount": 36,
+  "multiSourceCount": 6,
   "items": [
     {
       "id": "ct-ee97284988",
@@ -357,27 +357,6 @@
       ]
     },
     {
-      "id": "ct-30e82536b0",
-      "headline": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
-      "summary": "",
-      "imageUrl": "",
-      "town": "New Haven",
-      "county": "New Haven County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-15T23:53:00+00:00",
-      "publishedDisplay": "Dec 15 · 6:53 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-f0403e8020",
       "headline": "Driver killed in Newtown head-on crash on Toddy Hill Road, police say",
       "summary": "",
@@ -415,17 +394,12 @@
       "publishedDisplay": "Dec 15 · 9:03 AM EST",
       "primaryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG1sZE9UMjhmeTBlck5hYTNYbWpvbWI4Y21lNHc1UUlaUGk0ZkFIdnZaYkRHWTZnazFXSmxLNl9IbUI2TkI1b0lxakIwUWZ4Qmc0TDJua29tMEVfVjZYZTFpUWg0dXNHdEpmRGVReEtwRlh3SHZBUi1xZHFtWi1tdzRKaHRoUm1VVXUyanlvNmNuaWpWRUE3cDZxeG91bjhoMVBTSE8wdEJDeXfSAbABQVVfeXFMTkxMZ3J4V2ljWG9PZmpKOVhoTDBERnEzbXhSOW1YOGxzVDZMdFlSa3J2ZlNYR1M5d1doa3hjRjRDUzBBMi1raE5fR2o1RUx0eG5EdjBCZURTVTdfR19Dejc4dWZhaDZkUGNQWWtEdHdpZVEwVWRIbkRzRXp5dUVsUjFvUDFubnBNUk96TEdyQlA4T1RUTV8xa1U2RHk2OTFFNmMtNkpDZ3hXdTNuMmtZS00?oc=5",
       "primaryPublisher": "WTNH 8",
-      "sourceCount": 2,
+      "sourceCount": 1,
       "sources": [
         {
           "publisher": "WTNH 8",
           "title": "Multi-vehicle crash shuts down Route 15 North in New Haven",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG1sZE9UMjhmeTBlck5hYTNYbWpvbWI4Y21lNHc1UUlaUGk0ZkFIdnZaYkRHWTZnazFXSmxLNl9IbUI2TkI1b0lxakIwUWZ4Qmc0TDJua29tMEVfVjZYZTFpUWg0dXNHdEpmRGVReEtwRlh3SHZBUi1xZHFtWi1tdzRKaHRoUm1VVXUyanlvNmNuaWpWRUE3cDZxeG91bjhoMVBTSE8wdEJDeXfSAbABQVVfeXFMTkxMZ3J4V2ljWG9PZmpKOVhoTDBERnEzbXhSOW1YOGxzVDZMdFlSa3J2ZlNYR1M5d1doa3hjRjRDUzBBMi1raE5fR2o1RUx0eG5EdjBCZURTVTdfR19Dejc4dWZhaDZkUGNQWWtEdHdpZVEwVWRIbkRzRXp5dUVsUjFvUDFubnBNUk96TEdyQlA4T1RUTV8xa1U2RHk2OTFFNmMtNkpDZ3hXdTNuMmtZS00?oc=5"
-        },
-        {
-          "publisher": "New Haven Register",
-          "title": "I-91 south in New Haven reopens after multi-vehicle crash",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOFdWZkxoSGFURFJDcmlKb0duMnVQT2dFM3puWWlWdXdqZ3h2VjZhUHNJcjZ5ZWM5R0wxdGF2UkRPYTRMNFJyVDJkN0dtTW1ETWF6eXdjRUhlX1RuenpnM0FwaFRjRmlKMlh2bmhuLVV1Q3FueHRtOWNzenNDaTkxTXNHUVZmOFdWNXBpMzhJWmIxaTdNTVE?oc=5"
         }
       ]
     },
@@ -544,10 +518,15 @@
       "category": "TRAFFIC",
       "publishedAt": "2026-12-14T23:13:19+00:00",
       "publishedDisplay": "Dec 14 · 6:13 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLTdjaTNCaUZLOUVDdnFQYzN0dVdjQVBtbXIxaVU0eVFQY1FTTG5JMEtDR2NVWTBiU0tmaVJSeVRtcDRtS1JUaWxOcXkwV2xnUHBBX0dlUEVNZkI0SUQ5dWNTc1QyTE93TmhadmJXcGZjR0NrUFZjYnRxdWlVLTJMRU5hRGdyNW5pTHBjYW9peEpKQVJGNGdFVE0xWmJDOHNDQm5TaFNn?oc=5",
-      "primaryPublisher": "Greenwich Time",
-      "sourceCount": 2,
+      "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTlhjSFFNZXNxU0R2M1dISmJPZ3ZJaXplUl9xbEhPNU5pSlhZM0ZFYWFsTG9scWYxTmxGS1dxQmFVN2xLWkNmS0NhbnFwSmJCdERTX3pKRVRZZTdxdDhCVlF2YnB4alQ3bDdJMXFwZC1wanZjNi1md3NVZXlhUWYyQUN1eDFrT2VoSm1YZllIN1F4LVUyaWpncDN5SHlEdFJU?oc=5",
+      "primaryPublisher": "CT Insider",
+      "sourceCount": 3,
       "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "Pennsylvania man cited in Merritt Parkway gas tanker crash at Connecticut-New York line, police say",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTlhjSFFNZXNxU0R2M1dISmJPZ3ZJaXplUl9xbEhPNU5pSlhZM0ZFYWFsTG9scWYxTmxGS1dxQmFVN2xLWkNmS0NhbnFwSmJCdERTX3pKRVRZZTdxdDhCVlF2YnB4alQ3bDdJMXFwZC1wanZjNi1md3NVZXlhUWYyQUN1eDFrT2VoSm1YZllIN1F4LVUyaWpncDN5SHlEdFJU?oc=5"
+        },
         {
           "publisher": "Greenwich Time",
           "title": "Pennsylvania man cited in Merritt Parkway gas tanker crash at Connecticut-New York line, police say",
