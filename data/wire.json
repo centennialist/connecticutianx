@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T17:22:57.122896+00:00",
-  "updatedDisplay": "DEC 17 · 12:22 PM EST",
+  "updatedAt": "2026-12-17T18:22:51.187517+00:00",
+  "updatedDisplay": "DEC 17 · 1:22 PM EST",
   "feedsScanned": 7,
-  "storyCount": 33,
-  "multiSourceCount": 6,
+  "storyCount": 28,
+  "multiSourceCount": 2,
   "items": [
     {
       "id": "ct-ee97284988",
@@ -52,8 +52,8 @@
       "headline": "Icy conditions cause traffic issues on Merritt Parkway",
       "summary": "Icy conditions slowed traffic on the Merritt Parkway in Greenwich on Thursday morning.",
       "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//URATBEGINFAIHKLQOTBAUYRPY4.jpg?auth=67553884a3a7c6b436dacd3dc502cbfff918e2bf6a98753aacc360adf9edb2c9&smart=false",
-      "town": "Greenwich",
-      "county": "Fairfield County",
+      "town": "Merritt Parkway",
+      "county": "Statewide / Highway",
       "category": "TRAFFIC",
       "publishedAt": "2026-12-17T12:09:54+00:00",
       "publishedDisplay": "Dec 17 · 7:09 AM EST",
@@ -132,9 +132,51 @@
       ]
     },
     {
+      "id": "ct-ae5eba5de6",
+      "headline": "Fairfield crash data points to I-95 exits as fatal crash hot spots",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Fairfield",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-17T09:18:12+00:00",
+      "publishedDisplay": "Dec 17 · 4:18 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3d0UEZBYkRQLXhiZTlmLWdCc1RpRXFWcDRrVG5LZS1ZZHQtcDVpSlB6RVhsX1M5ai1UOUc2SW14Z3laZ000b0RxNWltclotY2g0MFpqN05ROENpRV8xclJRUDJMUnF1RG5rN1pmTGNQa3phUjRYMFljT2RvQWJNdXUwSFRRS0ZQZlBPX2kySDhqSE5ZbXJRSg?oc=5",
+      "primaryPublisher": "CT Insider",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "Fairfield crash data points to I-95 exits as fatal crash hot spots",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3d0UEZBYkRQLXhiZTlmLWdCc1RpRXFWcDRrVG5LZS1ZZHQtcDVpSlB6RVhsX1M5ai1UOUc2SW14Z3laZ000b0RxNWltclotY2g0MFpqN05ROENpRV8xclJRUDJMUnF1RG5rN1pmTGNQa3phUjRYMFljT2RvQWJNdXUwSFRRS0ZQZlBPX2kySDhqSE5ZbXJRSg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-7acac9a13b",
+      "headline": "1 person seriously injured after crash in Wolcott",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Wolcott",
+      "county": "New Haven County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-17T03:50:58+00:00",
+      "publishedDisplay": "Dec 16 · 10:50 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFBlczI5anFweUFRdTdsaGpGMzRwbzlxRzJOWDZUZzFNSklZYkJhQjVQcUVVbWh2RkVPZTNwQWtRTG1ETldvTTVtazJBekowT3o5OGMtWTBINmVFU0tfTWRqYUFEWEhiY2NPcGFPMlBQcHVwX2hSUEJoa2hxUVpZWWMzM3RZeTVvdXN4bm9lWEp3enp6MnAxeW5XNDV1eHN6cFHSAacBQVVfeXFMUHhTWS1rdUJSenlMWkoxRTN3T3RBOExtN3BkbGVLa2VqcE9KM3VwR1dWbHI3WEJsM0tpSGxDM0JLWnlCQnRXUzVtTjZQUkt6TXJVSnM1N1VHM2w4enYxY2FXTDZMRVNtdGtzckx4cDNpbnUzaE5MSUlKT2tBVHhoYzE3TWxfcVRZaUJ6VE12S1hidUxVdXY5TG5nY3JGWUtfNXdfZDFuQ2c?oc=5",
+      "primaryPublisher": "WTNH 8",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "1 person seriously injured after crash in Wolcott",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFBlczI5anFweUFRdTdsaGpGMzRwbzlxRzJOWDZUZzFNSklZYkJhQjVQcUVVbWh2RkVPZTNwQWtRTG1ETldvTTVtazJBekowT3o5OGMtWTBINmVFU0tfTWRqYUFEWEhiY2NPcGFPMlBQcHVwX2hSUEJoa2hxUVpZWWMzM3RZeTVvdXN4bm9lWEp3enp6MnAxeW5XNDV1eHN6cFHSAacBQVVfeXFMUHhTWS1rdUJSenlMWkoxRTN3T3RBOExtN3BkbGVLa2VqcE9KM3VwR1dWbHI3WEJsM0tpSGxDM0JLWnlCQnRXUzVtTjZQUkt6TXJVSnM1N1VHM2w4enYxY2FXTDZMRVNtdGtzckx4cDNpbnUzaE5MSUlKT2tBVHhoYzE3TWxfcVRZaUJ6VE12S1hidUxVdXY5TG5nY3JGWUtfNXdfZDFuQ2c?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-835a23bb56",
       "headline": "Multiple people taken to hospital after head-on crash on Wolcott Road",
-      "summary": "Two adults and a juvenile were taken to the hospital for injuries after a head-on crash in Wolcott, police said. Police said the crash happened on Wolcott Road (Route 69) and involved a pick-up truck and a car. According to police, a car was traveling south with a male driver and female passenger inside. The truck,...",
+      "summary": "Multiple people were taken to the hospital after a head-on crash near 1300 Wolcott Road, Chief Stephens said.",
       "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//ECXEHPEWZNHFBM46NR2IETDZX4.jpeg?auth=5555223b7853c2404577e2e19cc11a116b1cc21ba7e4ce62b894497819d7daa8&smart=false",
       "town": "Wolcott",
       "county": "New Haven County",
@@ -143,64 +185,33 @@
       "publishedDisplay": "Dec 16 · 10:39 PM EST",
       "primaryUrl": "https://www.wfsb.com/2026/12/17/multiple-people-taken-hospital-after-head-on-crash-wolcott-road/",
       "primaryPublisher": "WFSB 3",
-      "sourceCount": 2,
+      "sourceCount": 1,
       "sources": [
         {
           "publisher": "WFSB 3",
           "title": "Multiple people taken to hospital after head-on crash on Wolcott Road",
           "url": "https://www.wfsb.com/2026/12/17/multiple-people-taken-hospital-after-head-on-crash-wolcott-road/"
-        },
-        {
-          "publisher": "NBC CT",
-          "title": "Multiple people injured in head-on crash: Wolcott police",
-          "url": "https://www.nbcconnecticut.com/news/local/multiple-people-injured-in-head-on-crash-wolcott-police/3806584/"
         }
       ]
     },
     {
       "id": "ct-cab338cf6f",
       "headline": "Man arrested for DUI after crash on I-91 in Middletown",
-      "summary": "A man was arrested for a DUI after a crash on I-91 in Middletown.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//5NPYARN2YBHUFKSXTWVPLHB3FI.png?auth=dd02d44ea060b4ba010ebcd6a82f2adf504120ce1bb6550b44d59cee7a07ec8e&smart=false",
+      "summary": "",
+      "imageUrl": "",
       "town": "Middletown",
       "county": "Middlesex County",
       "category": "TRAFFIC",
-      "publishedAt": "2026-12-17T03:30:49+00:00",
+      "publishedAt": "2026-12-17T03:30:00+00:00",
       "publishedDisplay": "Dec 16 · 10:30 PM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/17/man-arrested-dui-after-crash-i-91-middletown/",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM21pM2lYS0hHSmM1bjBURklyOGhQZEpmbzRJblBBbEg3WlMzMWkybE1vOWE4R3BLQlNHWllycUdrMFZpLVh2YTJyQ1lvLUlsRE9kYWg3Tkxub29pdG4yZFF1dG4taTQyVjJHMDFQSFVJY1h5ZUpidlBqRHRIbllTaG1od9IBlwFBVV95cUxQSGpSaFhyN044YUpyWEpoQUhndGpBang2dVcxYko3Vm9oM2FqZ1NPM2xXY0tIbE1XMHBxbkN3YUJ3U015WVdFMXVENG5KQ1FjaTlmXzNWbXBSTzItQnZWdTJoaXdEM1Q3eGh6UjJ3djlsLV8yMDJhRl9TcXQxb083clB4NlJ5Q2tkeDM4VVRqdHVoZ2xMYnV3?oc=5",
       "primaryPublisher": "WFSB 3",
       "sourceCount": 1,
       "sources": [
         {
           "publisher": "WFSB 3",
           "title": "Man arrested for DUI after crash on I-91 in Middletown",
-          "url": "https://www.wfsb.com/2026/12/17/man-arrested-dui-after-crash-i-91-middletown/"
-        }
-      ]
-    },
-    {
-      "id": "ct-c785e7b278",
-      "headline": "Kosta Diamantis to return to United States in January",
-      "summary": "NEW HAVEN, Conn. (WTNH) -- Former Deputy State Budget Director Kosta Diamantis will voluntarily return to the United States in January, his attorney said Wednesday. Diamantis had fled to Greece in September ahead of his sentencing on federal corruption charges. A judge sentenced him in absentia to seven years in...",
-      "imageUrl": "https://www.wtnh.com/wp-content/uploads/sites/100/2024/05/AP24137718617861.jpg?w=900",
-      "town": "New Haven",
-      "county": "New Haven County",
-      "category": "COURT",
-      "publishedAt": "2026-12-16T21:17:07+00:00",
-      "publishedDisplay": "Dec 16 · 4:17 PM EST",
-      "primaryUrl": "https://www.wtnh.com/news/connecticut/kosta-diamantis-to-return-to-united-states-in-january/",
-      "primaryPublisher": "WTNH 8",
-      "sourceCount": 2,
-      "sources": [
-        {
-          "publisher": "WTNH 8",
-          "title": "Kosta Diamantis to return to United States in January",
-          "url": "https://www.wtnh.com/news/connecticut/kosta-diamantis-to-return-to-united-states-in-january/"
-        },
-        {
-          "publisher": "NBC CT",
-          "title": "Kosta Diamantis' attorney says he plans to return to the US in January",
-          "url": "https://www.nbcconnecticut.com/news/local/kosta-diamantis-attorney-says-he-plans-to-return-to-the-us-in-january/3806448/"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM21pM2lYS0hHSmM1bjBURklyOGhQZEpmbzRJblBBbEg3WlMzMWkybE1vOWE4R3BLQlNHWllycUdrMFZpLVh2YTJyQ1lvLUlsRE9kYWg3Tkxub29pdG4yZFF1dG4taTQyVjJHMDFQSFVJY1h5ZUpidlBqRHRIbllTaG1od9IBlwFBVV95cUxQSGpSaFhyN044YUpyWEpoQUhndGpBang2dVcxYko3Vm9oM2FqZ1NPM2xXY0tIbE1XMHBxbkN3YUJ3U015WVdFMXVENG5KQ1FjaTlmXzNWbXBSTzItQnZWdTJoaXdEM1Q3eGh6UjJ3djlsLV8yMDJhRl9TcXQxb083clB4NlJ5Q2tkeDM4VVRqdHVoZ2xMYnV3?oc=5"
         }
       ]
     },
@@ -226,23 +237,23 @@
       ]
     },
     {
-      "id": "ct-3dbfc1a85e",
-      "headline": "NY man dies after car catches fire in head-on Newtown crash, police say",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Newtown",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-16T21:24:37+00:00",
-      "publishedDisplay": "Dec 16 · 4:24 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa2NfYjFpcjFlQ1kycHlvVVlyNnF3TzJ5VXFCT3JZYk5xZFdfbGw1amNLRE9HS29jcUdNUmZYNzhINDA2Vk4wRVBudFN6MFhDSHRFZ2lacC1FUnV3UGw0eVJ6VV9HazZIUlZ2Y0l0a3lfbkgtbXRnYTc1eGxrU3EwZVFvQ21sU0gtNEd2NmYza3RLYXQyd2M4?oc=5",
-      "primaryPublisher": "News-Times",
+      "id": "ct-c785e7b278",
+      "headline": "Kosta Diamantis to return to United States in January",
+      "summary": "NEW HAVEN, Conn. (WTNH) -- Former Deputy State Budget Director Kosta Diamantis will voluntarily return to the United States in January, his attorney said Wednesday. Diamantis had fled to Greece in September ahead of his sentencing on federal corruption charges. A judge sentenced him in absentia to seven years in...",
+      "imageUrl": "https://www.wtnh.com/wp-content/uploads/sites/100/2024/05/AP24137718617861.jpg?w=900",
+      "town": "New Haven",
+      "county": "New Haven County",
+      "category": "COURT",
+      "publishedAt": "2026-12-16T21:17:07+00:00",
+      "publishedDisplay": "Dec 16 · 4:17 PM EST",
+      "primaryUrl": "https://www.wtnh.com/news/connecticut/kosta-diamantis-to-return-to-united-states-in-january/",
+      "primaryPublisher": "WTNH 8",
       "sourceCount": 1,
       "sources": [
         {
-          "publisher": "News-Times",
-          "title": "NY man dies after car catches fire in head-on Newtown crash, police say",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa2NfYjFpcjFlQ1kycHlvVVlyNnF3TzJ5VXFCT3JZYk5xZFdfbGw1amNLRE9HS29jcUdNUmZYNzhINDA2Vk4wRVBudFN6MFhDSHRFZ2lacC1FUnV3UGw0eVJ6VV9HazZIUlZ2Y0l0a3lfbkgtbXRnYTc1eGxrU3EwZVFvQ21sU0gtNEd2NmYza3RLYXQyd2M4?oc=5"
+          "publisher": "WTNH 8",
+          "title": "Kosta Diamantis to return to United States in January",
+          "url": "https://www.wtnh.com/news/connecticut/kosta-diamantis-to-return-to-united-states-in-january/"
         }
       ]
     },
@@ -270,26 +281,21 @@
     {
       "id": "ct-152946e22d",
       "headline": "Route 272 in Torrington closed in both directions after overnight crash",
-      "summary": "Both sides of Route 272 in Torrington remain closed after a crash overnight. The crash was first reported by CTRoads around 11:20 p.m. on Tuesday. As of Wednesday morning, Route 272 still remains closed in both directions between Stillwater Pond Road and Hodges Hill Road. There is no estimate for the duration of...",
-      "imageUrl": "https://media.nbcconnecticut.com/2019/09/POLICE-LIGHTS-Connecticut.jpg?quality=85&strip=all&fit=1200,675",
+      "summary": "",
+      "imageUrl": "",
       "town": "Torrington",
       "county": "Litchfield County",
       "category": "TRAFFIC",
       "publishedAt": "2026-12-16T09:11:00+00:00",
       "publishedDisplay": "Dec 16 · 4:11 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 2,
+      "primaryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeXEwcGlrRWJSNnJLMEdUR09JUXJqVmJaWlVMejdqTTJWUU82THFZMVJ3TzB4NFlCUHdUbXBMWG03THltdW80VnAtMU42YnN3bl9Wd0NQNHpYb2xhRkRVdFNoWUw3ZjRIZ3NWQ1E0TUViMF9Nby1ZNEREM243ZTgyNkFjODkyXzlpaUZ6cE44S1hXQdIBpgFBVV95cUxOaUF5REZUVGVNb2tYZHV5WTd6bmxOc2UzVGVPdFc3UjF0aGNSLWt5cVNtWXhxUHV0SE85cWF5aFRic3lpelNYZ3FKU3pFQVdzaUh6ZktKM1lSdnJtdXQ1cnpfSl9ma1pMNWV3b1B6TGtzRXd0RzIwWVdpVFJUbUVyYU9GaFptRzF0Zm5feTI0NnlvTHRxRmU4OXozbXJwYXYxMUJyOWFB?oc=5",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
       "sources": [
         {
           "publisher": "WFSB 3",
           "title": "Route 272 in Torrington closed in both directions after overnight crash",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeXEwcGlrRWJSNnJLMEdUR09JUXJqVmJaWlVMejdqTTJWUU82THFZMVJ3TzB4NFlCUHdUbXBMWG03THltdW80VnAtMU42YnN3bl9Wd0NQNHpYb2xhRkRVdFNoWUw3ZjRIZ3NWQ1E0TUViMF9Nby1ZNEREM243ZTgyNkFjODkyXzlpaUZ6cE44S1hXQdIBpgFBVV95cUxOaUF5REZUVGVNb2tYZHV5WTd6bmxOc2UzVGVPdFc3UjF0aGNSLWt5cVNtWXhxUHV0SE85cWF5aFRic3lpelNYZ3FKU3pFQVdzaUh6ZktKM1lSdnJtdXQ1cnpfSl9ma1pMNWV3b1B6TGtzRXd0RzIwWVdpVFJUbUVyYU9GaFptRzF0Zm5feTI0NnlvTHRxRmU4OXozbXJwYXYxMUJyOWFB?oc=5"
-        },
-        {
-          "publisher": "NBC CT",
-          "title": "Crash closes Route 272 in both directions in Torrington",
-          "url": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/"
         }
       ]
     },
@@ -311,27 +317,6 @@
           "publisher": "News-Times",
           "title": "Danbury man beat 11-year-old with hose after DCF warned about 'illegal punishment,' warrant says",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQXEtVTFOZXVzQXRsN3d4TDI4ZG5PR0E0SUxRX2tYd0tZSFJxWG0zU0NkTXVScTFaZEJvbmZIaVFZUEpxVERfdFFUUk5id0x2ZHA5aEhWZFRPLVBpU0FzaENVUDU0SDd1Y2l5M3l2OUJiZXRoS2RVTUt0OWpHeDlWTlZ2Qy1TY0haWEhMa2pUQWJTMDVlLU1xWjVRRnc3cjY3cmFvOQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-b397f9f553",
-      "headline": "Former East Windsor teacher accused of AI-generated sexually explicit images of minors remains on $1M bond",
-      "summary": "Former East Windsor High teacher Christopher Gold Thomas faces a possession of child sex abuse materials charge, where police say he took publicly available images of children and used AI to make them sexually explicit. He now remains on a $1 million bond after a hearing Thursday. It’s the next step in a unique...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/12/53485677146-1080pnbcstations.jpg?quality=85&strip=all&fit=1920,1080",
-      "town": "East Windsor",
-      "county": "Hartford County",
-      "category": "COURT",
-      "publishedAt": "2026-12-16T06:24:51+00:00",
-      "publishedDisplay": "Dec 16 · 1:24 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/former-teacher-accused-of-ai-generated-sexually-explicit-images-of-minors-remains-on-1-million-bond/3806511/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Former East Windsor teacher accused of AI-generated sexually explicit images of minors remains on $1M bond",
-          "url": "https://www.nbcconnecticut.com/news/local/former-teacher-accused-of-ai-generated-sexually-explicit-images-of-minors-remains-on-1-million-bond/3806511/"
         }
       ]
     },
@@ -446,95 +431,6 @@
       ]
     },
     {
-      "id": "ct-bd532efa81",
-      "headline": "Crash closes Route 8 northbound in Trumbull: State police",
-      "summary": "An adult male was pronounced dead after a crash on Route 8 northbound in Trumbull Monday morning. The crash happened around 8:30 a.m. around Exit 6 and involved two vehicles. According to Connecticut state police, a Volvo tractor trailer was parked in the right shoulder of the highway after a mechanical issue. A...",
-      "imageUrl": "https://media.nbcconnecticut.com/2022/07/connecticut-state-police-generic.jpg?quality=85&strip=all&fit=4032,3024",
-      "town": "Trumbull",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T06:35:54+00:00",
-      "publishedDisplay": "Dec 15 · 1:35 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Shelton man dead after Route 8 crash in Trumbull: State Police",
-          "url": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/"
-        }
-      ]
-    },
-    {
-      "id": "ct-afbc77502e",
-      "headline": "RELEASE: On Sandy Hook Anniversary, Gottheimer Introduces New Legislation to Keep Guns Out of Children's Hands",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Sandy Hook",
-      "county": "Fairfield County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-15T04:14:46+00:00",
-      "publishedDisplay": "Dec 14 · 11:14 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlduM0NWNnR4YkNpREZ5TUtDR3JKdDJBZEwzNUtDV2d3LWpUMFF5THotNUc3VS0zaGFYZU9RenAyVXlxYkFjaGlqbnNjYlZ0VFZSYzhtSzVreWItZHZNd1BxZWpzRWZ4dk1Xb3V6d0Z3cHVkQUY5cmNMRVY0WjhVYjFEZ0dGSlA5cjVwNmV3bWprcWlUZWJvYzBzd2RJN3I4eHQ5LUVpSkhkUzNKQ3dCcUVNU3hJbDZjNGRKWjYyU0dsTHpNVElFUkYxdHJBWFlPTTExUHRJUEd3QQ?oc=5",
-      "primaryPublisher": "House.gov",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "House.gov",
-          "title": "RELEASE: On Sandy Hook Anniversary, Gottheimer Introduces New Legislation to Keep Guns Out of Children's Hands",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlduM0NWNnR4YkNpREZ5TUtDR3JKdDJBZEwzNUtDV2d3LWpUMFF5THotNUc3VS0zaGFYZU9RenAyVXlxYkFjaGlqbnNjYlZ0VFZSYzhtSzVreWItZHZNd1BxZWpzRWZ4dk1Xb3V6d0Z3cHVkQUY5cmNMRVY0WjhVYjFEZ0dGSlA5cjVwNmV3bWprcWlUZWJvYzBzd2RJN3I4eHQ5LUVpSkhkUzNKQ3dCcUVNU3hJbDZjNGRKWjYyU0dsTHpNVElFUkYxdHJBWFlPTTExUHRJUEd3QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-26f9293843",
-      "headline": "Connecticut unemployment outage: How to avoid scams and protect your credit",
-      "summary": "Connecticut’s unemployment system remains offline as a potential cyberattack is investigated, prompting warnings about scams targeting people waiting for services to return. The state’s Department of Labor said it will not call people to ask for personal information. It also said text messages claiming an...",
-      "imageUrl": "https://media.nbcconnecticut.com/2024/03/Scams.jpg?quality=85&strip=all&fit=3983,2240",
-      "town": "Connecticut",
-      "county": "Statewide",
-      "category": "ALERT",
-      "publishedAt": "2026-12-15T02:53:00+00:00",
-      "publishedDisplay": "Dec 14 · 9:53 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/connecticut-unemployment-outage-how-to-avoid-scams-and-protect-your-credit/3806062/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Connecticut unemployment outage: How to avoid scams and protect your credit",
-          "url": "https://www.nbcconnecticut.com/news/local/connecticut-unemployment-outage-how-to-avoid-scams-and-protect-your-credit/3806062/"
-        }
-      ]
-    },
-    {
-      "id": "ct-dfb3829ae1",
-      "headline": "Pennsylvania man cited in Merritt Parkway gas tanker crash at Connecticut-New York line, police say",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Merritt Parkway",
-      "county": "Statewide / Highway",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-14T23:13:19+00:00",
-      "publishedDisplay": "Dec 14 · 6:13 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLTdjaTNCaUZLOUVDdnFQYzN0dVdjQVBtbXIxaVU0eVFQY1FTTG5JMEtDR2NVWTBiU0tmaVJSeVRtcDRtS1JUaWxOcXkwV2xnUHBBX0dlUEVNZkI0SUQ5dWNTc1QyTE93TmhadmJXcGZjR0NrUFZjYnRxdWlVLTJMRU5hRGdyNW5pTHBjYW9peEpKQVJGNGdFVE0xWmJDOHNDQm5TaFNn?oc=5",
-      "primaryPublisher": "Greenwich Time",
-      "sourceCount": 2,
-      "sources": [
-        {
-          "publisher": "Greenwich Time",
-          "title": "Pennsylvania man cited in Merritt Parkway gas tanker crash at Connecticut-New York line, police say",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLTdjaTNCaUZLOUVDdnFQYzN0dVdjQVBtbXIxaVU0eVFQY1FTTG5JMEtDR2NVWTBiU0tmaVJSeVRtcDRtS1JUaWxOcXkwV2xnUHBBX0dlUEVNZkI0SUQ5dWNTc1QyTE93TmhadmJXcGZjR0NrUFZjYnRxdWlVLTJMRU5hRGdyNW5pTHBjYW9peEpKQVJGNGdFVE0xWmJDOHNDQm5TaFNn?oc=5"
-        },
-        {
-          "publisher": "Stamford Advocate",
-          "title": "Pennsylvania man cited in Merritt Parkway gas tanker crash at Connecticut-New York line, police say",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMVFhUDZnZi03ZmczM0J0LVV5TnpEbnVPXzRkSFVPRExPSkF4OC1iai1sSkNiODVlY3lzYmNhdkxwTlFkbTdCZmZKZTdJV003SGViRlNFN0N1VXdPWW5Kb0ZmVVBJUnZWYjZmSG9HNDJ5QmtMOWE3M0ZNMzJ1Yk1RSzB6Z0RaT1R5S2RBU1UyYjlBYzU2MGl1ZVRoS2tfRl9fQVdwSG5qMFVMdw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-d4405acd8c",
       "headline": "Probable cause hearing still undecided for Danbury woman charged in 2018 newborn death",
       "summary": "",
@@ -558,21 +454,21 @@
     {
       "id": "ct-5830ddad6f",
       "headline": "West Hartford police investigate M&T Bank robbery",
-      "summary": "West Hartford police are investigating after a robbery occurred at M&T Bank in West Hartford on Friday. Officers responded to 714 North Main Street just before 4 pm. for a robbery complaint. According to police a male suspect had entered the bank and gave the teller a note that demanded money and indicated that he...",
-      "imageUrl": "https://media.nbcconnecticut.com/2022/03/West-Hartford-Police.webp?fit=975,548&quality=85&strip=all",
+      "summary": "",
+      "imageUrl": "",
       "town": "West Hartford",
       "county": "Hartford County",
       "category": "CRIME",
       "publishedAt": "2026-12-14T22:59:26+00:00",
       "publishedDisplay": "Dec 14 · 5:59 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/west-hartford-police-investigate-mt-bank-robbery/3805874/",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2lpOC1FV1pkWW5WTkRYV0FiaDhTQzFUd2tpbHNFZHB4djlnOXZHVGx1ZUZOTHNmQ1B1STlPdHlFWlhnajVWRFN5RHhQalVwa2V5YlBWWmhSMWxrM2pLczBjQlR0aW1xNXVIMnVSMWFRaVlOeURoT2VRcHdBVVRHSlY0cUI1M25CS1FERGI4LXE5MUZyTFc5ZXViMmRJc0RC0gGoAUFVX3lxTFAwRUxBeFBENVFPczE0UkFtNVJMWHVIVXhkQnFUUlUxaS1kdlkzWm4teTROa0dRTy1NX2pITmdTeHVQOHNNQlFjbWNtRWhYMjFNQjI1M01uWXNFdXB0b0J6bnZRaFh4Q2pLclE1eWh3YlZsV1lMcGpGQlRFdmVzSmlyQkZBd2NQSW5UTDdKNzhWd3JzWGFRVzdMTlc0SkRHSnZ2aWVUQkxvMQ?oc=5",
       "primaryPublisher": "NBC CT",
       "sourceCount": 1,
       "sources": [
         {
           "publisher": "NBC CT",
           "title": "West Hartford police investigate M&T Bank robbery",
-          "url": "https://www.nbcconnecticut.com/news/local/west-hartford-police-investigate-mt-bank-robbery/3805874/"
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2lpOC1FV1pkWW5WTkRYV0FiaDhTQzFUd2tpbHNFZHB4djlnOXZHVGx1ZUZOTHNmQ1B1STlPdHlFWlhnajVWRFN5RHhQalVwa2V5YlBWWmhSMWxrM2pLczBjQlR0aW1xNXVIMnVSMWFRaVlOeURoT2VRcHdBVVRHSlY0cUI1M25CS1FERGI4LXE5MUZyTFc5ZXViMmRJc0RC0gGoAUFVX3lxTFAwRUxBeFBENVFPczE0UkFtNVJMWHVIVXhkQnFUUlUxaS1kdlkzWm4teTROa0dRTy1NX2pITmdTeHVQOHNNQlFjbWNtRWhYMjFNQjI1M01uWXNFdXB0b0J6bnZRaFh4Q2pLclE1eWh3YlZsV1lMcGpGQlRFdmVzSmlyQkZBd2NQSW5UTDdKNzhWd3JzWGFRVzdMTlc0SkRHSnZ2aWVUQkxvMQ?oc=5"
         }
       ]
     },
@@ -598,8 +494,8 @@
       ]
     },
     {
-      "id": "ct-9982eeb15b",
-      "headline": "Fiery tractor-trailer crash involving state police cruiser closes I-84 in Union",
+      "id": "ct-5731db1398",
+      "headline": "BODYCAM VIDEO: Tractor-trailer catches fire after crash involving state police cruiser on I-84 in Union",
       "summary": "",
       "imageUrl": "",
       "town": "Union",
@@ -607,15 +503,10 @@
       "category": "TRAFFIC",
       "publishedAt": "2026-12-14T17:53:06+00:00",
       "publishedDisplay": "Dec 14 · 12:53 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV09BN3h6QXZaM1F3Mlk4V0ZYSTZFVUhFVjZnUXktdGRzSlhHbDlOUVRYVTRSRUFmY1ZPQTBvUHNOWVQyREpmRlVsOEpydnFNOUR1NlJsd0Y4bnV3bG00NURvZzEtOUtLNXRwdVkyMjJBMU9aZjNsdDNxejlNUmhES055Z2swZGFRclpuLVhQZWl5R0dpdkJKMGtmelFBeWM0b0k2VnltWW9OYTBFYmtOWjZYY1ZUYktqUGVhamw0RW1EeTJTOXJhX213NNIB0wFBVV95cUxQX3dDdXlZVDhDdFVGRHpuWUk0ODRjMUxybndRWU9kVk9la3gxeE5EdWRPb1VTMTJYamxRYTQySUE5cjh1VHRSSHd2VjJ5MnJxYUd4QmxuN0RBbWFLVnNjX0dONXRaSWRYWEltTnhlMXRveVhXbzZQU2l0V3I1UlNWcDFqMU5LbkpSSzJpbDQ1NG9LQmNobnZLNmxHbFlEMjZ2YlBLb0dNUUpuWTdIYkZzSG1ET2djaGdmNVpKUDVEUmd4WU1DWUFxSHhRRThpempHU0ZF?oc=5",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 3,
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnA2ODJFbUNWN2JERUF4eDM5NXBmV2ZYUEY0eDUwMFpLWHlnbVdHVUR0VEdDN0toeGVSelp2Z1JjcHpkVDg2X2VETzBoRkNzMDBBM1J2NVE4UHFDeFhuNVNYbG5NaFhzcDB5SlBSUm56bV9aR0RacFhhbmJVYnZoZjlGMTU1VDFX0gGcAUFVX3lxTFBwdlhRRnA4elk0TllUN0dPZkp5cTZ2WExNQ1VlNTE4R0hjQU5vQkw1ZjRZUHl5YVRRS1JaN200dGdrS29zZmVnSHBXMFd4c1hWVEhSTWJDQ25hQWZKVUsxN0t0VzZXUThyYnJKRTJVQTNSSUd5bnVnV1lEZ240Tlc4aXdTREhUWjRaQk5GR1hVa05qMkN1YVh0ajh1Rw?oc=5",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 2,
       "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Fiery tractor-trailer crash involving state police cruiser closes I-84 in Union",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV09BN3h6QXZaM1F3Mlk4V0ZYSTZFVUhFVjZnUXktdGRzSlhHbDlOUVRYVTRSRUFmY1ZPQTBvUHNOWVQyREpmRlVsOEpydnFNOUR1NlJsd0Y4bnV3bG00NURvZzEtOUtLNXRwdVkyMjJBMU9aZjNsdDNxejlNUmhES055Z2swZGFRclpuLVhQZWl5R0dpdkJKMGtmelFBeWM0b0k2VnltWW9OYTBFYmtOWjZYY1ZUYktqUGVhamw0RW1EeTJTOXJhX213NNIB0wFBVV95cUxQX3dDdXlZVDhDdFVGRHpuWUk0ODRjMUxybndRWU9kVk9la3gxeE5EdWRPb1VTMTJYamxRYTQySUE5cjh1VHRSSHd2VjJ5MnJxYUd4QmxuN0RBbWFLVnNjX0dONXRaSWRYWEltTnhlMXRveVhXbzZQU2l0V3I1UlNWcDFqMU5LbkpSSzJpbDQ1NG9LQmNobnZLNmxHbFlEMjZ2YlBLb0dNUUpuWTdIYkZzSG1ET2djaGdmNVpKUDVEUmd4WU1DWUFxSHhRRThpempHU0ZF?oc=5"
-        },
         {
           "publisher": "WFSB 3",
           "title": "BODYCAM VIDEO: Tractor-trailer catches fire after crash involving state police cruiser on I-84 in Union",
@@ -629,107 +520,86 @@
       ]
     },
     {
-      "id": "ct-f6eba1cef6",
-      "headline": "Connecticut unemployment system shutdown leaves claimants worried about payments",
-      "summary": "The system was taken offline to prevent the theft of unemployment funds and could remain down for several days. Less than two weeks before Christmas, thousands of people who rely on unemployment benefits in Connecticut are left wondering when they’ll receive their next payment after the state shut down its...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/12/Screenshot-2026-12-14-165210.png?fit=1549,926&quality=85&strip=all",
-      "town": "Connecticut",
-      "county": "Statewide",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T09:27:16+00:00",
-      "publishedDisplay": "Dec 14 · 4:27 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/connecticut-unemployment-system-shutdown-leaves-claimants-worried-about-payments/3805889/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Connecticut unemployment system shutdown leaves claimants worried about payments",
-          "url": "https://www.nbcconnecticut.com/news/local/connecticut-unemployment-system-shutdown-leaves-claimants-worried-about-payments/3805889/"
-        }
-      ]
-    },
-    {
-      "id": "ct-ea92ca7075",
-      "headline": "Southington Town Council tables decision to add more firefighter staffing after deadly fire",
-      "summary": "A deadly house fire in Southington has renewed calls for more firefighters as the Town Council met to reconsider a $3.03 million federal grant that could provide around-the-clock staffing at one of the town’s fire stations. The council met Monday night to revisit its decision to seek a reduction in a federal...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/12/IMG_3638.jpg?quality=85&strip=all&fit=4032,3024",
-      "town": "Southington",
+      "id": "ct-a5aecfe121",
+      "headline": "South Windsor police arrest East Hartford man in connection with December 2025 Target armed robbery",
+      "summary": "",
+      "imageUrl": "",
+      "town": "East Hartford",
       "county": "Hartford County",
-      "category": "ALERT",
-      "publishedAt": "2026-12-14T03:57:56+00:00",
-      "publishedDisplay": "Dec 13 · 10:57 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/southington-town-council-to-reconsider-3-million-firefighter-staffing-grant-after-deadly-fire/3805814/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Southington Town Council tables decision to add more firefighter staffing after deadly fire",
-          "url": "https://www.nbcconnecticut.com/news/local/southington-town-council-to-reconsider-3-million-firefighter-staffing-grant-after-deadly-fire/3805814/"
-        }
-      ]
-    },
-    {
-      "id": "ct-705fd2bfad",
-      "headline": "Connecticut Department of Labor shuts down unemployment system site due to suspicious activity",
-      "summary": "The Connecticut Department of Labor (CTDOL) has shut down ReEmployCT, the state’s unemployment system, over what they called “suspicious activity.” According to Commissioner Danté Bartolomeo, CTDOL, along with state and federal partners, is investigating the potential of a cyberattack that used stolen identities to...",
-      "imageUrl": "https://media.nbcconnecticut.com/2019/09/department-of-labor.jpg?quality=85&strip=all&fit=1280,960",
-      "town": "Connecticut",
-      "county": "Statewide",
       "category": "CRIME",
-      "publishedAt": "2026-12-14T02:26:32+00:00",
-      "publishedDisplay": "Dec 13 · 9:26 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/connecticut-department-of-labor-shuts-down-unemployment-system-site-due-to-suspicious-activity/3805798/",
+      "publishedAt": "2026-12-14T19:16:00+00:00",
+      "publishedDisplay": "Dec 14 · 2:16 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTdNbXZxZjhjcWZqX1FNR1B5cGs0QmVPdEZBQWFMMTV0NmEyRFRHNUotUTN6RFJpZlZKdmhLdXZ2UFRaajc5ZVhsdVdTT2p3N0hCcWZHLXk0ejVHNkZCU09HUERhOWt2UHBqaUV4SXliSHRockptRUNrMEYtNmozX1VfdWVyMUcyTWg5LTZyYmdEM3NtZ191bkFNcmhJN3NocGJMcDBoUlc2SkFIeHhkYlcyTzFrNzNWbWI2MElIZXdFV0ZtNHd3UNIB3AFBVV95cUxNTVFCZ1R2SEIxMjhVRy1CWjZ5bkw3d01RdkRFTkNhSlNXU1VVbnFhMHNGd0F4bExQcXBSZWRYM3hhQlZLbE5iY19ybEh1bWd4MTU0SmxSVXNCX3MwMDNMMzBfcnZsQnlCSlVBZ2d2VHpFYjJmQkQ4ekJiT09McHlFSVNtZ3I5bjhaWEdtd3lZb2FPOW1icFJzTmNfYmwxcXdzeXl2TGgtVUtVQnBkWFVzUmdTOWtFVVA3VHJSV1dmMzgwbEdBREpWRFVfa1AtM2xkbkJyREJoZFNWcW1s?oc=5",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "South Windsor police arrest East Hartford man in connection with December 2025 Target armed robbery",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTdNbXZxZjhjcWZqX1FNR1B5cGs0QmVPdEZBQWFMMTV0NmEyRFRHNUotUTN6RFJpZlZKdmhLdXZ2UFRaajc5ZVhsdVdTT2p3N0hCcWZHLXk0ejVHNkZCU09HUERhOWt2UHBqaUV4SXliSHRockptRUNrMEYtNmozX1VfdWVyMUcyTWg5LTZyYmdEM3NtZ191bkFNcmhJN3NocGJMcDBoUlc2SkFIeHhkYlcyTzFrNzNWbWI2MElIZXdFV0ZtNHd3UNIB3AFBVV95cUxNTVFCZ1R2SEIxMjhVRy1CWjZ5bkw3d01RdkRFTkNhSlNXU1VVbnFhMHNGd0F4bExQcXBSZWRYM3hhQlZLbE5iY19ybEh1bWd4MTU0SmxSVXNCX3MwMDNMMzBfcnZsQnlCSlVBZ2d2VHpFYjJmQkQ4ekJiT09McHlFSVNtZ3I5bjhaWEdtd3lZb2FPOW1icFJzTmNfYmwxcXdzeXl2TGgtVUtVQnBkWFVzUmdTOWtFVVA3VHJSV1dmMzgwbEdBREpWRFVfa1AtM2xkbkJyREJoZFNWcW1s?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-dfb3829ae1",
+      "headline": "Pennsylvania man cited in Merritt Parkway gas tanker crash at Connecticut-New York line, police say",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Merritt Parkway",
+      "county": "Statewide / Highway",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-14T17:57:10+00:00",
+      "publishedDisplay": "Dec 14 · 12:57 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLTdjaTNCaUZLOUVDdnFQYzN0dVdjQVBtbXIxaVU0eVFQY1FTTG5JMEtDR2NVWTBiU0tmaVJSeVRtcDRtS1JUaWxOcXkwV2xnUHBBX0dlUEVNZkI0SUQ5dWNTc1QyTE93TmhadmJXcGZjR0NrUFZjYnRxdWlVLTJMRU5hRGdyNW5pTHBjYW9peEpKQVJGNGdFVE0xWmJDOHNDQm5TaFNn?oc=5",
+      "primaryPublisher": "Greenwich Time",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "Greenwich Time",
+          "title": "Pennsylvania man cited in Merritt Parkway gas tanker crash at Connecticut-New York line, police say",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLTdjaTNCaUZLOUVDdnFQYzN0dVdjQVBtbXIxaVU0eVFQY1FTTG5JMEtDR2NVWTBiU0tmaVJSeVRtcDRtS1JUaWxOcXkwV2xnUHBBX0dlUEVNZkI0SUQ5dWNTc1QyTE93TmhadmJXcGZjR0NrUFZjYnRxdWlVLTJMRU5hRGdyNW5pTHBjYW9peEpKQVJGNGdFVE0xWmJDOHNDQm5TaFNn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-bd532efa81",
+      "headline": "Crash closes Route 8 northbound in Trumbull: State police",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Trumbull",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-14T14:41:13+00:00",
+      "publishedDisplay": "Dec 14 · 9:41 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOU5SZHZLSGNibzZLYTd2TVMzQmlsa2ZGRXpmb1ZnZFN1aXRtRTFFWV9xTm5uQ1dQNGZEQWNCVHN5OGd1LVAyUjdSaEVQZnhvYm5iLW1uY3hfTjE2LThfSHhZODkyZ3ZkQTFIQUVkTGRVMjc3ZzZVTHJzczVxdHpOdjlncVAzYnpBN014MXIzTHhfYjJDZ3RpZF9LWU9Bbk560gGoAUFVX3lxTE0tRC1jVmNOeGg3V3FGV2ZZY0htT2Vva05aV1N6V1UwaDVRblVrNTlKS3Azdnl6eVdtb3pETkw2WTlQS3pJYzIyam5YcG8yUjVpb3lRODdMX29IREwtUUVlWEkwWThRYjd0QldHeVJCWlR2bk9UbWJMLWZ4VnlJeTByY1JYd1FwYUctOXBwRFQzc1R5M2NKZklab0xMRTBWTVhKMy1KeG5CNQ?oc=5",
       "primaryPublisher": "NBC CT",
       "sourceCount": 1,
       "sources": [
         {
           "publisher": "NBC CT",
-          "title": "Connecticut Department of Labor shuts down unemployment system site due to suspicious activity",
-          "url": "https://www.nbcconnecticut.com/news/local/connecticut-department-of-labor-shuts-down-unemployment-system-site-due-to-suspicious-activity/3805798/"
+          "title": "Crash closes Route 8 northbound in Trumbull: State police",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOU5SZHZLSGNibzZLYTd2TVMzQmlsa2ZGRXpmb1ZnZFN1aXRtRTFFWV9xTm5uQ1dQNGZEQWNCVHN5OGd1LVAyUjdSaEVQZnhvYm5iLW1uY3hfTjE2LThfSHhZODkyZ3ZkQTFIQUVkTGRVMjc3ZzZVTHJzczVxdHpOdjlncVAzYnpBN014MXIzTHhfYjJDZ3RpZF9LWU9Bbk560gGoAUFVX3lxTE0tRC1jVmNOeGg3V3FGV2ZZY0htT2Vva05aV1N6V1UwaDVRblVrNTlKS3Azdnl6eVdtb3pETkw2WTlQS3pJYzIyam5YcG8yUjVpb3lRODdMX29IREwtUUVlWEkwWThRYjd0QldHeVJCWlR2bk9UbWJMLWZ4VnlJeTByY1JYd1FwYUctOXBwRFQzc1R5M2NKZklab0xMRTBWTVhKMy1KeG5CNQ?oc=5"
         }
       ]
     },
     {
-      "id": "ct-11b16c76c7",
-      "headline": "Heating oil truck, greenhouse fire closes Summit Road in Cheshire",
-      "summary": "A heating oil truck and greenhouse fire has closed Summit Road in Cheshire on Sunday. Police said officers are on the scene of the fire at a Summit Road address. Firefighters, fire marshals and officials with the Department of Energy and Environmental Protection are also there. According to police, both the...",
-      "imageUrl": "https://media.nbcconnecticut.com/2019/09/cheshire-police-generic.jpg?quality=85&strip=all&fit=1200,675",
-      "town": "Cheshire",
-      "county": "New Haven County",
-      "category": "ALERT",
-      "publishedAt": "2026-12-13T03:28:45+00:00",
-      "publishedDisplay": "Dec 12 · 10:28 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/heating-oil-truck-greenhouse-fire-closes-summit-road-in-cheshire/3805613/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Heating oil truck, greenhouse fire closes Summit Road in Cheshire",
-          "url": "https://www.nbcconnecticut.com/news/local/heating-oil-truck-greenhouse-fire-closes-summit-road-in-cheshire/3805613/"
-        }
-      ]
-    },
-    {
-      "id": "ct-efd2abec2a",
-      "headline": "East Lyme firefighter dies in the line of duty: Union",
-      "summary": "An East Lyme firefighter died in the line of duty on Sunday, according to the local firefighter’s union. William “Wick” Haylon is being remembered for devoting “his life to his family and the service of others, a commitment that extended throughout his career and into the community he proudly called home,” East...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/12/william-haylon-east-lyme-firefighter.jpg?quality=85&strip=all&fit=1200,675",
-      "town": "East Lyme",
+      "id": "ct-58ac1bbaef",
+      "headline": "Man charged with OUI after crashing vehicle into New London CVS",
+      "summary": "",
+      "imageUrl": "",
+      "town": "New London",
       "county": "New London County",
-      "category": "ALERT",
-      "publishedAt": "2026-12-13T01:44:09+00:00",
-      "publishedDisplay": "Dec 12 · 8:44 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/east-lyme-firefighter-dies-in-the-line-of-duty-union/3805602/",
-      "primaryPublisher": "NBC CT",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-12T21:22:05+00:00",
+      "publishedDisplay": "Dec 12 · 4:22 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU19EME55cWNwd2V2d1dWM3dpZGpCTDhGSEJIc1pQbVRoUXptX2xHTUlZREhCR0pEbUppeHp3czl0RGk4MloxYzJybW1vbnktVUphR0g2cDFLOWpQRjFZYVRFZjlzd2xzMTQyLWV5bzlPaGxtM1lPMXM2Q1JmTnhQUzRfSVdoMmZIOEdmMXRILUhlb3NXdkhXWTcwRUdUd3F0TGVRX2ZNTVBYTzIxMC1KZlNuRdIBuAFBVV95cUxPUXFtQVRHSjBZS0thUzI3TmIwdkRQaE9ud195cmZMbnBRZlg4dHhIZldDaWVjeXFudXpTOG4wd2tIdkhFVGNhdHl4SG02aC1vdjVJWC1TS0MxSnZHSTNqajNJaHpWR2dDT0t2RU5SZVNVVnk5MTJQYjhxQ2RrejBFTDdkSFJoajFWOURmQnh6Z21fakJyWWRvSnB4Z1BGQnhDU2dmcUllajRtZEUzVktyUnA5a2N2aUNF?oc=5",
+      "primaryPublisher": "WTNH 8",
       "sourceCount": 1,
       "sources": [
         {
-          "publisher": "NBC CT",
-          "title": "East Lyme firefighter dies in the line of duty: Union",
-          "url": "https://www.nbcconnecticut.com/news/local/east-lyme-firefighter-dies-in-the-line-of-duty-union/3805602/"
+          "publisher": "WTNH 8",
+          "title": "Man charged with OUI after crashing vehicle into New London CVS",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU19EME55cWNwd2V2d1dWM3dpZGpCTDhGSEJIc1pQbVRoUXptX2xHTUlZREhCR0pEbUppeHp3czl0RGk4MloxYzJybW1vbnktVUphR0g2cDFLOWpQRjFZYVRFZjlzd2xzMTQyLWV5bzlPaGxtM1lPMXM2Q1JmTnhQUzRfSVdoMmZIOEdmMXRILUhlb3NXdkhXWTcwRUdUd3F0TGVRX2ZNTVBYTzIxMC1KZlNuRdIBuAFBVV95cUxPUXFtQVRHSjBZS0thUzI3TmIwdkRQaE9ud195cmZMbnBRZlg4dHhIZldDaWVjeXFudXpTOG4wd2tIdkhFVGNhdHl4SG02aC1vdjVJWC1TS0MxSnZHSTNqajNJaHpWR2dDT0t2RU5SZVNVVnk5MTJQYjhxQ2RrejBFTDdkSFJoajFWOURmQnh6Z21fakJyWWRvSnB4Z1BGQnhDU2dmcUllajRtZEUzVktyUnA5a2N2aUNF?oc=5"
         }
       ]
     }
