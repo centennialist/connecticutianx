@@ -1,10 +1,73 @@
 {
-  "updatedAt": "2026-12-17T11:24:27.469886+00:00",
-  "updatedDisplay": "DEC 17 · 6:24 AM EST",
+  "updatedAt": "2026-12-17T12:26:08.373121+00:00",
+  "updatedDisplay": "DEC 17 · 7:26 AM EST",
   "feedsScanned": 7,
-  "storyCount": 30,
+  "storyCount": 31,
   "multiSourceCount": 6,
   "items": [
+    {
+      "id": "ct-3867bd053e",
+      "headline": "Icy conditions cause traffic issues on Merritt Parkway",
+      "summary": "Icy conditions slowed traffic on the Merritt Parkway in Greenwich on Thursday morning.",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//URATBEGINFAIHKLQOTBAUYRPY4.jpg?auth=67553884a3a7c6b436dacd3dc502cbfff918e2bf6a98753aacc360adf9edb2c9&smart=false",
+      "town": "Greenwich",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-17T12:09:54+00:00",
+      "publishedDisplay": "Dec 17 · 7:09 AM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/17/icy-conditions-cause-traffic-issues-merritt-parkway/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Icy conditions cause traffic issues on Merritt Parkway",
+          "url": "https://www.wfsb.com/2026/12/17/icy-conditions-cause-traffic-issues-merritt-parkway/"
+        }
+      ]
+    },
+    {
+      "id": "ct-8d0e528cb8",
+      "headline": "Man accused of killing Middletown woman due in court on charges tied to police chase and shootout",
+      "summary": "Barrington Brown Jr., the man accused of killing a woman in Middletown before leading police on a chase that ended in a shootout, is due back in court Thursday.",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//EVDDIMWBIVCWZBLYCVS5WGJHZU.jpg?auth=9dd959c8076b5aa996211597ea58b1e8538ed725414b6e4f0eaa0a8295b7abfb&smart=false",
+      "town": "Middletown",
+      "county": "Middlesex County",
+      "category": "COURT",
+      "publishedAt": "2026-12-17T12:01:09+00:00",
+      "publishedDisplay": "Dec 17 · 7:01 AM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/17/man-accused-killing-middletown-woman-due-court-charges-tied-police-chase-shootout/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Man accused of killing Middletown woman due in court on charges tied to police chase and shootout",
+          "url": "https://www.wfsb.com/2026/12/17/man-accused-killing-middletown-woman-due-court-charges-tied-police-chase-shootout/"
+        }
+      ]
+    },
+    {
+      "id": "ct-463e9c8e5e",
+      "headline": "Stamford police make arrests following break-in, attempted theft, vandalism of 30 vehicles",
+      "summary": "STAMFORD, Conn. (WTNH) — Three Norwalk residents are facing charges after about 30 vehicles were affected by break-ins, attempted theft and vandalism on the morning of Nov. 23, police said. Norwalk police ordered arrest warrants for 23-year-old Anthony Lincoln Yetman and 20-year-old Kirvin Harley Galdamez. Jacqai...",
+      "imageUrl": "https://www.wtnh.com/wp-content/uploads/sites/100/2026/12/Stamford-vehicle-arrests.png?w=900",
+      "town": "Stamford",
+      "county": "Fairfield County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-17T11:29:33+00:00",
+      "publishedDisplay": "Dec 17 · 6:29 AM EST",
+      "primaryUrl": "https://www.wtnh.com/news/connecticut/fairfield/stamford-police-make-arrests-following-break-in-attempted-theft-vandalism-of-30-vehicles/",
+      "primaryPublisher": "WTNH 8",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "Stamford police make arrests following break-in, attempted theft, vandalism of 30 vehicles",
+          "url": "https://www.wtnh.com/news/connecticut/fairfield/stamford-police-make-arrests-following-break-in-attempted-theft-vandalism-of-30-vehicles/"
+        }
+      ]
+    },
     {
       "id": "ct-a4c680872a",
       "headline": "Shelton police urge residents to watch their packages after reports of multiple thefts",
@@ -27,29 +90,29 @@
       ]
     },
     {
-      "id": "ct-8d0e528cb8",
-      "headline": "Man accused of killing Middletown woman due in court on charges tied to police chase and shootout",
-      "summary": "Barrington Brown Jr., the man accused of killing a woman in Middletown before leading police on a chase that ended in a shootout, is due back in court Thursday.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//EVDDIMWBIVCWZBLYCVS5WGJHZU.jpg?auth=9dd959c8076b5aa996211597ea58b1e8538ed725414b6e4f0eaa0a8295b7abfb&smart=false",
-      "town": "Middletown",
-      "county": "Middlesex County",
-      "category": "COURT",
-      "publishedAt": "2026-12-17T09:46:59+00:00",
-      "publishedDisplay": "Dec 17 · 4:46 AM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/17/man-accused-killing-middletown-woman-due-court-charges-tied-police-chase-shootout/",
-      "primaryPublisher": "WFSB 3",
+      "id": "ct-ae5eba5de6",
+      "headline": "Fairfield crash data points to I-95 exits as fatal crash hot spots",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Fairfield",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-17T09:18:10+00:00",
+      "publishedDisplay": "Dec 17 · 4:18 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3d0UEZBYkRQLXhiZTlmLWdCc1RpRXFWcDRrVG5LZS1ZZHQtcDVpSlB6RVhsX1M5ai1UOUc2SW14Z3laZ000b0RxNWltclotY2g0MFpqN05ROENpRV8xclJRUDJMUnF1RG5rN1pmTGNQa3phUjRYMFljT2RvQWJNdXUwSFRRS0ZQZlBPX2kySDhqSE5ZbXJRSg?oc=5",
+      "primaryPublisher": "CT Insider",
       "sourceCount": 1,
       "sources": [
         {
-          "publisher": "WFSB 3",
-          "title": "Man accused of killing Middletown woman due in court on charges tied to police chase and shootout",
-          "url": "https://www.wfsb.com/2026/12/17/man-accused-killing-middletown-woman-due-court-charges-tied-police-chase-shootout/"
+          "publisher": "CT Insider",
+          "title": "Fairfield crash data points to I-95 exits as fatal crash hot spots",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3d0UEZBYkRQLXhiZTlmLWdCc1RpRXFWcDRrVG5LZS1ZZHQtcDVpSlB6RVhsX1M5ai1UOUc2SW14Z3laZ000b0RxNWltclotY2g0MFpqN05ROENpRV8xclJRUDJMUnF1RG5rN1pmTGNQa3phUjRYMFljT2RvQWJNdXUwSFRRS0ZQZlBPX2kySDhqSE5ZbXJRSg?oc=5"
         }
       ]
     },
     {
-      "id": "ct-8a309b958b",
-      "headline": "Multiple people injured in head-on crash: Wolcott police",
+      "id": "ct-835a23bb56",
+      "headline": "Multiple people taken to hospital after head-on crash on Wolcott Road",
       "summary": "Two adults and a juvenile were taken to the hospital for injuries after a head-on crash in Wolcott, police said. Police said the crash happened on Wolcott Road (Route 69) and involved a pick-up truck and a car. According to police, a car was traveling south with a male driver and female passenger inside. The truck,...",
       "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//ECXEHPEWZNHFBM46NR2IETDZX4.jpeg?auth=5555223b7853c2404577e2e19cc11a116b1cc21ba7e4ce62b894497819d7daa8&smart=false",
       "town": "Wolcott",
@@ -57,19 +120,19 @@
       "category": "TRAFFIC",
       "publishedAt": "2026-12-17T03:39:30+00:00",
       "publishedDisplay": "Dec 16 · 10:39 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/multiple-people-injured-in-head-on-crash-wolcott-police/3806584/",
-      "primaryPublisher": "NBC CT",
+      "primaryUrl": "https://www.wfsb.com/2026/12/17/multiple-people-taken-hospital-after-head-on-crash-wolcott-road/",
+      "primaryPublisher": "WFSB 3",
       "sourceCount": 2,
       "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Multiple people injured in head-on crash: Wolcott police",
-          "url": "https://www.nbcconnecticut.com/news/local/multiple-people-injured-in-head-on-crash-wolcott-police/3806584/"
-        },
         {
           "publisher": "WFSB 3",
           "title": "Multiple people taken to hospital after head-on crash on Wolcott Road",
           "url": "https://www.wfsb.com/2026/12/17/multiple-people-taken-hospital-after-head-on-crash-wolcott-road/"
+        },
+        {
+          "publisher": "NBC CT",
+          "title": "Multiple people injured in head-on crash: Wolcott police",
+          "url": "https://www.nbcconnecticut.com/news/local/multiple-people-injured-in-head-on-crash-wolcott-police/3806584/"
         }
       ]
     },
@@ -163,6 +226,27 @@
       ]
     },
     {
+      "id": "ct-c01da11152",
+      "headline": "Crash closes Route 272 in both directions in Torrington",
+      "summary": "Both sides of Route 272 in Torrington remain closed after a crash overnight. The crash was first reported by CTRoads around 11:20 p.m. on Tuesday. As of Wednesday morning, Route 272 still remains closed in both directions between Stillwater Pond Road and Hodges Hill Road. There is no estimate for the duration of...",
+      "imageUrl": "https://media.nbcconnecticut.com/2019/09/POLICE-LIGHTS-Connecticut.jpg?quality=85&strip=all&fit=1200,675",
+      "town": "Torrington",
+      "county": "Litchfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-16T10:41:24+00:00",
+      "publishedDisplay": "Dec 16 · 5:41 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "Crash closes Route 272 in both directions in Torrington",
+          "url": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/"
+        }
+      ]
+    },
+    {
       "id": "ct-766a27a886",
       "headline": "Danbury man beat 11-year-old with hose after DCF warned about 'illegal punishment,' warrant says",
       "summary": "",
@@ -205,48 +289,6 @@
       ]
     },
     {
-      "id": "ct-c01da11152",
-      "headline": "Crash closes Route 272 in both directions in Torrington",
-      "summary": "Both sides of Route 272 in Torrington remain closed after a crash overnight. The crash was first reported by CTRoads around 11:20 p.m. on Tuesday. As of Wednesday morning, Route 272 still remains closed in both directions between Stillwater Pond Road and Hodges Hill Road. There is no estimate for the duration of...",
-      "imageUrl": "https://media.nbcconnecticut.com/2019/09/POLICE-LIGHTS-Connecticut.jpg?quality=85&strip=all&fit=1200,675",
-      "town": "Torrington",
-      "county": "Litchfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-16T05:41:24+00:00",
-      "publishedDisplay": "Dec 16 · 12:41 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Crash closes Route 272 in both directions in Torrington",
-          "url": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/"
-        }
-      ]
-    },
-    {
-      "id": "ct-30e82536b0",
-      "headline": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
-      "summary": "",
-      "imageUrl": "",
-      "town": "New Haven",
-      "county": "New Haven County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-15T23:53:00+00:00",
-      "publishedDisplay": "Dec 15 · 6:53 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-f0403e8020",
       "headline": "Driver killed in Newtown head-on crash on Toddy Hill Road, police say",
       "summary": "",
@@ -258,7 +300,7 @@
       "publishedDisplay": "Dec 15 · 3:48 PM EST",
       "primaryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnFuTURFaHpJTWRpREx5WTFtLUM5eG1uSEJ4N192ZWRHS1BqQkt1Vi16WWNpczhPSWRBYUZiTHdvd0gwYlVtLUNqZnRoNUNZZTJIT01zMjBZN0NXN1Y3Q2xnZDBjQzRZV1JFUnFEdjdpTjNzS0ptaTNJTW54TE9qVWhjY0ppLWc0V2dsazFTYVQ1NzhoQnFwTnZmOA?oc=5",
       "primaryPublisher": "News-Times",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "sources": [
         {
           "publisher": "News-Times",
@@ -269,6 +311,11 @@
           "publisher": "WFSB 3",
           "title": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dxRTR6VkUxZ2NWa2dGWlZHbE03N0tNd2tfQnljRXRvNUFmRlNFcTZacEN4bkwtZFVyT3dmaW1IX2VfaG1fWEhhQmtOMTRQaFVPeHg3UlNKWFE0aE5sM2VQSU1VNTNwZDRxUVZ4Y3d2MHlzVlgwTHBoLVMzN25KMVFUakJTOHItZ3REdEVxemNKLVVadFFn0gGrAUFVX3lxTE5BQXhwOE5CWlNpZTFFcXd5b2tOMTgzckFVM0RYNmJJZk9jV1hzMmF0REdadVRlb1dXa2FwMWNhTjJxMW5CV0hXbEs0UVM0MVVHMkFwUVMydjJtUHMzanJ3OUQ5MFUwMmlLdXlQejNIeXNnQkM4Y2lWejdqYU5uclc1R3A1WXJ2eTJob0VGX2VJZWJpWm41bWkzRUZ5U1hudEpyT2Q0R08xOEl1UQ?oc=5"
+        },
+        {
+          "publisher": "WTNH 8",
+          "title": "Man pronounced dead at scene after crash on Toddy Hill Road in Newtown",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWlYwVUJxS21MdjB1SVYxamVzRFF0a1pzeHJZZ0NmbkdjeWJsNmNFbm11NUs2dG1CR3JzUlFzeEdRLUptVTFPaG1uVllpdFd0c0hyOUZiUXR2ZFE4YkRfN3dOSng3S2c3QVllc0sxdGFFdlpJNmlPUGpNVkN1ck1CWmdaVWxJWnhzTVNVbVYzcThlc2k2OEJ5M2ZIODZqUURFSGpCbdIBqgFBVV95cUxNMm05QXlqb0c5OVRzSGJFOHRreURqdndrLUs4MkEyOVliVzhJdG9RTHFaWHRwZEpQaGtxdmJ5WmlubTIwQmNVTDhKazE2OGtDdGp6cmdLeld1RTJFMXJ2NmN6bk5URGQwRmdDX0Rqcjh6NHY5VjRQNGFFQ3lNQ1l3NXFMNUxfMERXVmcyNXNfWlNWY0tOcGJlNHBXZVlTUUVGZTFIYXBwblpNUQ?oc=5"
         }
       ]
     },
@@ -305,7 +352,7 @@
       "imageUrl": "",
       "town": "Connecticut",
       "county": "Statewide",
-      "category": "TRAFFIC",
+      "category": "COURT",
       "publishedAt": "2026-12-15T12:32:21+00:00",
       "publishedDisplay": "Dec 15 · 7:32 AM EST",
       "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkQ4cGtiY2NIUGY1Y2lXNUV2WXo1dGFiQTRKcTIyMXk4OG1mcUpZYlU1alYxSGdqR3JVUmNqRm5GU29nU1ZmNndEUDAtN1BneUxiM3pxTTgwQWRfUmdOQkNZU3J0ajNZdWRjak1saFB6WW8tWkJkZVFQYlhmTzdTcTg1emdUTkpxelZiN0prS1B2RjFfMlBrRVZMRE9XMlo1?oc=5",
@@ -316,27 +363,6 @@
           "publisher": "CT Post",
           "title": "Former Connecticut lawmaker appeals campaign finance fraud conviction",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkQ4cGtiY2NIUGY1Y2lXNUV2WXo1dGFiQTRKcTIyMXk4OG1mcUpZYlU1alYxSGdqR3JVUmNqRm5GU29nU1ZmNndEUDAtN1BneUxiM3pxTTgwQWRfUmdOQkNZU3J0ajNZdWRjak1saFB6WW8tWkJkZVFQYlhmTzdTcTg1emdUTkpxelZiN0prS1B2RjFfMlBrRVZMRE9XMlo1?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-2f70143355",
-      "headline": "Warrant: Dog walker's tip helped ID man who abandoned pets at Connecticut park 'out of desperation'",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Connecticut",
-      "county": "Statewide",
-      "category": "CRIME",
-      "publishedAt": "2026-12-15T09:04:40+00:00",
-      "publishedDisplay": "Dec 15 · 4:04 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVG5YYTNydnNyaHUyeGNLVy1PNTBQalZxcTVPOHJ1WmoyYWRQTEotMTZLOVJfRk1wUWRQaUdMNWtDX2p3NXJ1SEJhWTRCdTFNWGwwRE52VW5BNmNDVVJTcXFfUnh2NUEwQlVfYkZZMGZOcEZtMFd5NmZRa01BX0Z2alM5NFFYSUJxbEMzTGZNMXJ2NWxpMlRycnE1Ykh1Zw?oc=5",
-      "primaryPublisher": "CT Insider",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "CT Insider",
-          "title": "Warrant: Dog walker's tip helped ID man who abandoned pets at Connecticut park 'out of desperation'",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVG5YYTNydnNyaHUyeGNLVy1PNTBQalZxcTVPOHJ1WmoyYWRQTEotMTZLOVJfRk1wUWRQaUdMNWtDX2p3NXJ1SEJhWTRCdTFNWGwwRE52VW5BNmNDVVJTcXFfUnh2NUEwQlVfYkZZMGZOcEZtMFd5NmZRa01BX0Z2alM5NFFYSUJxbEMzTGZNMXJ2NWxpMlRycnE1Ykh1Zw?oc=5"
         }
       ]
     },
@@ -426,27 +452,6 @@
           "publisher": "News-Times",
           "title": "Probable cause hearing still undecided for Danbury woman charged in 2018 newborn death",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlp6ZU9xcW1abnNvc3dTNEhSODh3aTFKOU4ybkhPeklaWWZSQjhTTHlmSGZOMEJ1dFFrNGpOSzBCU2d0UU5meVVtNVh2Y25qRmhRZlI1bGdzbTc5bFNzQnktaGp0cjZxY3VqRDJGdGxnQ0hnQ2F3YWstYXZ1ZjBUTUZXaVltSG1Wb1JDWFExLTdrbXM0R28wLUJmWDJ1RTVWcWtv?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-5830ddad6f",
-      "headline": "West Hartford police investigate M&T Bank robbery",
-      "summary": "West Hartford police are investigating after a robbery occurred at M&T Bank in West Hartford on Friday. Officers responded to 714 North Main Street just before 4 pm. for a robbery complaint. According to police a male suspect had entered the bank and gave the teller a note that demanded money and indicated that he...",
-      "imageUrl": "https://media.nbcconnecticut.com/2022/03/West-Hartford-Police.webp?fit=975,548&quality=85&strip=all",
-      "town": "West Hartford",
-      "county": "Hartford County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T22:59:26+00:00",
-      "publishedDisplay": "Dec 14 · 5:59 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/west-hartford-police-investigate-mt-bank-robbery/3805874/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "West Hartford police investigate M&T Bank robbery",
-          "url": "https://www.nbcconnecticut.com/news/local/west-hartford-police-investigate-mt-bank-robbery/3805874/"
         }
       ]
     },
@@ -541,6 +546,27 @@
           "publisher": "NBC CT",
           "title": "Connecticut unemployment system shutdown leaves claimants worried about payments",
           "url": "https://www.nbcconnecticut.com/news/local/connecticut-unemployment-system-shutdown-leaves-claimants-worried-about-payments/3805889/"
+        }
+      ]
+    },
+    {
+      "id": "ct-5830ddad6f",
+      "headline": "West Hartford police investigate M&T Bank robbery",
+      "summary": "West Hartford police are investigating after a robbery occurred at M&T Bank in West Hartford on Friday. Officers responded to 714 North Main Street just before 4 pm. for a robbery complaint. According to police a male suspect had entered the bank and gave the teller a note that demanded money and indicated that he...",
+      "imageUrl": "https://media.nbcconnecticut.com/2022/03/West-Hartford-Police.webp?fit=975,548&quality=85&strip=all",
+      "town": "West Hartford",
+      "county": "Hartford County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-14T05:59:26+00:00",
+      "publishedDisplay": "Dec 14 · 12:59 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/west-hartford-police-investigate-mt-bank-robbery/3805874/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "West Hartford police investigate M&T Bank robbery",
+          "url": "https://www.nbcconnecticut.com/news/local/west-hartford-police-investigate-mt-bank-robbery/3805874/"
         }
       ]
     },
