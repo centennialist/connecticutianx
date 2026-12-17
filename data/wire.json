@@ -1,10 +1,31 @@
 {
-  "updatedAt": "2026-12-17T10:28:45.697892+00:00",
-  "updatedDisplay": "DEC 17 · 5:28 AM EST",
+  "updatedAt": "2026-12-17T11:24:27.469886+00:00",
+  "updatedDisplay": "DEC 17 · 6:24 AM EST",
   "feedsScanned": 7,
-  "storyCount": 31,
+  "storyCount": 30,
   "multiSourceCount": 6,
   "items": [
+    {
+      "id": "ct-a4c680872a",
+      "headline": "Shelton police urge residents to watch their packages after reports of multiple thefts",
+      "summary": "Shelton police are urging residents to keep a close eye on their packages after reports of multiple thefts in the area.",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//LGOQ2MDIRBAUDGPASLSAVOAGFQ.jpg?auth=d5ec0804a114aa4f5a6a2e98e22b8309435cde8abe42c0fe86f61f3547459a4a&smart=false",
+      "town": "Shelton",
+      "county": "Fairfield County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-17T11:05:27+00:00",
+      "publishedDisplay": "Dec 17 · 6:05 AM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/17/shelton-police-urge-residents-watch-their-packages-after-reports-multiple-thefts/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Shelton police urge residents to watch their packages after reports of multiple thefts",
+          "url": "https://www.wfsb.com/2026/12/17/shelton-police-urge-residents-watch-their-packages-after-reports-multiple-thefts/"
+        }
+      ]
+    },
     {
       "id": "ct-8d0e528cb8",
       "headline": "Man accused of killing Middletown woman due in court on charges tied to police chase and shootout",
@@ -117,27 +138,6 @@
           "publisher": "WFSB 3",
           "title": "Portland holiday light parade back on after community members step in",
           "url": "https://www.wfsb.com/2026/12/16/portland-holiday-light-parade-back-after-community-members-step/"
-        }
-      ]
-    },
-    {
-      "id": "ct-3accab646f",
-      "headline": "Car hits entrance of Family Dollar store in Portland, driver taken to hospital",
-      "summary": "One person was hospitalized after crashing into a Family Dollar.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//SGPKGIG7WNA5VFBX6ZS75AYX6Y.jpeg?auth=af0155e1efb8c500e1f2595643c562d4c9789402d922003b01a5abc99bf99a17&smart=false",
-      "town": "Portland",
-      "county": "Middlesex County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-16T23:05:13+00:00",
-      "publishedDisplay": "Dec 16 · 6:05 PM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/16/person-hospitalized-after-crashing-into-portland-storefront/",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Car hits entrance of Family Dollar store in Portland, driver taken to hospital",
-          "url": "https://www.wfsb.com/2026/12/16/person-hospitalized-after-crashing-into-portland-storefront/"
         }
       ]
     },
@@ -426,27 +426,6 @@
           "publisher": "News-Times",
           "title": "Probable cause hearing still undecided for Danbury woman charged in 2018 newborn death",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlp6ZU9xcW1abnNvc3dTNEhSODh3aTFKOU4ybkhPeklaWWZSQjhTTHlmSGZOMEJ1dFFrNGpOSzBCU2d0UU5meVVtNVh2Y25qRmhRZlI1bGdzbTc5bFNzQnktaGp0cjZxY3VqRDJGdGxnQ0hnQ2F3YWstYXZ1ZjBUTUZXaVltSG1Wb1JDWFExLTdrbXM0R28wLUJmWDJ1RTVWcWtv?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-afbc77502e",
-      "headline": "RELEASE: On Sandy Hook Anniversary, Gottheimer Introduces New Legislation to Keep Guns Out of Children's Hands",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Sandy Hook",
-      "county": "Fairfield County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T23:00:30+00:00",
-      "publishedDisplay": "Dec 14 · 6:00 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlduM0NWNnR4YkNpREZ5TUtDR3JKdDJBZEwzNUtDV2d3LWpUMFF5THotNUc3VS0zaGFYZU9RenAyVXlxYkFjaGlqbnNjYlZ0VFZSYzhtSzVreWItZHZNd1BxZWpzRWZ4dk1Xb3V6d0Z3cHVkQUY5cmNMRVY0WjhVYjFEZ0dGSlA5cjVwNmV3bWprcWlUZWJvYzBzd2RJN3I4eHQ5LUVpSkhkUzNKQ3dCcUVNU3hJbDZjNGRKWjYyU0dsTHpNVElFUkYxdHJBWFlPTTExUHRJUEd3QQ?oc=5",
-      "primaryPublisher": "House.gov",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "House.gov",
-          "title": "RELEASE: On Sandy Hook Anniversary, Gottheimer Introduces New Legislation to Keep Guns Out of Children's Hands",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlduM0NWNnR4YkNpREZ5TUtDR3JKdDJBZEwzNUtDV2d3LWpUMFF5THotNUc3VS0zaGFYZU9RenAyVXlxYkFjaGlqbnNjYlZ0VFZSYzhtSzVreWItZHZNd1BxZWpzRWZ4dk1Xb3V6d0Z3cHVkQUY5cmNMRVY0WjhVYjFEZ0dGSlA5cjVwNmV3bWprcWlUZWJvYzBzd2RJN3I4eHQ5LUVpSkhkUzNKQ3dCcUVNU3hJbDZjNGRKWjYyU0dsTHpNVElFUkYxdHJBWFlPTTExUHRJUEd3QQ?oc=5"
         }
       ]
     },
