@@ -1,10 +1,31 @@
 {
-  "updatedAt": "2026-12-17T09:33:15.994058+00:00",
-  "updatedDisplay": "DEC 17 · 4:33 AM EST",
+  "updatedAt": "2026-12-17T10:28:45.697892+00:00",
+  "updatedDisplay": "DEC 17 · 5:28 AM EST",
   "feedsScanned": 7,
-  "storyCount": 33,
+  "storyCount": 31,
   "multiSourceCount": 6,
   "items": [
+    {
+      "id": "ct-8d0e528cb8",
+      "headline": "Man accused of killing Middletown woman due in court on charges tied to police chase and shootout",
+      "summary": "Barrington Brown Jr., the man accused of killing a woman in Middletown before leading police on a chase that ended in a shootout, is due back in court Thursday.",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//EVDDIMWBIVCWZBLYCVS5WGJHZU.jpg?auth=9dd959c8076b5aa996211597ea58b1e8538ed725414b6e4f0eaa0a8295b7abfb&smart=false",
+      "town": "Middletown",
+      "county": "Middlesex County",
+      "category": "COURT",
+      "publishedAt": "2026-12-17T09:46:59+00:00",
+      "publishedDisplay": "Dec 17 · 4:46 AM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/17/man-accused-killing-middletown-woman-due-court-charges-tied-police-chase-shootout/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Man accused of killing Middletown woman due in court on charges tied to police chase and shootout",
+          "url": "https://www.wfsb.com/2026/12/17/man-accused-killing-middletown-woman-due-court-charges-tied-police-chase-shootout/"
+        }
+      ]
+    },
     {
       "id": "ct-8a309b958b",
       "headline": "Multiple people injured in head-on crash: Wolcott police",
@@ -252,27 +273,6 @@
       ]
     },
     {
-      "id": "ct-b84d53e5e8",
-      "headline": "Former detective backs release bid by man serving 56 years for 1998 Connecticut murder",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Connecticut",
-      "county": "Statewide",
-      "category": "CRIME",
-      "publishedAt": "2026-12-15T23:14:24+00:00",
-      "publishedDisplay": "Dec 15 · 6:14 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcTNfUm1rbjVXd1F0SVRyU1RodTVwYzFOYng1Rm1wTXRrWi1qWER2MUx2eW1pclNjMXhUZExFN1ZZdEZNNzhGNmlGYzhWNlhrSXpXaTU0eHpra2J6VUdyeGxLbDVxV0ZuelliOHpYY2VsN0tVUEVCMlVOV0pLNnR1TFVoaUZaVmdaeldldW44aGQ2WXJ6aXdYd043SDd1Y182eER5N214MEtaMnN3M1g0?oc=5",
-      "primaryPublisher": "New Haven Register",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "New Haven Register",
-          "title": "Former detective backs release bid by man serving 56 years for 1998 Connecticut murder",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcTNfUm1rbjVXd1F0SVRyU1RodTVwYzFOYng1Rm1wTXRrWi1qWER2MUx2eW1pclNjMXhUZExFN1ZZdEZNNzhGNmlGYzhWNlhrSXpXaTU0eHpra2J6VUdyeGxLbDVxV0ZuelliOHpYY2VsN0tVUEVCMlVOV0pLNnR1TFVoaUZaVmdaeldldW44aGQ2WXJ6aXdYd043SDd1Y182eER5N214MEtaMnN3M1g0?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-c3b579bbbc",
       "headline": "Multi-vehicle crash shuts down Route 15 North in New Haven",
       "summary": "",
@@ -316,27 +316,6 @@
           "publisher": "CT Post",
           "title": "Former Connecticut lawmaker appeals campaign finance fraud conviction",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkQ4cGtiY2NIUGY1Y2lXNUV2WXo1dGFiQTRKcTIyMXk4OG1mcUpZYlU1alYxSGdqR3JVUmNqRm5GU29nU1ZmNndEUDAtN1BneUxiM3pxTTgwQWRfUmdOQkNZU3J0ajNZdWRjak1saFB6WW8tWkJkZVFQYlhmTzdTcTg1emdUTkpxelZiN0prS1B2RjFfMlBrRVZMRE9XMlo1?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-b1b1a825e2",
-      "headline": "RI man gave 19-year-old whiskey before sex assault at Connecticut park, warrant says",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Connecticut",
-      "county": "Statewide",
-      "category": "CRIME",
-      "publishedAt": "2026-12-15T09:04:40+00:00",
-      "publishedDisplay": "Dec 15 · 4:04 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmFqTGVSLU4wdURLOE1kc0oxaUl5SmNLVGotOGR0a0xCNDEzSjNNdmt0cS1lT3JsLURsbHhMQlBYRmNoRFVHTWhMSG5UaEpZREhVYUZ3QXJqc3VTZXV2YjB3elJYZmRfNjBzb29Zdmh2czZvY0UxczdsZHoxRlF2LVRNUnM4QzlpZ1JDXzVkSjZjc3NQZXNiSWxtOFY?oc=5",
-      "primaryPublisher": "CT Insider",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "CT Insider",
-          "title": "RI man gave 19-year-old whiskey before sex assault at Connecticut park, warrant says",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmFqTGVSLU4wdURLOE1kc0oxaUl5SmNLVGotOGR0a0xCNDEzSjNNdmt0cS1lT3JsLURsbHhMQlBYRmNoRFVHTWhMSG5UaEpZREhVYUZ3QXJqc3VTZXV2YjB3elJYZmRfNjBzb29Zdmh2czZvY0UxczdsZHoxRlF2LVRNUnM4QzlpZ1JDXzVkSjZjc3NQZXNiSWxtOFY?oc=5"
         }
       ]
     },
@@ -562,27 +541,6 @@
           "publisher": "WFSB 3",
           "title": "South Windsor police arrest East Hartford man in connection with December 2025 Target armed robbery",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTdNbXZxZjhjcWZqX1FNR1B5cGs0QmVPdEZBQWFMMTV0NmEyRFRHNUotUTN6RFJpZlZKdmhLdXZ2UFRaajc5ZVhsdVdTT2p3N0hCcWZHLXk0ejVHNkZCU09HUERhOWt2UHBqaUV4SXliSHRockptRUNrMEYtNmozX1VfdWVyMUcyTWg5LTZyYmdEM3NtZ191bkFNcmhJN3NocGJMcDBoUlc2SkFIeHhkYlcyTzFrNzNWbWI2MElIZXdFV0ZtNHd3UNIB3AFBVV95cUxNTVFCZ1R2SEIxMjhVRy1CWjZ5bkw3d01RdkRFTkNhSlNXU1VVbnFhMHNGd0F4bExQcXBSZWRYM3hhQlZLbE5iY19ybEh1bWd4MTU0SmxSVXNCX3MwMDNMMzBfcnZsQnlCSlVBZ2d2VHpFYjJmQkQ4ekJiT09McHlFSVNtZ3I5bjhaWEdtd3lZb2FPOW1icFJzTmNfYmwxcXdzeXl2TGgtVUtVQnBkWFVzUmdTOWtFVVA3VHJSV1dmMzgwbEdBREpWRFVfa1AtM2xkbkJyREJoZFNWcW1s?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-f86671c232",
-      "headline": "Waterbury increases police patrols after deadly Milwaukee mosque shooting",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Waterbury",
-      "county": "New Haven County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T09:54:16+00:00",
-      "publishedDisplay": "Dec 14 · 4:54 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2gzZ3RzelJHMGdocUpySERyZlRRdjRzZmdCZTR4YU9KYmpGeU93azk5VVJCS3J3MVVUamdjR1l3UmlleG1zQUROdldESndIbU56Q2dZYS1NM3FKZnp0OGx2TmRZX3l4OTF2cEtCSEo2NWdpc3BYZ3JYdExVc0JyS3ZLbzRUUl9HbGhJalBGMU5OOFRfQ1FKWTdJZkNTMnVxc1HSAacBQVVfeXFMTXd6WG9KTkRvQ3U5aWFVXzhoN3RfYnE2aW1lMnNTZHE0eVhwdzRpa2pOYTZBdU9XWGxZbS1FbXFFYWhOTndabVlleUhjWGR1M3JXSE5taXpmNXlsRk95VmhYMUI5V2d1eGRXbnRHaENpUmZTQU90SUJiNjhEd19PSXhaQlFUVDhCVU5WdTlaVDB1YlhNc0NyZ3pmV3piVmNoMWtXblRQTlk?oc=5",
-      "primaryPublisher": "WTNH 8",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WTNH 8",
-          "title": "Waterbury increases police patrols after deadly Milwaukee mosque shooting",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2gzZ3RzelJHMGdocUpySERyZlRRdjRzZmdCZTR4YU9KYmpGeU93azk5VVJCS3J3MVVUamdjR1l3UmlleG1zQUROdldESndIbU56Q2dZYS1NM3FKZnp0OGx2TmRZX3l4OTF2cEtCSEo2NWdpc3BYZ3JYdExVc0JyS3ZLbzRUUl9HbGhJalBGMU5OOFRfQ1FKWTdJZkNTMnVxc1HSAacBQVVfeXFMTXd6WG9KTkRvQ3U5aWFVXzhoN3RfYnE2aW1lMnNTZHE0eVhwdzRpa2pOYTZBdU9XWGxZbS1FbXFFYWhOTndabVlleUhjWGR1M3JXSE5taXpmNXlsRk95VmhYMUI5V2d1eGRXbnRHaENpUmZTQU90SUJiNjhEd19PSXhaQlFUVDhCVU5WdTlaVDB1YlhNc0NyZ3pmV3piVmNoMWtXblRQTlk?oc=5"
         }
       ]
     },
