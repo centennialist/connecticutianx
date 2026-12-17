@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T00:23:22.316055+00:00",
-  "updatedDisplay": "DEC 16 · 7:23 PM EST",
+  "updatedAt": "2026-12-17T01:42:25.461800+00:00",
+  "updatedDisplay": "DEC 16 · 8:42 PM EST",
   "feedsScanned": 7,
-  "storyCount": 34,
-  "multiSourceCount": 9,
+  "storyCount": 32,
+  "multiSourceCount": 8,
   "items": [
     {
       "id": "ct-95cc842bb5",
@@ -121,27 +121,6 @@
       ]
     },
     {
-      "id": "ct-b067f058f1",
-      "headline": "Person hospitalized after crashing into Portland storefront",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Portland",
-      "county": "Middlesex County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-16T17:27:00+00:00",
-      "publishedDisplay": "Dec 16 · 12:27 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVHMyaUUzLU9GM2ZCX0ZDa3FhSU9hdTltbnpTeFc2WUZkbEcwY0puaTgyZTJDWnVIb0dJdWdFU055dmx6V0lRZ1lYU29iQ1BnUDBqYkNyaTQ1UmNIVVIyQUZXM3NTTVh6UlUzUHh2cktYQmw5c2JTa3RDMFc1dVg1ZTZfQlk3WGV3QVJ1Nm94X1htaXN2Si1Z0gGrAUFVX3lxTE15Zno3ZTJWMzFRZFNfbFZyeEQ5SjNuZFBiT1Z1R1JIb1JtdEUtMXJnZ21PUld1T29wMHV5SHlFNnR6T05Tb2poZHN3NmNVMTNDRDRPUmMybjJiQk05V1NSYThBb0JrcW1FRGw4STE1OUM3Tjc4OHBqWFh5QVRGZ3NBQU91bFBDcUhMZ1RxQkZFc05XTTBxWmV1UmlyNnhGeGNYamdDR1RWSEF2WQ?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Person hospitalized after crashing into Portland storefront",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVHMyaUUzLU9GM2ZCX0ZDa3FhSU9hdTltbnpTeFc2WUZkbEcwY0puaTgyZTJDWnVIb0dJdWdFU055dmx6V0lRZ1lYU29iQ1BnUDBqYkNyaTQ1UmNIVVIyQUZXM3NTTVh6UlUzUHh2cktYQmw5c2JTa3RDMFc1dVg1ZTZfQlk3WGV3QVJ1Nm94X1htaXN2Si1Z0gGrAUFVX3lxTE15Zno3ZTJWMzFRZFNfbFZyeEQ5SjNuZFBiT1Z1R1JIb1JtdEUtMXJnZ21PUld1T29wMHV5SHlFNnR6T05Tb2poZHN3NmNVMTNDRDRPUmMybjJiQk05V1NSYThBb0JrcW1FRGw4STE1OUM3Tjc4OHBqWFh5QVRGZ3NBQU91bFBDcUhMZ1RxQkZFc05XTTBxWmV1UmlyNnhGeGNYamdDR1RWSEF2WQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-c01da11152",
       "headline": "Crash closes Route 272 in both directions in Torrington",
       "summary": "Both sides of Route 272 in Torrington remain closed after a crash overnight. The crash was first reported by CTRoads around 11:20 p.m. on Tuesday. As of Wednesday morning, Route 272 still remains closed in both directions between Stillwater Pond Road and Hodges Hill Road. There is no estimate for the duration of...",
@@ -184,32 +163,6 @@
       ]
     },
     {
-      "id": "ct-bd532efa81",
-      "headline": "Crash closes Route 8 northbound in Trumbull: State police",
-      "summary": "An adult male was pronounced dead after a crash on Route 8 northbound in Trumbull Monday morning. The crash happened around 8:30 a.m. around Exit 6 and involved two vehicles. According to Connecticut state police, a Volvo tractor trailer was parked in the right shoulder of the highway after a mechanical issue. A...",
-      "imageUrl": "https://media.nbcconnecticut.com/2022/07/connecticut-state-police-generic.jpg?quality=85&strip=all&fit=4032,3024",
-      "town": "Trumbull",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T23:35:54+00:00",
-      "publishedDisplay": "Dec 15 · 6:35 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 2,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Shelton man dead after Route 8 crash in Trumbull: State Police",
-          "url": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/"
-        },
-        {
-          "publisher": "FOX 61",
-          "title": "Shelton man dies after 2-vehicle crash on Route 8 north in Trumbull: State police",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQWwzanYzOWNjZ3hRV1JLblNFVzhGMTJ0YzVBekVXSk1xbVVMMWtZdHRuZGRiR201UXJ4RDZicWR4aDQyQjNtTjhDUUF2NC16V0J2WnVqUGwySUVqUFQzY0E5YU5rSGdhSDVFSWFiT3pwNnlrbFI0NDFPbk55SnNUNXhHWXhMbEFNM3BvcjFXamI4R0NnX3hsSy01TDhhMTlNM0tsaVNEYldNV2NpYnQwR2s4eEhvYXNzZnQwbHdFaERPQndsZjl6R0hxTURRQVpBZmJ2dGRDUFl0UkFQbndhbFBzNHdpajJU?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-f0403e8020",
       "headline": "Driver killed in Newtown head-on crash on Toddy Hill Road, police say",
       "summary": "",
@@ -235,8 +188,29 @@
         },
         {
           "publisher": "WTNH 8",
-          "title": "Person pronounced dead at scene after crash on Toddy Hill Road in Newtown",
+          "title": "Man pronounced dead at scene after crash on Toddy Hill Road in Newtown",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWlYwVUJxS21MdjB1SVYxamVzRFF0a1pzeHJZZ0NmbkdjeWJsNmNFbm11NUs2dG1CR3JzUlFzeEdRLUptVTFPaG1uVllpdFd0c0hyOUZiUXR2ZFE4YkRfN3dOSng3S2c3QVllc0sxdGFFdlpJNmlPUGpNVkN1ck1CWmdaVWxJWnhzTVNVbVYzcThlc2k2OEJ5M2ZIODZqUURFSGpCbdIBqgFBVV95cUxNMm05QXlqb0c5OVRzSGJFOHRreURqdndrLUs4MkEyOVliVzhJdG9RTHFaWHRwZEpQaGtxdmJ5WmlubTIwQmNVTDhKazE2OGtDdGp6cmdLeld1RTJFMXJ2NmN6bk5URGQwRmdDX0Rqcjh6NHY5VjRQNGFFQ3lNQ1l3NXFMNUxfMERXVmcyNXNfWlNWY0tOcGJlNHBXZVlTUUVGZTFIYXBwblpNUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-bd532efa81",
+      "headline": "Crash closes Route 8 northbound in Trumbull: State police",
+      "summary": "An adult male was pronounced dead after a crash on Route 8 northbound in Trumbull Monday morning. The crash happened around 8:30 a.m. around Exit 6 and involved two vehicles. According to Connecticut state police, a Volvo tractor trailer was parked in the right shoulder of the highway after a mechanical issue. A...",
+      "imageUrl": "https://media.nbcconnecticut.com/2022/07/connecticut-state-police-generic.jpg?quality=85&strip=all&fit=4032,3024",
+      "town": "Trumbull",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-15T23:35:54+00:00",
+      "publishedDisplay": "Dec 15 · 6:35 PM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "Shelton man dead after Route 8 crash in Trumbull: State Police",
+          "url": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/"
         }
       ]
     },
@@ -258,27 +232,6 @@
           "publisher": "New Haven Register",
           "title": "Former detective backs release bid by man serving 56 years for 1998 Connecticut murder",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcTNfUm1rbjVXd1F0SVRyU1RodTVwYzFOYng1Rm1wTXRrWi1qWER2MUx2eW1pclNjMXhUZExFN1ZZdEZNNzhGNmlGYzhWNlhrSXpXaTU0eHpra2J6VUdyeGxLbDVxV0ZuelliOHpYY2VsN0tVUEVCMlVOV0pLNnR1TFVoaUZaVmdaeldldW44aGQ2WXJ6aXdYd043SDd1Y182eER5N214MEtaMnN3M1g0?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-3a37d1f613",
-      "headline": "Shelton man, 51, dies after hitting parked tractor-trailer along Route 8 in Trumbull, police say",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Trumbull",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T17:19:54+00:00",
-      "publishedDisplay": "Dec 15 · 12:19 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZllyREFpdUx1ZE9ZOXJnb2dNUHRmamJMc1lpb29LSTlKMndlbzhEak15clZETXYxLWk5OGVWSjAxRXk0TXN0QjVkMDFBcjZkNUg0dFlMeXlHWWJvUndqWEF6QnNxcmZ4aDNsMTBqMkFBWnZOQkV3U0s5Rl9ET1J2SjAwcHFjYnJMb2Jkd0UwLXozcnUxODBkVW5qN20?oc=5",
-      "primaryPublisher": "New Haven Register",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "New Haven Register",
-          "title": "Shelton man, 51, dies after hitting parked tractor-trailer along Route 8 in Trumbull, police say",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZllyREFpdUx1ZE9ZOXJnb2dNUHRmamJMc1lpb29LSTlKMndlbzhEak15clZETXYxLWk5OGVWSjAxRXk0TXN0QjVkMDFBcjZkNUg0dFlMeXlHWWJvUndqWEF6QnNxcmZ4aDNsMTBqMkFBWnZOQkV3U0s5Rl9ET1J2SjAwcHFjYnJMb2Jkd0UwLXozcnUxODBkVW5qN20?oc=5"
         }
       ]
     },
