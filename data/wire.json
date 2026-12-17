@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-17T19:30:14.828502+00:00",
-  "updatedDisplay": "DEC 17 · 2:30 PM EST",
+  "updatedAt": "2026-12-17T20:22:46.803448+00:00",
+  "updatedDisplay": "DEC 17 · 3:22 PM EST",
   "feedsScanned": 7,
-  "storyCount": 37,
+  "storyCount": 36,
   "multiSourceCount": 6,
   "items": [
     {
-      "id": "ct-f7ed3c8984",
-      "headline": "Randolph Road closed in Middletown after serious crash",
+      "id": "ct-8443afadca",
+      "headline": "Randolph Road reopens in Middletown after serious crash",
       "summary": "MIDDLETOWN, Conn. (WTNH) — A serious crash in Middletown has closed a portion of Randolph Road Thursday afternoon, according to police. The Middletown Police Department announced they were investigating a \"serious\" crash near Randolph Road and Farm Hill Road shortly after 1 p.m. Randolph Road is shut down between...",
       "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//ECXEHPEWZNHFBM46NR2IETDZX4.jpeg?auth=5555223b7853c2404577e2e19cc11a116b1cc21ba7e4ce62b894497819d7daa8&smart=false",
       "town": "Middletown",
       "county": "Middlesex County",
       "category": "TRAFFIC",
-      "publishedAt": "2026-12-17T19:21:25+00:00",
-      "publishedDisplay": "Dec 17 · 2:21 PM EST",
+      "publishedAt": "2026-12-17T20:06:33+00:00",
+      "publishedDisplay": "Dec 17 · 3:06 PM EST",
       "primaryUrl": "https://www.wfsb.com/2026/12/17/randolph-road-closed-middletown-after-serious-crash/",
       "primaryPublisher": "WFSB 3",
       "sourceCount": 2,
       "sources": [
         {
           "publisher": "WFSB 3",
-          "title": "Randolph Road closed in Middletown after serious crash",
+          "title": "Randolph Road reopens in Middletown after serious crash",
           "url": "https://www.wfsb.com/2026/12/17/randolph-road-closed-middletown-after-serious-crash/"
         },
         {
@@ -142,48 +142,6 @@
       ]
     },
     {
-      "id": "ct-ee97284988",
-      "headline": "New London school counselor arrested again, charged with operating under the influence",
-      "summary": "A New London school counselor has been arrested again.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//BBZSIWYQTRBT7FE7DG4HK2CU6A.jpg?auth=437e661780deeb612591a99f4deffab35fe94298038391b55506dec1c4239aac&smart=false",
-      "town": "New London",
-      "county": "New London County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-17T13:22:56+00:00",
-      "publishedDisplay": "Dec 17 · 8:22 AM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/17/new-london-school-counselor-arrested-again-charged-with-operating-under-influence/",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "New London school counselor arrested again, charged with operating under the influence",
-          "url": "https://www.wfsb.com/2026/12/17/new-london-school-counselor-arrested-again-charged-with-operating-under-influence/"
-        }
-      ]
-    },
-    {
-      "id": "ct-464a23e1ac",
-      "headline": "Suspect charged in deadly Old Saybrook boat crash expected in court",
-      "summary": "A suspect charged in a deadly boat crash in Old Saybrook is expected in court Thursday.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//MIZDP4SLNJH3TCRT7VON2VIWNA.jpg?auth=bf58986bb5fcd98f3e3018b31ee92e944a6ec2dedade257da3bd81134ebab8b1&smart=false",
-      "town": "Old Saybrook",
-      "county": "Middlesex County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-17T13:13:30+00:00",
-      "publishedDisplay": "Dec 17 · 8:13 AM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/17/suspect-charged-deadly-old-saybrook-boat-crash-expected-court/",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Suspect charged in deadly Old Saybrook boat crash expected in court",
-          "url": "https://www.wfsb.com/2026/12/17/suspect-charged-deadly-old-saybrook-boat-crash-expected-court/"
-        }
-      ]
-    },
-    {
       "id": "ct-3867bd053e",
       "headline": "Icy conditions cause traffic issues on Merritt Parkway",
       "summary": "",
@@ -247,6 +205,27 @@
       ]
     },
     {
+      "id": "ct-6366cb7918",
+      "headline": "Environmental watchdogs green-light Danbury westside firehouse to fix ‘critical’ response time issue",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Danbury",
+      "county": "Fairfield County",
+      "category": "ALERT",
+      "publishedAt": "2026-12-17T09:07:42+00:00",
+      "publishedDisplay": "Dec 17 · 4:07 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNFRWdWFoOVR5V2laZGdQdVdIVUxsQXp5ajIySjZfNTNKQk8zQVBmSXVQd0RBLThIMWh0ZHdtMWFHZ2twbC1ESmtkWnlta0FocXB5ZFhaMi1jQV9YSHhJenk0RktQWU9aaUhqOUMtNEE4bkdKOVY3QjNjZFlIelJlTWNJU3NPcEhPaGlHUzJ2RVZ0ckJfNmpXbg?oc=5",
+      "primaryPublisher": "News-Times",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "News-Times",
+          "title": "Environmental watchdogs green-light Danbury westside firehouse to fix ‘critical’ response time issue",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNFRWdWFoOVR5V2laZGdQdVdIVUxsQXp5ajIySjZfNTNKQk8zQVBmSXVQd0RBLThIMWh0ZHdtMWFHZ2twbC1ESmtkWnlta0FocXB5ZFhaMi1jQV9YSHhJenk0RktQWU9aaUhqOUMtNEE4bkdKOVY3QjNjZFlIelJlTWNJU3NPcEhPaGlHUzJ2RVZ0ckJfNmpXbg?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-7acac9a13b",
       "headline": "1 person seriously injured after crash in Wolcott",
       "summary": "",
@@ -285,6 +264,27 @@
           "publisher": "WFSB 3",
           "title": "Man arrested for DUI after crash on I-91 in Middletown",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM21pM2lYS0hHSmM1bjBURklyOGhQZEpmbzRJblBBbEg3WlMzMWkybE1vOWE4R3BLQlNHWllycUdrMFZpLVh2YTJyQ1lvLUlsRE9kYWg3Tkxub29pdG4yZFF1dG4taTQyVjJHMDFQSFVJY1h5ZUpidlBqRHRIbllTaG1od9IBlwFBVV95cUxQSGpSaFhyN044YUpyWEpoQUhndGpBang2dVcxYko3Vm9oM2FqZ1NPM2xXY0tIbE1XMHBxbkN3YUJ3U015WVdFMXVENG5KQ1FjaTlmXzNWbXBSTzItQnZWdTJoaXdEM1Q3eGh6UjJ3djlsLV8yMDJhRl9TcXQxb083clB4NlJ5Q2tkeDM4VVRqdHVoZ2xMYnV3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-63a76a9c0d",
+      "headline": "Man charged in fatal 2024 boat crash in Old Saybrook accepts plea deal",
+      "summary": "The man charged in a fatal boat crash in Old Saybrook back on Labor Day weekend in 2024 has accepted a plea agreement from the state and pleaded no contest to the charges. Under the plea agreement, Clayton Hackling will be sentenced to 30 years suspended after 12, with 5 years’ probation. Hackling was charged in...",
+      "imageUrl": "https://media.nbcconnecticut.com/2026/04/clayton-hackling-fatal-boat-crash-old-saybrook.jpg?quality=85&strip=all&fit=1920,1080",
+      "town": "Old Saybrook",
+      "county": "Middlesex County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-17T02:52:35+00:00",
+      "publishedDisplay": "Dec 16 · 9:52 PM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/man-charged-in-fatal-2024-boat-crash-in-old-saybrook-accepts-plea-deal/3806756/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "Man charged in fatal 2024 boat crash in Old Saybrook accepts plea deal",
+          "url": "https://www.nbcconnecticut.com/news/local/man-charged-in-fatal-2024-boat-crash-in-old-saybrook-accepts-plea-deal/3806756/"
         }
       ]
     },
@@ -364,8 +364,8 @@
       "town": "Torrington",
       "county": "Litchfield County",
       "category": "TRAFFIC",
-      "publishedAt": "2026-12-16T09:11:00+00:00",
-      "publishedDisplay": "Dec 16 · 4:11 AM EST",
+      "publishedAt": "2026-12-16T10:41:24+00:00",
+      "publishedDisplay": "Dec 16 · 5:41 AM EST",
       "primaryUrl": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/",
       "primaryPublisher": "NBC CT",
       "sourceCount": 2,
@@ -515,6 +515,27 @@
           "publisher": "CT Post",
           "title": "Former Connecticut lawmaker appeals campaign finance fraud conviction",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkQ4cGtiY2NIUGY1Y2lXNUV2WXo1dGFiQTRKcTIyMXk4OG1mcUpZYlU1alYxSGdqR3JVUmNqRm5GU29nU1ZmNndEUDAtN1BneUxiM3pxTTgwQWRfUmdOQkNZU3J0ajNZdWRjak1saFB6WW8tWkJkZVFQYlhmTzdTcTg1emdUTkpxelZiN0prS1B2RjFfMlBrRVZMRE9XMlo1?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-b1b1a825e2",
+      "headline": "RI man gave 19-year-old whiskey before sex assault at Connecticut park, warrant says",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "CRIME",
+      "publishedAt": "2026-12-15T09:04:40+00:00",
+      "publishedDisplay": "Dec 15 · 4:04 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmFqTGVSLU4wdURLOE1kc0oxaUl5SmNLVGotOGR0a0xCNDEzSjNNdmt0cS1lT3JsLURsbHhMQlBYRmNoRFVHTWhMSG5UaEpZREhVYUZ3QXJqc3VTZXV2YjB3elJYZmRfNjBzb29Zdmh2czZvY0UxczdsZHoxRlF2LVRNUnM4QzlpZ1JDXzVkSjZjc3NQZXNiSWxtOFY?oc=5",
+      "primaryPublisher": "CT Insider",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "RI man gave 19-year-old whiskey before sex assault at Connecticut park, warrant says",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmFqTGVSLU4wdURLOE1kc0oxaUl5SmNLVGotOGR0a0xCNDEzSjNNdmt0cS1lT3JsLURsbHhMQlBYRmNoRFVHTWhMSG5UaEpZREhVYUZ3QXJqc3VTZXV2YjB3elJYZmRfNjBzb29Zdmh2czZvY0UxczdsZHoxRlF2LVRNUnM4QzlpZ1JDXzVkSjZjc3NQZXNiSWxtOFY?oc=5"
         }
       ]
     },
@@ -671,27 +692,6 @@
       ]
     },
     {
-      "id": "ct-dfb3829ae1",
-      "headline": "Pennsylvania man cited in Merritt Parkway gas tanker crash at Connecticut-New York line, police say",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Merritt Parkway",
-      "county": "Statewide / Highway",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-14T17:57:10+00:00",
-      "publishedDisplay": "Dec 14 · 12:57 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLTdjaTNCaUZLOUVDdnFQYzN0dVdjQVBtbXIxaVU0eVFQY1FTTG5JMEtDR2NVWTBiU0tmaVJSeVRtcDRtS1JUaWxOcXkwV2xnUHBBX0dlUEVNZkI0SUQ5dWNTc1QyTE93TmhadmJXcGZjR0NrUFZjYnRxdWlVLTJMRU5hRGdyNW5pTHBjYW9peEpKQVJGNGdFVE0xWmJDOHNDQm5TaFNn?oc=5",
-      "primaryPublisher": "Greenwich Time",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "Greenwich Time",
-          "title": "Pennsylvania man cited in Merritt Parkway gas tanker crash at Connecticut-New York line, police say",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLTdjaTNCaUZLOUVDdnFQYzN0dVdjQVBtbXIxaVU0eVFQY1FTTG5JMEtDR2NVWTBiU0tmaVJSeVRtcDRtS1JUaWxOcXkwV2xnUHBBX0dlUEVNZkI0SUQ5dWNTc1QyTE93TmhadmJXcGZjR0NrUFZjYnRxdWlVLTJMRU5hRGdyNW5pTHBjYW9peEpKQVJGNGdFVE0xWmJDOHNDQm5TaFNn?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-f6eba1cef6",
       "headline": "Connecticut unemployment system shutdown leaves claimants worried about payments",
       "summary": "The system was taken offline to prevent the theft of unemployment funds and could remain down for several days. Less than two weeks before Christmas, thousands of people who rely on unemployment benefits in Connecticut are left wondering when they’ll receive their next payment after the state shut down its...",
@@ -772,27 +772,6 @@
           "publisher": "NBC CT",
           "title": "Heating oil truck, greenhouse fire closes Summit Road in Cheshire",
           "url": "https://www.nbcconnecticut.com/news/local/heating-oil-truck-greenhouse-fire-closes-summit-road-in-cheshire/3805613/"
-        }
-      ]
-    },
-    {
-      "id": "ct-efd2abec2a",
-      "headline": "East Lyme firefighter dies in the line of duty: Union",
-      "summary": "An East Lyme firefighter died in the line of duty on Sunday, according to the local firefighter’s union. William “Wick” Haylon is being remembered for devoting “his life to his family and the service of others, a commitment that extended throughout his career and into the community he proudly called home,” East...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/12/william-haylon-east-lyme-firefighter.jpg?quality=85&strip=all&fit=1200,675",
-      "town": "East Lyme",
-      "county": "New London County",
-      "category": "ALERT",
-      "publishedAt": "2026-12-13T01:44:09+00:00",
-      "publishedDisplay": "Dec 12 · 8:44 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/east-lyme-firefighter-dies-in-the-line-of-duty-union/3805602/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "East Lyme firefighter dies in the line of duty: Union",
-          "url": "https://www.nbcconnecticut.com/news/local/east-lyme-firefighter-dies-in-the-line-of-duty-union/3805602/"
         }
       ]
     },
