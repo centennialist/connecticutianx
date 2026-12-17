@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17T16:27:36.834110+00:00",
-  "updatedDisplay": "DEC 17 · 11:27 AM EST",
+  "updatedAt": "2026-12-17T17:22:57.122896+00:00",
+  "updatedDisplay": "DEC 17 · 12:22 PM EST",
   "feedsScanned": 7,
-  "storyCount": 36,
+  "storyCount": 33,
   "multiSourceCount": 6,
   "items": [
     {
@@ -294,27 +294,6 @@
       ]
     },
     {
-      "id": "ct-47c92a6abf",
-      "headline": "Danbury police will deploy drones as 'first responders'",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Danbury",
-      "county": "Fairfield County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-16T10:00:00+00:00",
-      "publishedDisplay": "Dec 16 · 5:00 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT3dTdkQyR1NtNVp2Z2ZwYnlub0ZaUWdJdHBpUmpMak5tVXNyXzhhWHVLZENjMmlUOG1TeDllTEMzYlNQa25MOHJFSTJReU9IZlE3RVBNTGw4UTdmNkFYWGRqcldsYkpBQ1N0Wk5BQmFaODdPRk9pWUoyWWtaNzExQ09oMFp1ZzlhUDVTa0t3Vk1TRGNNMDFJTUM5TEg5RzQ3QWZBTmRYOFBzRHVM?oc=5",
-      "primaryPublisher": "Connecticut Public",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "Connecticut Public",
-          "title": "Danbury police will deploy drones as 'first responders'",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT3dTdkQyR1NtNVp2Z2ZwYnlub0ZaUWdJdHBpUmpMak5tVXNyXzhhWHVLZENjMmlUOG1TeDllTEMzYlNQa25MOHJFSTJReU9IZlE3RVBNTGw4UTdmNkFYWGRqcldsYkpBQ1N0Wk5BQmFaODdPRk9pWUoyWWtaNzExQ09oMFp1ZzlhUDVTa0t3Vk1TRGNNMDFJTUM5TEg5RzQ3QWZBTmRYOFBzRHVM?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-766a27a886",
       "headline": "Danbury man beat 11-year-old with hose after DCF warned about 'illegal punishment,' warrant says",
       "summary": "",
@@ -353,6 +332,27 @@
           "publisher": "NBC CT",
           "title": "Former East Windsor teacher accused of AI-generated sexually explicit images of minors remains on $1M bond",
           "url": "https://www.nbcconnecticut.com/news/local/former-teacher-accused-of-ai-generated-sexually-explicit-images-of-minors-remains-on-1-million-bond/3806511/"
+        }
+      ]
+    },
+    {
+      "id": "ct-30e82536b0",
+      "headline": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
+      "summary": "",
+      "imageUrl": "",
+      "town": "New Haven",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-15T23:53:00+00:00",
+      "publishedDisplay": "Dec 15 · 6:53 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5"
         }
       ]
     },
@@ -518,15 +518,10 @@
       "category": "TRAFFIC",
       "publishedAt": "2026-12-14T23:13:19+00:00",
       "publishedDisplay": "Dec 14 · 6:13 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTlhjSFFNZXNxU0R2M1dISmJPZ3ZJaXplUl9xbEhPNU5pSlhZM0ZFYWFsTG9scWYxTmxGS1dxQmFVN2xLWkNmS0NhbnFwSmJCdERTX3pKRVRZZTdxdDhCVlF2YnB4alQ3bDdJMXFwZC1wanZjNi1md3NVZXlhUWYyQUN1eDFrT2VoSm1YZllIN1F4LVUyaWpncDN5SHlEdFJU?oc=5",
-      "primaryPublisher": "CT Insider",
-      "sourceCount": 3,
+      "primaryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLTdjaTNCaUZLOUVDdnFQYzN0dVdjQVBtbXIxaVU0eVFQY1FTTG5JMEtDR2NVWTBiU0tmaVJSeVRtcDRtS1JUaWxOcXkwV2xnUHBBX0dlUEVNZkI0SUQ5dWNTc1QyTE93TmhadmJXcGZjR0NrUFZjYnRxdWlVLTJMRU5hRGdyNW5pTHBjYW9peEpKQVJGNGdFVE0xWmJDOHNDQm5TaFNn?oc=5",
+      "primaryPublisher": "Greenwich Time",
+      "sourceCount": 2,
       "sources": [
-        {
-          "publisher": "CT Insider",
-          "title": "Pennsylvania man cited in Merritt Parkway gas tanker crash at Connecticut-New York line, police say",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTlhjSFFNZXNxU0R2M1dISmJPZ3ZJaXplUl9xbEhPNU5pSlhZM0ZFYWFsTG9scWYxTmxGS1dxQmFVN2xLWkNmS0NhbnFwSmJCdERTX3pKRVRZZTdxdDhCVlF2YnB4alQ3bDdJMXFwZC1wanZjNi1md3NVZXlhUWYyQUN1eDFrT2VoSm1YZllIN1F4LVUyaWpncDN5SHlEdFJU?oc=5"
-        },
         {
           "publisher": "Greenwich Time",
           "title": "Pennsylvania man cited in Merritt Parkway gas tanker crash at Connecticut-New York line, police say",
@@ -634,27 +629,6 @@
       ]
     },
     {
-      "id": "ct-a5aecfe121",
-      "headline": "South Windsor police arrest East Hartford man in connection with December 2025 Target armed robbery",
-      "summary": "",
-      "imageUrl": "",
-      "town": "East Hartford",
-      "county": "Hartford County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T19:16:00+00:00",
-      "publishedDisplay": "Dec 14 · 2:16 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTdNbXZxZjhjcWZqX1FNR1B5cGs0QmVPdEZBQWFMMTV0NmEyRFRHNUotUTN6RFJpZlZKdmhLdXZ2UFRaajc5ZVhsdVdTT2p3N0hCcWZHLXk0ejVHNkZCU09HUERhOWt2UHBqaUV4SXliSHRockptRUNrMEYtNmozX1VfdWVyMUcyTWg5LTZyYmdEM3NtZ191bkFNcmhJN3NocGJMcDBoUlc2SkFIeHhkYlcyTzFrNzNWbWI2MElIZXdFV0ZtNHd3UNIB3AFBVV95cUxNTVFCZ1R2SEIxMjhVRy1CWjZ5bkw3d01RdkRFTkNhSlNXU1VVbnFhMHNGd0F4bExQcXBSZWRYM3hhQlZLbE5iY19ybEh1bWd4MTU0SmxSVXNCX3MwMDNMMzBfcnZsQnlCSlVBZ2d2VHpFYjJmQkQ4ekJiT09McHlFSVNtZ3I5bjhaWEdtd3lZb2FPOW1icFJzTmNfYmwxcXdzeXl2TGgtVUtVQnBkWFVzUmdTOWtFVVA3VHJSV1dmMzgwbEdBREpWRFVfa1AtM2xkbkJyREJoZFNWcW1s?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "South Windsor police arrest East Hartford man in connection with December 2025 Target armed robbery",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTdNbXZxZjhjcWZqX1FNR1B5cGs0QmVPdEZBQWFMMTV0NmEyRFRHNUotUTN6RFJpZlZKdmhLdXZ2UFRaajc5ZVhsdVdTT2p3N0hCcWZHLXk0ejVHNkZCU09HUERhOWt2UHBqaUV4SXliSHRockptRUNrMEYtNmozX1VfdWVyMUcyTWg5LTZyYmdEM3NtZ191bkFNcmhJN3NocGJMcDBoUlc2SkFIeHhkYlcyTzFrNzNWbWI2MElIZXdFV0ZtNHd3UNIB3AFBVV95cUxNTVFCZ1R2SEIxMjhVRy1CWjZ5bkw3d01RdkRFTkNhSlNXU1VVbnFhMHNGd0F4bExQcXBSZWRYM3hhQlZLbE5iY19ybEh1bWd4MTU0SmxSVXNCX3MwMDNMMzBfcnZsQnlCSlVBZ2d2VHpFYjJmQkQ4ekJiT09McHlFSVNtZ3I5bjhaWEdtd3lZb2FPOW1icFJzTmNfYmwxcXdzeXl2TGgtVUtVQnBkWFVzUmdTOWtFVVA3VHJSV1dmMzgwbEdBREpWRFVfa1AtM2xkbkJyREJoZFNWcW1s?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-f6eba1cef6",
       "headline": "Connecticut unemployment system shutdown leaves claimants worried about payments",
       "summary": "The system was taken offline to prevent the theft of unemployment funds and could remain down for several days. Less than two weeks before Christmas, thousands of people who rely on unemployment benefits in Connecticut are left wondering when they’ll receive their next payment after the state shut down its...",
@@ -718,27 +692,6 @@
       ]
     },
     {
-      "id": "ct-4e2ae09c37",
-      "headline": "Memorial service held for Norwich firefighter who died of cancer last month",
-      "summary": "A Norwich firefighter who died last month after a battle with cancer is being honored on Sunday. Family, friends and fellow firefighters are expected to gather to remember Kafi Davis and her years of service to the community. Sunday is about remembering who Davis was, not just as a firefighter, but as a mother,...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/11/Kafi-Davis.jpg?quality=85&strip=all&fit=1200,675",
-      "town": "Norwich",
-      "county": "New London County",
-      "category": "ALERT",
-      "publishedAt": "2026-12-13T12:12:05+00:00",
-      "publishedDisplay": "Dec 13 · 7:12 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/memorial-service-held-for-norwich-firefighter-who-died-of-cancer-last-month/3805577/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Memorial service held for Norwich firefighter who died of cancer last month",
-          "url": "https://www.nbcconnecticut.com/news/local/memorial-service-held-for-norwich-firefighter-who-died-of-cancer-last-month/3805577/"
-        }
-      ]
-    },
-    {
       "id": "ct-11b16c76c7",
       "headline": "Heating oil truck, greenhouse fire closes Summit Road in Cheshire",
       "summary": "A heating oil truck and greenhouse fire has closed Summit Road in Cheshire on Sunday. Police said officers are on the scene of the fire at a Summit Road address. Firefighters, fire marshals and officials with the Department of Energy and Environmental Protection are also there. According to police, both the...",
@@ -777,27 +730,6 @@
           "publisher": "NBC CT",
           "title": "East Lyme firefighter dies in the line of duty: Union",
           "url": "https://www.nbcconnecticut.com/news/local/east-lyme-firefighter-dies-in-the-line-of-duty-union/3805602/"
-        }
-      ]
-    },
-    {
-      "id": "ct-58ac1bbaef",
-      "headline": "Man charged with OUI after crashing vehicle into New London CVS",
-      "summary": "",
-      "imageUrl": "",
-      "town": "New London",
-      "county": "New London County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-12T21:22:05+00:00",
-      "publishedDisplay": "Dec 12 · 4:22 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU19EME55cWNwd2V2d1dWM3dpZGpCTDhGSEJIc1pQbVRoUXptX2xHTUlZREhCR0pEbUppeHp3czl0RGk4MloxYzJybW1vbnktVUphR0g2cDFLOWpQRjFZYVRFZjlzd2xzMTQyLWV5bzlPaGxtM1lPMXM2Q1JmTnhQUzRfSVdoMmZIOEdmMXRILUhlb3NXdkhXWTcwRUdUd3F0TGVRX2ZNTVBYTzIxMC1KZlNuRdIBuAFBVV95cUxPUXFtQVRHSjBZS0thUzI3TmIwdkRQaE9ud195cmZMbnBRZlg4dHhIZldDaWVjeXFudXpTOG4wd2tIdkhFVGNhdHl4SG02aC1vdjVJWC1TS0MxSnZHSTNqajNJaHpWR2dDT0t2RU5SZVNVVnk5MTJQYjhxQ2RrejBFTDdkSFJoajFWOURmQnh6Z21fakJyWWRvSnB4Z1BGQnhDU2dmcUllajRtZEUzVktyUnA5a2N2aUNF?oc=5",
-      "primaryPublisher": "WTNH 8",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WTNH 8",
-          "title": "Man charged with OUI after crashing vehicle into New London CVS",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU19EME55cWNwd2V2d1dWM3dpZGpCTDhGSEJIc1pQbVRoUXptX2xHTUlZREhCR0pEbUppeHp3czl0RGk4MloxYzJybW1vbnktVUphR0g2cDFLOWpQRjFZYVRFZjlzd2xzMTQyLWV5bzlPaGxtM1lPMXM2Q1JmTnhQUzRfSVdoMmZIOEdmMXRILUhlb3NXdkhXWTcwRUdUd3F0TGVRX2ZNTVBYTzIxMC1KZlNuRdIBuAFBVV95cUxPUXFtQVRHSjBZS0thUzI3TmIwdkRQaE9ud195cmZMbnBRZlg4dHhIZldDaWVjeXFudXpTOG4wd2tIdkhFVGNhdHl4SG02aC1vdjVJWC1TS0MxSnZHSTNqajNJaHpWR2dDT0t2RU5SZVNVVnk5MTJQYjhxQ2RrejBFTDdkSFJoajFWOURmQnh6Z21fakJyWWRvSnB4Z1BGQnhDU2dmcUllajRtZEUzVktyUnA5a2N2aUNF?oc=5"
         }
       ]
     }
