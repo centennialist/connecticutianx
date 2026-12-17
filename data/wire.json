@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17T05:30:07.716464+00:00",
-  "updatedDisplay": "DEC 17 · 12:30 AM EST",
+  "updatedAt": "2026-12-17T06:32:42.097637+00:00",
+  "updatedDisplay": "DEC 17 · 1:32 AM EST",
   "feedsScanned": 7,
-  "storyCount": 32,
+  "storyCount": 34,
   "multiSourceCount": 7,
   "items": [
     {
@@ -236,27 +236,6 @@
       ]
     },
     {
-      "id": "ct-bd532efa81",
-      "headline": "Crash closes Route 8 northbound in Trumbull: State police",
-      "summary": "An adult male was pronounced dead after a crash on Route 8 northbound in Trumbull Monday morning. The crash happened around 8:30 a.m. around Exit 6 and involved two vehicles. According to Connecticut state police, a Volvo tractor trailer was parked in the right shoulder of the highway after a mechanical issue. A...",
-      "imageUrl": "https://media.nbcconnecticut.com/2022/07/connecticut-state-police-generic.jpg?quality=85&strip=all&fit=4032,3024",
-      "town": "Trumbull",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T23:35:54+00:00",
-      "publishedDisplay": "Dec 15 · 6:35 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Shelton man dead after Route 8 crash in Trumbull: State Police",
-          "url": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/"
-        }
-      ]
-    },
-    {
       "id": "ct-b84d53e5e8",
       "headline": "Former detective backs release bid by man serving 56 years for 1998 Connecticut murder",
       "summary": "",
@@ -310,7 +289,7 @@
       "imageUrl": "",
       "town": "Connecticut",
       "county": "Statewide",
-      "category": "COURT",
+      "category": "TRAFFIC",
       "publishedAt": "2026-12-15T12:32:21+00:00",
       "publishedDisplay": "Dec 15 · 7:32 AM EST",
       "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkQ4cGtiY2NIUGY1Y2lXNUV2WXo1dGFiQTRKcTIyMXk4OG1mcUpZYlU1alYxSGdqR3JVUmNqRm5GU29nU1ZmNndEUDAtN1BneUxiM3pxTTgwQWRfUmdOQkNZU3J0ajNZdWRjak1saFB6WW8tWkJkZVFQYlhmTzdTcTg1emdUTkpxelZiN0prS1B2RjFfMlBrRVZMRE9XMlo1?oc=5",
@@ -342,6 +321,48 @@
           "publisher": "CT Insider",
           "title": "RI man gave 19-year-old whiskey before sex assault at Connecticut park, warrant says",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmFqTGVSLU4wdURLOE1kc0oxaUl5SmNLVGotOGR0a0xCNDEzSjNNdmt0cS1lT3JsLURsbHhMQlBYRmNoRFVHTWhMSG5UaEpZREhVYUZ3QXJqc3VTZXV2YjB3elJYZmRfNjBzb29Zdmh2czZvY0UxczdsZHoxRlF2LVRNUnM4QzlpZ1JDXzVkSjZjc3NQZXNiSWxtOFY?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-2f70143355",
+      "headline": "Warrant: Dog walker's tip helped ID man who abandoned pets at Connecticut park 'out of desperation'",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "CRIME",
+      "publishedAt": "2026-12-15T09:04:40+00:00",
+      "publishedDisplay": "Dec 15 · 4:04 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVG5YYTNydnNyaHUyeGNLVy1PNTBQalZxcTVPOHJ1WmoyYWRQTEotMTZLOVJfRk1wUWRQaUdMNWtDX2p3NXJ1SEJhWTRCdTFNWGwwRE52VW5BNmNDVVJTcXFfUnh2NUEwQlVfYkZZMGZOcEZtMFd5NmZRa01BX0Z2alM5NFFYSUJxbEMzTGZNMXJ2NWxpMlRycnE1Ykh1Zw?oc=5",
+      "primaryPublisher": "CT Insider",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "Warrant: Dog walker's tip helped ID man who abandoned pets at Connecticut park 'out of desperation'",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVG5YYTNydnNyaHUyeGNLVy1PNTBQalZxcTVPOHJ1WmoyYWRQTEotMTZLOVJfRk1wUWRQaUdMNWtDX2p3NXJ1SEJhWTRCdTFNWGwwRE52VW5BNmNDVVJTcXFfUnh2NUEwQlVfYkZZMGZOcEZtMFd5NmZRa01BX0Z2alM5NFFYSUJxbEMzTGZNMXJ2NWxpMlRycnE1Ykh1Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-bd532efa81",
+      "headline": "Crash closes Route 8 northbound in Trumbull: State police",
+      "summary": "An adult male was pronounced dead after a crash on Route 8 northbound in Trumbull Monday morning. The crash happened around 8:30 a.m. around Exit 6 and involved two vehicles. According to Connecticut state police, a Volvo tractor trailer was parked in the right shoulder of the highway after a mechanical issue. A...",
+      "imageUrl": "https://media.nbcconnecticut.com/2022/07/connecticut-state-police-generic.jpg?quality=85&strip=all&fit=4032,3024",
+      "town": "Trumbull",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-15T06:35:54+00:00",
+      "publishedDisplay": "Dec 15 · 1:35 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "Shelton man dead after Route 8 crash in Trumbull: State Police",
+          "url": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/"
         }
       ]
     },
@@ -509,6 +530,27 @@
           "publisher": "WTNH 8",
           "title": "Bodycam footage released of Union crash involving state police cruiser and tractor-trailer: WATCH",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVTR0VHl6cGRVX2c2SlhqTFl5WGVFUzVVNEJBRGtiS20wR0NWWFRNeWh5WDZGbkI5WWd4QTNDT3pSNVltM1BHdTVHNW5TM3hqQWJ3Z3laMmlKZDVOSDBLaG9pYnpVbkhjMU44d3NHeno5dkJqVWw3LUtRS1hRa1A5dGZGTDlQSWNUTFkwcFdRenZidUV1WHBjOExvMF9RNjljYkg4NS1IY1ZPZmhOSjd0S2gzYzROMG9nU2FYX01zamJKOE90RGtOSjJGQl8xVHRvUWFBV2ZjQ3Njek3SAeABQVVfeXFMTzNUS0F3NHBqbFNrYzdmdWN1TlMtU3FXRGRLcW02YzdOeHBxUi1ud0RfcUFBblMzTWF4MW5uWnFmOWJPUE4xdHJTNUh4NkRpYmxyVmEwUGJfWGdFTFhYSF9veHdnREtHM1BVNlg5d0dxeDIwYjdEWW9GcUVBb2I1ejNRSGtmc21OSVBkeHpSa2pxbEVkWndVUlp0ckZMNnJXSGljUl8wb3dRS19UTFJQcS1id3phdFVFXzhGaUt6dUI3cERVa1hmY1JMY0lKZkJ3MWVOX1M1V01EMlcwem5JdmU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-a5aecfe121",
+      "headline": "South Windsor police arrest East Hartford man in connection with December 2025 Target armed robbery",
+      "summary": "",
+      "imageUrl": "",
+      "town": "East Hartford",
+      "county": "Hartford County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-14T19:16:00+00:00",
+      "publishedDisplay": "Dec 14 · 2:16 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTdNbXZxZjhjcWZqX1FNR1B5cGs0QmVPdEZBQWFMMTV0NmEyRFRHNUotUTN6RFJpZlZKdmhLdXZ2UFRaajc5ZVhsdVdTT2p3N0hCcWZHLXk0ejVHNkZCU09HUERhOWt2UHBqaUV4SXliSHRockptRUNrMEYtNmozX1VfdWVyMUcyTWg5LTZyYmdEM3NtZ191bkFNcmhJN3NocGJMcDBoUlc2SkFIeHhkYlcyTzFrNzNWbWI2MElIZXdFV0ZtNHd3UNIB3AFBVV95cUxNTVFCZ1R2SEIxMjhVRy1CWjZ5bkw3d01RdkRFTkNhSlNXU1VVbnFhMHNGd0F4bExQcXBSZWRYM3hhQlZLbE5iY19ybEh1bWd4MTU0SmxSVXNCX3MwMDNMMzBfcnZsQnlCSlVBZ2d2VHpFYjJmQkQ4ekJiT09McHlFSVNtZ3I5bjhaWEdtd3lZb2FPOW1icFJzTmNfYmwxcXdzeXl2TGgtVUtVQnBkWFVzUmdTOWtFVVA3VHJSV1dmMzgwbEdBREpWRFVfa1AtM2xkbkJyREJoZFNWcW1s?oc=5",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "South Windsor police arrest East Hartford man in connection with December 2025 Target armed robbery",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTdNbXZxZjhjcWZqX1FNR1B5cGs0QmVPdEZBQWFMMTV0NmEyRFRHNUotUTN6RFJpZlZKdmhLdXZ2UFRaajc5ZVhsdVdTT2p3N0hCcWZHLXk0ejVHNkZCU09HUERhOWt2UHBqaUV4SXliSHRockptRUNrMEYtNmozX1VfdWVyMUcyTWg5LTZyYmdEM3NtZ191bkFNcmhJN3NocGJMcDBoUlc2SkFIeHhkYlcyTzFrNzNWbWI2MElIZXdFV0ZtNHd3UNIB3AFBVV95cUxNTVFCZ1R2SEIxMjhVRy1CWjZ5bkw3d01RdkRFTkNhSlNXU1VVbnFhMHNGd0F4bExQcXBSZWRYM3hhQlZLbE5iY19ybEh1bWd4MTU0SmxSVXNCX3MwMDNMMzBfcnZsQnlCSlVBZ2d2VHpFYjJmQkQ4ekJiT09McHlFSVNtZ3I5bjhaWEdtd3lZb2FPOW1icFJzTmNfYmwxcXdzeXl2TGgtVUtVQnBkWFVzUmdTOWtFVVA3VHJSV1dmMzgwbEdBREpWRFVfa1AtM2xkbkJyREJoZFNWcW1s?oc=5"
         }
       ]
     },
