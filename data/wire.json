@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T04:30:28.518345+00:00",
-  "updatedDisplay": "DEC 16 · 11:30 PM EST",
+  "updatedAt": "2026-12-17T05:30:07.716464+00:00",
+  "updatedDisplay": "DEC 17 · 12:30 AM EST",
   "feedsScanned": 7,
-  "storyCount": 33,
+  "storyCount": 32,
   "multiSourceCount": 7,
   "items": [
     {
-      "id": "ct-835a23bb56",
-      "headline": "Multiple people taken to hospital after head-on crash on Wolcott Road",
+      "id": "ct-8a309b958b",
+      "headline": "Multiple people injured in head-on crash: Wolcott police",
       "summary": "Two adults and a juvenile were taken to the hospital for injuries after a head-on crash in Wolcott, police said. Police said the crash happened on Wolcott Road (Route 69) and involved a pick-up truck and a car. According to police, a car was traveling south with a male driver and female passenger inside. The truck,...",
       "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//ECXEHPEWZNHFBM46NR2IETDZX4.jpeg?auth=5555223b7853c2404577e2e19cc11a116b1cc21ba7e4ce62b894497819d7daa8&smart=false",
       "town": "Wolcott",
@@ -15,19 +15,19 @@
       "category": "TRAFFIC",
       "publishedAt": "2026-12-17T03:39:30+00:00",
       "publishedDisplay": "Dec 16 · 10:39 PM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/17/multiple-people-taken-hospital-after-head-on-crash-wolcott-road/",
-      "primaryPublisher": "WFSB 3",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/multiple-people-injured-in-head-on-crash-wolcott-police/3806584/",
+      "primaryPublisher": "NBC CT",
       "sourceCount": 2,
       "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Multiple people taken to hospital after head-on crash on Wolcott Road",
-          "url": "https://www.wfsb.com/2026/12/17/multiple-people-taken-hospital-after-head-on-crash-wolcott-road/"
-        },
         {
           "publisher": "NBC CT",
           "title": "Multiple people injured in head-on crash: Wolcott police",
           "url": "https://www.nbcconnecticut.com/news/local/multiple-people-injured-in-head-on-crash-wolcott-police/3806584/"
+        },
+        {
+          "publisher": "WFSB 3",
+          "title": "Multiple people taken to hospital after head-on crash on Wolcott Road",
+          "url": "https://www.wfsb.com/2026/12/17/multiple-people-taken-hospital-after-head-on-crash-wolcott-road/"
         }
       ]
     },
@@ -205,27 +205,6 @@
       ]
     },
     {
-      "id": "ct-30e82536b0",
-      "headline": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
-      "summary": "",
-      "imageUrl": "",
-      "town": "New Haven",
-      "county": "New Haven County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-15T23:53:00+00:00",
-      "publishedDisplay": "Dec 15 · 6:53 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-f0403e8020",
       "headline": "Driver killed in Newtown head-on crash on Toddy Hill Road, police say",
       "summary": "",
@@ -285,16 +264,16 @@
       "town": "Connecticut",
       "county": "Statewide",
       "category": "CRIME",
-      "publishedAt": "2026-12-15T23:14:24+00:00",
-      "publishedDisplay": "Dec 15 · 6:14 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcTNfUm1rbjVXd1F0SVRyU1RodTVwYzFOYng1Rm1wTXRrWi1qWER2MUx2eW1pclNjMXhUZExFN1ZZdEZNNzhGNmlGYzhWNlhrSXpXaTU0eHpra2J6VUdyeGxLbDVxV0ZuelliOHpYY2VsN0tVUEVCMlVOV0pLNnR1TFVoaUZaVmdaeldldW44aGQ2WXJ6aXdYd043SDd1Y182eER5N214MEtaMnN3M1g0?oc=5",
-      "primaryPublisher": "New Haven Register",
+      "publishedAt": "2026-12-15T23:15:23+00:00",
+      "publishedDisplay": "Dec 15 · 6:15 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkU5RWt5cnpkOTJzcUR3bDNXVk9PZl96UGtvOFl1RUo3YlJHMTJDRXkxTHVsdENoU2E1NlN4WF9RZHRhNnZKNUJicUswdWhoRVhieGx0VmkwemZBQkhNd25fc0d5YWQ4ZGx0eFhQZEkxNXVEWFVnWGljd3FvT0dqVlhMSElIb1hmVG9kUnVFT1pQSTV0WjVsN21HZGVaMWZ2MDZnVzBISF9kYnJ2Y1E?oc=5",
+      "primaryPublisher": "CT Insider",
       "sourceCount": 1,
       "sources": [
         {
-          "publisher": "New Haven Register",
+          "publisher": "CT Insider",
           "title": "Former detective backs release bid by man serving 56 years for 1998 Connecticut murder",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcTNfUm1rbjVXd1F0SVRyU1RodTVwYzFOYng1Rm1wTXRrWi1qWER2MUx2eW1pclNjMXhUZExFN1ZZdEZNNzhGNmlGYzhWNlhrSXpXaTU0eHpra2J6VUdyeGxLbDVxV0ZuelliOHpYY2VsN0tVUEVCMlVOV0pLNnR1TFVoaUZaVmdaeldldW44aGQ2WXJ6aXdYd043SDd1Y182eER5N214MEtaMnN3M1g0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkU5RWt5cnpkOTJzcUR3bDNXVk9PZl96UGtvOFl1RUo3YlJHMTJDRXkxTHVsdENoU2E1NlN4WF9RZHRhNnZKNUJicUswdWhoRVhieGx0VmkwemZBQkhNd25fc0d5YWQ4ZGx0eFhQZEkxNXVEWFVnWGljd3FvT0dqVlhMSElIb1hmVG9kUnVFT1pQSTV0WjVsN21HZGVaMWZ2MDZnVzBISF9kYnJ2Y1E?oc=5"
         }
       ]
     },
@@ -331,7 +310,7 @@
       "imageUrl": "",
       "town": "Connecticut",
       "county": "Statewide",
-      "category": "TRAFFIC",
+      "category": "COURT",
       "publishedAt": "2026-12-15T12:32:21+00:00",
       "publishedDisplay": "Dec 15 · 7:32 AM EST",
       "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkQ4cGtiY2NIUGY1Y2lXNUV2WXo1dGFiQTRKcTIyMXk4OG1mcUpZYlU1alYxSGdqR3JVUmNqRm5GU29nU1ZmNndEUDAtN1BneUxiM3pxTTgwQWRfUmdOQkNZU3J0ajNZdWRjak1saFB6WW8tWkJkZVFQYlhmTzdTcTg1emdUTkpxelZiN0prS1B2RjFfMlBrRVZMRE9XMlo1?oc=5",
