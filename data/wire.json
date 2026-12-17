@@ -1,33 +1,54 @@
 {
-  "updatedAt": "2026-12-17T01:42:25.461800+00:00",
-  "updatedDisplay": "DEC 16 · 8:42 PM EST",
+  "updatedAt": "2026-12-17T02:31:41.248711+00:00",
+  "updatedDisplay": "DEC 16 · 9:31 PM EST",
   "feedsScanned": 7,
-  "storyCount": 32,
-  "multiSourceCount": 8,
+  "storyCount": 35,
+  "multiSourceCount": 9,
   "items": [
     {
-      "id": "ct-95cc842bb5",
-      "headline": "Judge keeps bond at $1 million for former East Windsor teacher accused of using AI to alter photos of children",
-      "summary": "Former East Windsor High teacher Christopher Gold Thomas faces a possession of child sex abuse materials charge, where police say he took publicly available images of children and used AI to make them sexually explicit. He now remains on a $1 million bond after a hearing Thursday. It’s the next step in a unique...",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//NQQICKLXERE6DGRXJWGIDA52PM.jpg?auth=5dd46f1295fa1faa25ad403124e8b64e2896dc4536556971979625d42f883484&smart=false",
-      "town": "East Windsor",
-      "county": "Hartford County",
-      "category": "COURT",
-      "publishedAt": "2026-12-16T22:26:38+00:00",
-      "publishedDisplay": "Dec 16 · 5:26 PM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/16/former-east-windsor-teacher-due-court-attorney-seeks-dismissal-ai-image-charge/",
+      "id": "ct-835a23bb56",
+      "headline": "Multiple people taken to hospital after head-on crash on Wolcott Road",
+      "summary": "Multiple people were taken to the hospital after a head-on crash near 1300 Wolcott Road, Chief Stephens said.",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//ECXEHPEWZNHFBM46NR2IETDZX4.jpeg?auth=5555223b7853c2404577e2e19cc11a116b1cc21ba7e4ce62b894497819d7daa8&smart=false",
+      "town": "Wolcott",
+      "county": "New Haven County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-17T01:55:40+00:00",
+      "publishedDisplay": "Dec 16 · 8:55 PM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/17/multiple-people-taken-hospital-after-head-on-crash-wolcott-road/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Multiple people taken to hospital after head-on crash on Wolcott Road",
+          "url": "https://www.wfsb.com/2026/12/17/multiple-people-taken-hospital-after-head-on-crash-wolcott-road/"
+        }
+      ]
+    },
+    {
+      "id": "ct-2188d372e4",
+      "headline": "Fugitive arrested in deadly New Haven Halloween shooting, officials say",
+      "summary": "A 20-year-old man wanted in connection with a fatal Halloween shooting in New Haven was arrested Tuesday in Derby, according to the U.S. Marshals Service.",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//CYHOWZIT35EMLACVTCNMBAPWLU.jpg?auth=253bd76803d6b6046f67bbada0736d1fee67459ba23d797641b63a92858fc26b&smart=false",
+      "town": "New Haven",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-16T22:39:48+00:00",
+      "publishedDisplay": "Dec 16 · 5:39 PM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/15/man-arrested-connection-with-fatal-2025-halloween-shooting-new-haven/",
       "primaryPublisher": "WFSB 3",
       "sourceCount": 2,
       "sources": [
         {
-          "publisher": "WFSB 3",
-          "title": "Judge keeps bond at $1 million for former East Windsor teacher accused of using AI to alter photos of children",
-          "url": "https://www.wfsb.com/2026/12/16/former-east-windsor-teacher-due-court-attorney-seeks-dismissal-ai-image-charge/"
+          "publisher": "New Haven Register",
+          "title": "Fugitive arrested in deadly New Haven Halloween shooting, officials say",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWmlFbGVTS2Z6R09zOVc3NFlUTldjMzh1OHdfWVVoblJLQ0pSdTIySWxoOHBIRUxVWDFtOHJGNkFNMmgtazRqYUUzaGlJeWRXczJhazJkNXl4R3B3VjhQZmJoNm5xdjNvSnBIS1Jkcm5JdWozN1RiRzVCaVp6U0dRRFhMT0N4Y1lzdFJ0WFdSQ09oQjVJUVhwQ1lYbHdYUXZMQVNtM01B?oc=5"
         },
         {
-          "publisher": "NBC CT",
-          "title": "Former East Windsor teacher accused of AI-generated sexually explicit images of minors remains on $1M bond",
-          "url": "https://www.nbcconnecticut.com/news/local/former-teacher-accused-of-ai-generated-sexually-explicit-images-of-minors-remains-on-1-million-bond/3806511/"
+          "publisher": "WFSB 3",
+          "title": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
+          "url": "https://www.wfsb.com/2026/12/15/man-arrested-connection-with-fatal-2025-halloween-shooting-new-haven/"
         }
       ]
     },
@@ -100,27 +121,6 @@
       ]
     },
     {
-      "id": "ct-30e82536b0",
-      "headline": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
-      "summary": "A 20-year-old man wanted in connection with a fatal Halloween shooting in New Haven was arrested Tuesday in Derby, according to the U.S. Marshals Service.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//CYHOWZIT35EMLACVTCNMBAPWLU.jpg?auth=253bd76803d6b6046f67bbada0736d1fee67459ba23d797641b63a92858fc26b&smart=false",
-      "town": "New Haven",
-      "county": "New Haven County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-16T22:39:48+00:00",
-      "publishedDisplay": "Dec 16 · 5:39 PM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/15/man-arrested-connection-with-fatal-2025-halloween-shooting-new-haven/",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
-          "url": "https://www.wfsb.com/2026/12/15/man-arrested-connection-with-fatal-2025-halloween-shooting-new-haven/"
-        }
-      ]
-    },
-    {
       "id": "ct-c01da11152",
       "headline": "Crash closes Route 272 in both directions in Torrington",
       "summary": "Both sides of Route 272 in Torrington remain closed after a crash overnight. The crash was first reported by CTRoads around 11:20 p.m. on Tuesday. As of Wednesday morning, Route 272 still remains closed in both directions between Stillwater Pond Road and Hodges Hill Road. There is no estimate for the duration of...",
@@ -163,6 +163,79 @@
       ]
     },
     {
+      "id": "ct-b397f9f553",
+      "headline": "Former East Windsor teacher accused of AI-generated sexually explicit images of minors remains on $1M bond",
+      "summary": "Former East Windsor High teacher Christopher Gold Thomas faces a possession of child sex abuse materials charge, where police say he took publicly available images of children and used AI to make them sexually explicit. He now remains on a $1 million bond after a hearing Thursday. It’s the next step in a unique...",
+      "imageUrl": "https://media.nbcconnecticut.com/2026/12/53485677146-1080pnbcstations.jpg?quality=85&strip=all&fit=1920,1080",
+      "town": "East Windsor",
+      "county": "Hartford County",
+      "category": "COURT",
+      "publishedAt": "2026-12-16T06:24:51+00:00",
+      "publishedDisplay": "Dec 16 · 1:24 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/former-teacher-accused-of-ai-generated-sexually-explicit-images-of-minors-remains-on-1-million-bond/3806511/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "Former East Windsor teacher accused of AI-generated sexually explicit images of minors remains on $1M bond",
+          "url": "https://www.nbcconnecticut.com/news/local/former-teacher-accused-of-ai-generated-sexually-explicit-images-of-minors-remains-on-1-million-bond/3806511/"
+        }
+      ]
+    },
+    {
+      "id": "ct-929a76939f",
+      "headline": "Crash with serious injuries closes Route 8 north in Trumbull, state police say",
+      "summary": "An adult male was pronounced dead after a crash on Route 8 northbound in Trumbull Monday morning. The crash happened around 8:30 a.m. around Exit 6 and involved two vehicles. According to Connecticut state police, a Volvo tractor trailer was parked in the right shoulder of the highway after a mechanical issue. A...",
+      "imageUrl": "https://media.nbcconnecticut.com/2022/07/connecticut-state-police-generic.jpg?quality=85&strip=all&fit=4032,3024",
+      "town": "Trumbull",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-15T23:35:54+00:00",
+      "publishedDisplay": "Dec 15 · 6:35 PM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Crash with serious injuries closes Route 8 north in Trumbull, state police say",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbGt3V0RaZzB2WkxBRjk0bVNROEI2WW41UWRjelQ2a0lFczZtNXVVS0k2WXFZQ1o2Z3BjZV83dlg0ODJXZmZmWUlHYWlPVDlsazg5TUxldFNMMGtsZWFsbjh0MVJOV3FMZ1ZVSmp5eGs5Q2dWUGpxZ1ZJSmlJVnhMZmNWUUZIRkRQVndsTjRvaGJaVEZpZWRVcm9sd0hPQ2dOQXFOSzJxZTIwLWvSAb8BQVVfeXFMUEFrTlFtU2dQdW4zZEcyVW80RXJFVERLbVlueUUxYmxNb3gwZnY4d1gxeXNDTmJxd2VaaTFXLVVkSm5DR3JpaFp3dWVXS1VicWNJYldDYl9TNUVUdTZ2WFhFREk5blFMVFBIZGpySDFOODF5UVFIMEVuTXZiZWkzWEZQTVZsRFBGS0NkZnRodzdzNDdqWEc4RlBEcmlnaEVNbFI5eGgyMmRJTVVQTFRnbzlvWFZMV2tudndQZm13cTg?oc=5"
+        },
+        {
+          "publisher": "NBC CT",
+          "title": "Shelton man dead after Route 8 crash in Trumbull: State Police",
+          "url": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/"
+        },
+        {
+          "publisher": "FOX 61",
+          "title": "Shelton man dies after 2-vehicle crash on Route 8 north in Trumbull: State police",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQWwzanYzOWNjZ3hRV1JLblNFVzhGMTJ0YzVBekVXSk1xbVVMMWtZdHRuZGRiR201UXJ4RDZicWR4aDQyQjNtTjhDUUF2NC16V0J2WnVqUGwySUVqUFQzY0E5YU5rSGdhSDVFSWFiT3pwNnlrbFI0NDFPbk55SnNUNXhHWXhMbEFNM3BvcjFXamI4R0NnX3hsSy01TDhhMTlNM0tsaVNEYldNV2NpYnQwR2s4eEhvYXNzZnQwbHdFaERPQndsZjl6R0hxTURRQVpBZmJ2dGRDUFl0UkFQbndhbFBzNHdpajJU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-4293de6490",
+      "headline": "Man arrested in Branford in connection with death of infant in Florida",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Branford",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-16T01:45:05+00:00",
+      "publishedDisplay": "Dec 15 · 8:45 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNGpSdUFLRXpROUdLZElSV1Y2Rmo5RVVZem1JNG5OSDY3SlRjcThkZGV6MkR4cHVpZnBGUGZ6TDk5ZDBUMUZ4TU1qZ2J5N1FpWHloaHRsTDE2aTZ0eks5WDdCYlYwYWRIeTNBX1dkWE5IWnpib3ZUUVhzTWxibFpTMW1PLXA4VEVDOGZUekVmSlFOWkk1cnJxX29lZmlfcVpIYnloZ1lsWV9wYllEX2Z6NE5pQ05kWERtLUo00gHAAUFVX3lxTE9KeGcxR2tua1ZEZFQ0LUJjdTRGQnhDMFYzQ3dsUUpNc3dJNlVfTWZZRzlGMjQzX1R2S0d1Nm43Mk9NaFk2RDQ2ZjdPTExlYXdnUHdzYmdCQk9GSU9VYmpFalNJYkRNLXdEYTRCWWlTcmxlc0NjY3RmR3Y4ZU1ITVltVTc2VVdHWjRkNE9qYjJXWHFjVHNCWEZna1U2elNHWjVHX0VrdzRjYXhYSDZvaWNMckprSmhEYnJLdGh3SS1fNQ?oc=5",
+      "primaryPublisher": "WTNH 8",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "Man arrested in Branford in connection with death of infant in Florida",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNGpSdUFLRXpROUdLZElSV1Y2Rmo5RVVZem1JNG5OSDY3SlRjcThkZGV6MkR4cHVpZnBGUGZ6TDk5ZDBUMUZ4TU1qZ2J5N1FpWHloaHRsTDE2aTZ0eks5WDdCYlYwYWRIeTNBX1dkWE5IWnpib3ZUUVhzTWxibFpTMW1PLXA4VEVDOGZUekVmSlFOWkk1cnJxX29lZmlfcVpIYnloZ1lsWV9wYllEX2Z6NE5pQ05kWERtLUo00gHAAUFVX3lxTE9KeGcxR2tua1ZEZFQ0LUJjdTRGQnhDMFYzQ3dsUUpNc3dJNlVfTWZZRzlGMjQzX1R2S0d1Nm43Mk9NaFk2RDQ2ZjdPTExlYXdnUHdzYmdCQk9GSU9VYmpFalNJYkRNLXdEYTRCWWlTcmxlc0NjY3RmR3Y4ZU1ITVltVTc2VVdHWjRkNE9qYjJXWHFjVHNCWEZna1U2elNHWjVHX0VrdzRjYXhYSDZvaWNMckprSmhEYnJLdGh3SS1fNQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-f0403e8020",
       "headline": "Driver killed in Newtown head-on crash on Toddy Hill Road, police say",
       "summary": "",
@@ -194,27 +267,6 @@
       ]
     },
     {
-      "id": "ct-bd532efa81",
-      "headline": "Crash closes Route 8 northbound in Trumbull: State police",
-      "summary": "An adult male was pronounced dead after a crash on Route 8 northbound in Trumbull Monday morning. The crash happened around 8:30 a.m. around Exit 6 and involved two vehicles. According to Connecticut state police, a Volvo tractor trailer was parked in the right shoulder of the highway after a mechanical issue. A...",
-      "imageUrl": "https://media.nbcconnecticut.com/2022/07/connecticut-state-police-generic.jpg?quality=85&strip=all&fit=4032,3024",
-      "town": "Trumbull",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T23:35:54+00:00",
-      "publishedDisplay": "Dec 15 · 6:35 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Shelton man dead after Route 8 crash in Trumbull: State Police",
-          "url": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/"
-        }
-      ]
-    },
-    {
       "id": "ct-b84d53e5e8",
       "headline": "Former detective backs release bid by man serving 56 years for 1998 Connecticut murder",
       "summary": "",
@@ -232,6 +284,27 @@
           "publisher": "New Haven Register",
           "title": "Former detective backs release bid by man serving 56 years for 1998 Connecticut murder",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcTNfUm1rbjVXd1F0SVRyU1RodTVwYzFOYng1Rm1wTXRrWi1qWER2MUx2eW1pclNjMXhUZExFN1ZZdEZNNzhGNmlGYzhWNlhrSXpXaTU0eHpra2J6VUdyeGxLbDVxV0ZuelliOHpYY2VsN0tVUEVCMlVOV0pLNnR1TFVoaUZaVmdaeldldW44aGQ2WXJ6aXdYd043SDd1Y182eER5N214MEtaMnN3M1g0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-3a37d1f613",
+      "headline": "Shelton man, 51, dies after hitting parked tractor-trailer along Route 8 in Trumbull, police say",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Trumbull",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-15T17:19:54+00:00",
+      "publishedDisplay": "Dec 15 · 12:19 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZllyREFpdUx1ZE9ZOXJnb2dNUHRmamJMc1lpb29LSTlKMndlbzhEak15clZETXYxLWk5OGVWSjAxRXk0TXN0QjVkMDFBcjZkNUg0dFlMeXlHWWJvUndqWEF6QnNxcmZ4aDNsMTBqMkFBWnZOQkV3U0s5Rl9ET1J2SjAwcHFjYnJMb2Jkd0UwLXozcnUxODBkVW5qN20?oc=5",
+      "primaryPublisher": "New Haven Register",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "New Haven Register",
+          "title": "Shelton man, 51, dies after hitting parked tractor-trailer along Route 8 in Trumbull, police say",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZllyREFpdUx1ZE9ZOXJnb2dNUHRmamJMc1lpb29LSTlKMndlbzhEak15clZETXYxLWk5OGVWSjAxRXk0TXN0QjVkMDFBcjZkNUg0dFlMeXlHWWJvUndqWEF6QnNxcmZ4aDNsMTBqMkFBWnZOQkV3U0s5Rl9ET1J2SjAwcHFjYnJMb2Jkd0UwLXozcnUxODBkVW5qN20?oc=5"
         }
       ]
     },
@@ -283,13 +356,34 @@
       ]
     },
     {
+      "id": "ct-d173ecfca0",
+      "headline": "Troop C Log: The Latest CT State Police Arrests In Tolland County",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Tolland",
+      "county": "Tolland County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-15T14:02:38+00:00",
+      "publishedDisplay": "Dec 15 · 9:02 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb2ZBWFNsN2VVR19UUFdGcnRIX0NoUmo4RkhUQWFIY0FpZW1JamFMUXhhYjdQM2pSczlMVUctWEtoaTZmczFqVnRYQkVGR2pFVTFCTEROVm0wZnNqU0tTczRoMEFfRTVZZk80UXluRm9aaERxNWMydlk5dXltMWVoZ0dhOHB3WjdpUHZSV1M2VFpNeV82U1ZvY0k0NXBNUG_SAbYBQVVfeXFMTWFhc1hRS0h2NDA1VzhYWW9ES3NTYV9xRjhiSUljcEhiXzg4WGM0UVVvMVdtay01UV9IM0hhV2swSUdxZXoxWkIwVTFZOWVjOWlDeWJXeGRoTFcyWUJGVlZJdks2Z21MMWlrOHIyZlM2QTVibG5kSVJvUzktZzBsbmx4WXA2bGc5ODd5UTNORUxBektkODNQMlFNRFlQS1dEOU9XazVvSC0xbkVWeFlwcFFzTXY0LWc?oc=5",
+      "primaryPublisher": "Patch",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "Patch",
+          "title": "Troop C Log: The Latest CT State Police Arrests In Tolland County",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb2ZBWFNsN2VVR19UUFdGcnRIX0NoUmo4RkhUQWFIY0FpZW1JamFMUXhhYjdQM2pSczlMVUctWEtoaTZmczFqVnRYQkVGR2pFVTFCTEROVm0wZnNqU0tTczRoMEFfRTVZZk80UXluRm9aaERxNWMydlk5dXltMWVoZ0dhOHB3WjdpUHZSV1M2VFpNeV82U1ZvY0k0NXBNUG_SAbYBQVVfeXFMTWFhc1hRS0h2NDA1VzhYWW9ES3NTYV9xRjhiSUljcEhiXzg4WGM0UVVvMVdtay01UV9IM0hhV2swSUdxZXoxWkIwVTFZOWVjOWlDeWJXeGRoTFcyWUJGVlZJdks2Z21MMWlrOHIyZlM2QTVibG5kSVJvUzktZzBsbmx4WXA2bGc5ODd5UTNORUxBektkODNQMlFNRFlQS1dEOU9XazVvSC0xbkVWeFlwcFFzTXY0LWc?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-11ab7005d5",
       "headline": "Former Connecticut lawmaker appeals campaign finance fraud conviction",
       "summary": "",
       "imageUrl": "",
       "town": "Connecticut",
       "county": "Statewide",
-      "category": "COURT",
+      "category": "CRIME",
       "publishedAt": "2026-12-15T12:32:21+00:00",
       "publishedDisplay": "Dec 15 · 7:32 AM EST",
       "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkQ4cGtiY2NIUGY1Y2lXNUV2WXo1dGFiQTRKcTIyMXk4OG1mcUpZYlU1alYxSGdqR3JVUmNqRm5GU29nU1ZmNndEUDAtN1BneUxiM3pxTTgwQWRfUmdOQkNZU3J0ajNZdWRjak1saFB6WW8tWkJkZVFQYlhmTzdTcTg1emdUTkpxelZiN0prS1B2RjFfMlBrRVZMRE9XMlo1?oc=5",
@@ -398,6 +492,27 @@
       ]
     },
     {
+      "id": "ct-4c8a983851",
+      "headline": "Groton police investigating alleged larceny at Walmart",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Groton",
+      "county": "New London County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-15T01:38:26+00:00",
+      "publishedDisplay": "Dec 14 · 8:38 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUhsTlhVWGZyM2dwajRBMnV6b1lacjBYQmdrcWNzSnp0alBtc1RtOTltT3BTTGhiaHFYX2Q2d1RtcW5EcGFOazRoUkpCMmJ1QUVvTmVKM2llRjU4aFZPcXRubGwxY3lnMXladDdseC15aDlQUl92b1pLQWM3R1FWeVJHQTZ1ZE9QTlhuelZNd1RjSklKcVQ3ZFN4U0lYaHFxRXF6Znl6N2pyUEtwVmN1bnZINU9adDRZTVQwctIBwgFBVV95cUxPSGh6bUVneVluQ0N2VU14T3VqMmV2ZTJ2bnNMT3BfeF9RTEZUVnVvVW81LW9TSUZPRm13enFsUUl4aGRvSU9zZHljYnlUUFVieWVGOWc4MnVWaTBpWWVoMk0xbEI2QVFvWTBBN2VsbWtXek9pQTN1YWJkc1JSaGM3ZVJZS1VSdzZjNzRwOXNwX0xXT3FQd3BLZ1R2dHdCRThpYzR3SkljT2pBcHBxTnBmWnBpZXVRXzktbkxQVWtHc2xvQQ?oc=5",
+      "primaryPublisher": "WTNH 8",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "Groton police investigating alleged larceny at Walmart",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUhsTlhVWGZyM2dwajRBMnV6b1lacjBYQmdrcWNzSnp0alBtc1RtOTltT3BTTGhiaHFYX2Q2d1RtcW5EcGFOazRoUkpCMmJ1QUVvTmVKM2llRjU4aFZPcXRubGwxY3lnMXladDdseC15aDlQUl92b1pLQWM3R1FWeVJHQTZ1ZE9QTlhuelZNd1RjSklKcVQ3ZFN4U0lYaHFxRXF6Znl6N2pyUEtwVmN1bnZINU9adDRZTVQwctIBwgFBVV95cUxPSGh6bUVneVluQ0N2VU14T3VqMmV2ZTJ2bnNMT3BfeF9RTEZUVnVvVW81LW9TSUZPRm13enFsUUl4aGRvSU9zZHljYnlUUFVieWVGOWc4MnVWaTBpWWVoMk0xbEI2QVFvWTBBN2VsbWtXek9pQTN1YWJkc1JSaGM3ZVJZS1VSdzZjNzRwOXNwX0xXT3FQd3BLZ1R2dHdCRThpYzR3SkljT2pBcHBxTnBmWnBpZXVRXzktbkxQVWtHc2xvQQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-d4405acd8c",
       "headline": "Probable cause hearing still undecided for Danbury woman charged in 2018 newborn death",
       "summary": "",
@@ -415,27 +530,6 @@
           "publisher": "News-Times",
           "title": "Probable cause hearing still undecided for Danbury woman charged in 2018 newborn death",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlp6ZU9xcW1abnNvc3dTNEhSODh3aTFKOU4ybkhPeklaWWZSQjhTTHlmSGZOMEJ1dFFrNGpOSzBCU2d0UU5meVVtNVh2Y25qRmhRZlI1bGdzbTc5bFNzQnktaGp0cjZxY3VqRDJGdGxnQ0hnQ2F3YWstYXZ1ZjBUTUZXaVltSG1Wb1JDWFExLTdrbXM0R28wLUJmWDJ1RTVWcWtv?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-afbc77502e",
-      "headline": "RELEASE: On Sandy Hook Anniversary, Gottheimer Introduces New Legislation to Keep Guns Out of Children's Hands",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Sandy Hook",
-      "county": "Fairfield County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T23:00:30+00:00",
-      "publishedDisplay": "Dec 14 · 6:00 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlduM0NWNnR4YkNpREZ5TUtDR3JKdDJBZEwzNUtDV2d3LWpUMFF5THotNUc3VS0zaGFYZU9RenAyVXlxYkFjaGlqbnNjYlZ0VFZSYzhtSzVreWItZHZNd1BxZWpzRWZ4dk1Xb3V6d0Z3cHVkQUY5cmNMRVY0WjhVYjFEZ0dGSlA5cjVwNmV3bWprcWlUZWJvYzBzd2RJN3I4eHQ5LUVpSkhkUzNKQ3dCcUVNU3hJbDZjNGRKWjYyU0dsTHpNVElFUkYxdHJBWFlPTTExUHRJUEd3QQ?oc=5",
-      "primaryPublisher": "House.gov",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "House.gov",
-          "title": "RELEASE: On Sandy Hook Anniversary, Gottheimer Introduces New Legislation to Keep Guns Out of Children's Hands",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlduM0NWNnR4YkNpREZ5TUtDR3JKdDJBZEwzNUtDV2d3LWpUMFF5THotNUc3VS0zaGFYZU9RenAyVXlxYkFjaGlqbnNjYlZ0VFZSYzhtSzVreWItZHZNd1BxZWpzRWZ4dk1Xb3V6d0Z3cHVkQUY5cmNMRVY0WjhVYjFEZ0dGSlA5cjVwNmV3bWprcWlUZWJvYzBzd2RJN3I4eHQ5LUVpSkhkUzNKQ3dCcUVNU3hJbDZjNGRKWjYyU0dsTHpNVElFUkYxdHJBWFlPTTExUHRJUEd3QQ?oc=5"
         }
       ]
     },
@@ -488,27 +582,6 @@
           "publisher": "WTNH 8",
           "title": "Bodycam footage released of Union crash involving state police cruiser and tractor-trailer: WATCH",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVTR0VHl6cGRVX2c2SlhqTFl5WGVFUzVVNEJBRGtiS20wR0NWWFRNeWh5WDZGbkI5WWd4QTNDT3pSNVltM1BHdTVHNW5TM3hqQWJ3Z3laMmlKZDVOSDBLaG9pYnpVbkhjMU44d3NHeno5dkJqVWw3LUtRS1hRa1A5dGZGTDlQSWNUTFkwcFdRenZidUV1WHBjOExvMF9RNjljYkg4NS1IY1ZPZmhOSjd0S2gzYzROMG9nU2FYX01zamJKOE90RGtOSjJGQl8xVHRvUWFBV2ZjQ3Njek3SAeABQVVfeXFMTzNUS0F3NHBqbFNrYzdmdWN1TlMtU3FXRGRLcW02YzdOeHBxUi1ud0RfcUFBblMzTWF4MW5uWnFmOWJPUE4xdHJTNUh4NkRpYmxyVmEwUGJfWGdFTFhYSF9veHdnREtHM1BVNlg5d0dxeDIwYjdEWW9GcUVBb2I1ejNRSGtmc21OSVBkeHpSa2pxbEVkWndVUlp0ckZMNnJXSGljUl8wb3dRS19UTFJQcS1id3phdFVFXzhGaUt6dUI3cERVa1hmY1JMY0lKZkJ3MWVOX1M1V01EMlcwem5JdmU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-f86671c232",
-      "headline": "Waterbury increases police patrols after deadly Milwaukee mosque shooting",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Waterbury",
-      "county": "New Haven County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T09:54:16+00:00",
-      "publishedDisplay": "Dec 14 · 4:54 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2gzZ3RzelJHMGdocUpySERyZlRRdjRzZmdCZTR4YU9KYmpGeU93azk5VVJCS3J3MVVUamdjR1l3UmlleG1zQUROdldESndIbU56Q2dZYS1NM3FKZnp0OGx2TmRZX3l4OTF2cEtCSEo2NWdpc3BYZ3JYdExVc0JyS3ZLbzRUUl9HbGhJalBGMU5OOFRfQ1FKWTdJZkNTMnVxc1HSAacBQVVfeXFMTXd6WG9KTkRvQ3U5aWFVXzhoN3RfYnE2aW1lMnNTZHE0eVhwdzRpa2pOYTZBdU9XWGxZbS1FbXFFYWhOTndabVlleUhjWGR1M3JXSE5taXpmNXlsRk95VmhYMUI5V2d1eGRXbnRHaENpUmZTQU90SUJiNjhEd19PSXhaQlFUVDhCVU5WdTlaVDB1YlhNc0NyZ3pmV3piVmNoMWtXblRQTlk?oc=5",
-      "primaryPublisher": "WTNH 8",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WTNH 8",
-          "title": "Waterbury increases police patrols after deadly Milwaukee mosque shooting",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2gzZ3RzelJHMGdocUpySERyZlRRdjRzZmdCZTR4YU9KYmpGeU93azk5VVJCS3J3MVVUamdjR1l3UmlleG1zQUROdldESndIbU56Q2dZYS1NM3FKZnp0OGx2TmRZX3l4OTF2cEtCSEo2NWdpc3BYZ3JYdExVc0JyS3ZLbzRUUl9HbGhJalBGMU5OOFRfQ1FKWTdJZkNTMnVxc1HSAacBQVVfeXFMTXd6WG9KTkRvQ3U5aWFVXzhoN3RfYnE2aW1lMnNTZHE0eVhwdzRpa2pOYTZBdU9XWGxZbS1FbXFFYWhOTndabVlleUhjWGR1M3JXSE5taXpmNXlsRk95VmhYMUI5V2d1eGRXbnRHaENpUmZTQU90SUJiNjhEd19PSXhaQlFUVDhCVU5WdTlaVDB1YlhNc0NyZ3pmV3piVmNoMWtXblRQTlk?oc=5"
         }
       ]
     },
