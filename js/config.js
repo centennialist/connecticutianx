@@ -4,6 +4,7 @@
 export const SITE_CONFIG = {
   siteUrl: 'https://connecticutianx.com',
   liveDataBaseUrl: 'https://raw.githubusercontent.com/centennialist/connecticutianx/main',
+  trafficApiUrl: '/.netlify/functions/ctroads',
   socialLinks: {
     instagram: 'https://www.instagram.com/connecticutianx/',
     tiktok: 'https://www.tiktok.com/@connecticutianx',

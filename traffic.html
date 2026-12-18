@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live CT Traffic Alerts &amp; Highway Camera Map — ConnecticutianX</title>
+  <meta
+    name="description"
+    content="Live Connecticut traffic alerts, crashes, closures, delays, and interactive highway camera map covering 340+ CTDOT cameras along I-95, I-84, Route 15, I-91, Route 8, and I-395."
+  />
+  <meta name="theme-color" content="#0B1120" id="meta-theme-color" />
+  <link rel="icon" type="image/png" href="assets/crest-emblem.png" />
+  <link rel="canonical" href="https://connecticutianx.com/traffic.html" />
+
+  <!-- Open Graph & Social Meta -->
+  <meta property="og:site_name" content="ConnecticutianX" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Live CT Traffic Alerts &amp; Highway Camera Map — ConnecticutianX" />
+  <meta
+    property="og:description"
+    content="Interactive Connecticut highway camera map + live I-95, I-84, Route 15, I-91, and Route 8 alerts powered by CTDOT data."
+  />
+  <meta property="og:url" content="https://connecticutianx.com/traffic.html" />
+  <meta property="og:image" content="https://connecticutianx.com/assets/plate-traffic.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@ConnecticutianX" />
+  <meta name="twitter:title" content="Live CT Traffic Alerts &amp; Highway Camera Map — ConnecticutianX" />
+  <meta
+    name="twitter:description"
+    content="Interactive Connecticut highway camera map + live crashes, closures, and delays."
+  />
+  <meta name="twitter:image" content="https://connecticutianx.com/assets/plate-traffic.png" />
+
+  <!-- Default to Dark Mode; switch to Light Mode only if saved -->
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('ctx-theme') === 'light') {
+          document.documentElement.removeAttribute('data-theme');
+          var meta = document.getElementById('meta-theme-color');
+          if (meta) meta.setAttribute('content', '#F5F7FA');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Modern Newsroom Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Leaflet + MarkerCluster (Zero API Keys) -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+    crossorigin=""
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
+    crossorigin=""
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHJ2CS9PHK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ZHJ2CS9PHK');
+  </script>
+</head>
+<body>
+  <!-- Top Live Corridor Status Bar -->
+  <div class="top-wire-bar traffic-top-bar" role="region" aria-label="Live Connecticut Highway Status">
+    <div class="container top-wire-inner">
+      <div class="wire-top-tags" id="traffic-corridor-bar">
+        <span class="wire-bar-label">CT TRAFFIC:</span>
+        <button type="button" class="wire-status-tag" data-bar-corridor="I-95">I-95</button>
+        <button type="button" class="wire-status-tag" data-bar-corridor="I-84">I-84</button>
+        <button type="button" class="wire-status-tag" data-bar-corridor="Route 15">ROUTE 15</button>
+        <button type="button" class="wire-status-tag" data-bar-corridor="I-91">I-91</button>
+        <button type="button" class="wire-status-tag" data-bar-corridor="Route 8">ROUTE 8</button>
+        <button type="button" class="wire-status-tag" data-bar-corridor="I-395">I-395</button>
+      </div>
+      <div class="traffic-bar-right">
+        <span class="traffic-source-pill" id="traffic-source-badge">SYNCING...</span>
+        <span class="wire-updated-pill" id="traffic-updated-label">UPDATED: SYNCING...</span>
+        <button type="button" class="traffic-refresh-mini" id="traffic-refresh-btn" title="Refresh traffic data">
+          &#x21bb; Refresh
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Modern Newsroom Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup" aria-label="ConnecticutianX Home">
+        <img src="assets/crest-emblem.png" alt="ConnecticutianX Crest" class="brand-crest-img" width="40" height="40" />
+        <span>
+          <span class="brand-wordmark">Connecticutian<span class="brand-x">X</span></span>
+          <span class="brand-sub">Est. 1788 &middot; CT Traffic &amp; Cams</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Front Page</a></li>
+          <li><a href="traffic.html" class="is-current">Traffic &amp; Cams</a></li>
+          <li><a href="index.html#watch-reels">Featured Reels</a></li>
+          <li><a href="index.html#live-wire">Live Wire</a></li>
+          <li><a href="#weekly-briefing">Weekly Briefing</a></li>
+          <li><a href="advertise.html">Advertise</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn btn-outline btn-xs"
+          id="theme-toggle-btn"
+          aria-pressed="true"
+          aria-label="Toggle day or night mode"
+        >
+          DAY MODE
+        </button>
+        <a href="#weekly-briefing" class="btn btn-crimson btn-xs header-cta-btn">Weekly Briefing</a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          MENU
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Over Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Navigation menu" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-header">
+        <span class="brand-wordmark" style="font-size:1.12rem;">Connecticutian<span class="brand-x">X</span></span>
+        <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close navigation menu">&times;</button>
+      </div>
+      <ul class="mobile-drawer-links">
+        <li><a href="index.html" class="drawer-link">Front Page <span>&rarr;</span></a></li>
+        <li><a href="traffic.html" class="drawer-link">Traffic &amp; Cams <span>&rarr;</span></a></li>
+        <li><a href="#my-commute-section" class="drawer-link">My Commute Cams <span>&rarr;</span></a></li>
+        <li><a href="#traffic-alerts-section" class="drawer-link">Active Alerts Feed <span>&rarr;</span></a></li>
+        <li><a href="index.html#live-wire" class="drawer-link">Live CT Wire <span>&rarr;</span></a></li>
+        <li><a href="advertise.html" class="drawer-link">Advertise / Media Kit <span>&rarr;</span></a></li>
+      </ul>
+      <a href="#weekly-briefing" class="btn btn-crimson drawer-link">Get the Weekly Briefing Free</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Compact Traffic Command Header & Filter Bar -->
+    <section class="traffic-hero" aria-label="Connecticut Traffic Command Header">
+      <div class="container">
+        <div class="traffic-hero-top">
+          <div>
+            <span class="eyebrow">
+              <span class="live-dot" aria-hidden="true"></span>
+              CTDOT Live Highway Map &amp; Alerts
+            </span>
+            <h1 class="traffic-page-title">Live CT Traffic Alerts &amp; Highway Cameras</h1>
+            <p class="traffic-page-sub">
+              Tap any highway pin to inspect live CTDOT camera views, step exit-by-exit down your route, and pin up to 6 cameras to My Commute.
+            </p>
+          </div>
+          <div class="traffic-kpi-strip" id="traffic-kpi-strip" aria-live="polite">
+            <div class="traffic-kpi">
+              <span class="traffic-kpi-val is-critical" id="kpi-severe">0</span>
+              <span class="traffic-kpi-lbl">Crashes / Closures</span>
+            </div>
+            <div class="traffic-kpi">
+              <span class="traffic-kpi-val is-amber" id="kpi-work">0</span>
+              <span class="traffic-kpi-lbl">Roadwork</span>
+            </div>
+            <div class="traffic-kpi">
+              <span class="traffic-kpi-val" id="kpi-delays">0</span>
+              <span class="traffic-kpi-lbl">Delays</span>
+            </div>
+            <div class="traffic-kpi">
+              <span class="traffic-kpi-val is-cam" id="kpi-cams">0</span>
+              <span class="traffic-kpi-lbl">Cameras</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Search, Corridor Chips & Layer Toggles -->
+        <div class="traffic-command-bar">
+          <div class="traffic-search-row">
+            <label for="traffic-search" class="sr-only">Search town, highway, exit, or camera</label>
+            <input
+              type="search"
+              id="traffic-search"
+              class="input-field traffic-search-input"
+              placeholder="Search town, exit, I-95, I-84, Route 15, Stamford, Hartford..."
+            />
+            <button type="button" class="btn btn-outline btn-sm" id="commute-jump-btn">
+              ★ My Commute (<span id="commute-count-badge">0</span>)
+            </button>
+            <button type="button" class="btn btn-outline btn-sm" id="traffic-reset-btn" hidden>
+              Reset
+            </button>
+          </div>
+
+          <div class="traffic-filters-row">
+            <div class="traffic-corridor-chips" id="traffic-corridor-chips" role="group" aria-label="Filter by highway corridor">
+              <button type="button" class="map-chip is-active" data-corridor="ALL">All CT</button>
+              <button type="button" class="map-chip" data-corridor="I-95">I-95</button>
+              <button type="button" class="map-chip" data-corridor="I-84">I-84</button>
+              <button type="button" class="map-chip" data-corridor="Route 15">Route 15 / Merritt</button>
+              <button type="button" class="map-chip" data-corridor="I-91">I-91</button>
+              <button type="button" class="map-chip" data-corridor="Route 8">Route 8</button>
+              <button type="button" class="map-chip" data-corridor="I-395">I-395</button>
+              <button type="button" class="map-chip" data-corridor="I-691">I-691</button>
+              <button type="button" class="map-chip" data-corridor="Route 2">Route 2</button>
+              <button type="button" class="map-chip" data-corridor="Route 9">Route 9</button>
+            </div>
+
+            <div class="traffic-layer-toggles" role="group" aria-label="Toggle map layers">
+              <button type="button" class="layer-toggle is-on" data-layer="cameras" aria-pressed="true">
+                <span class="layer-dot dot-cam" aria-hidden="true"></span> Cameras
+              </button>
+              <button type="button" class="layer-toggle is-on" data-layer="severe" aria-pressed="true">
+                <span class="layer-dot dot-severe" aria-hidden="true"></span> Crashes &amp; Closures
+              </button>
+              <button type="button" class="layer-toggle is-on" data-layer="roadwork" aria-pressed="true">
+                <span class="layer-dot dot-work" aria-hidden="true"></span> Roadwork
+              </button>
+              <button type="button" class="layer-toggle is-on" data-layer="delays" aria-pressed="true">
+                <span class="layer-dot dot-delay" aria-hidden="true"></span> Delays
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unified Interactive Map + Docked Drawer / Slide-Up Camera Sheet -->
+    <section class="traffic-map-section" aria-label="Interactive Connecticut Traffic and Camera Map">
+      <div class="container">
+        <div class="traffic-map-shell" id="traffic-map-shell">
+          <div class="traffic-map-canvas-wrap">
+            <div id="ct-traffic-map" class="ct-traffic-map" role="application" aria-label="Interactive map of Connecticut highway cameras and live traffic incidents"></div>
+            <div class="map-status-overlay" id="map-status-overlay">
+              <span id="map-visible-summary">Loading Connecticut highway map...</span>
+            </div>
+            <button type="button" class="map-fit-btn" id="map-fit-btn" title="Reset view to all of Connecticut">
+              Reset View
+            </button>
+          </div>
+
+          <!-- Camera Viewer Sheet (slide-up on mobile, side drawer on desktop) -->
+          <div class="camera-sheet-backdrop" id="camera-sheet-backdrop" hidden></div>
+          <aside class="camera-sheet" id="camera-sheet" aria-label="Live highway camera viewer" aria-hidden="true" hidden>
+            <div class="camera-sheet-handle" aria-hidden="true"></div>
+            <div class="camera-sheet-header">
+              <div class="camera-sheet-badges">
+                <span class="corridor-badge" id="cam-sheet-corridor">I-95</span>
+                <span class="town-badge" id="cam-sheet-direction">NORTHBOUND</span>
+                <span class="font-mono camera-sheet-town" id="cam-sheet-town">Connecticut</span>
+              </div>
+              <button type="button" class="modal-close-btn" id="cam-sheet-close" aria-label="Close camera viewer">
+                CLOSE &times;
+              </button>
+            </div>
+
+            <div class="camera-sheet-body">
+              <h2 class="camera-sheet-title" id="cam-sheet-title">Select a camera pin</h2>
+              <p class="camera-sheet-desc" id="cam-sheet-desc"></p>
+
+              <div class="camera-frame-wrap" id="cam-sheet-frame-wrap">
+                <div class="camera-shimmer" id="cam-sheet-shimmer" aria-hidden="true"></div>
+                <img
+                  id="cam-sheet-img"
+                  class="camera-live-img"
+                  alt="Live CTDOT highway camera view"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="camera-offline-box" id="cam-sheet-offline" hidden>
+                  <p>Camera feed temporarily unavailable or timed out.</p>
+                  <div class="camera-offline-actions">
+                    <button type="button" class="btn btn-outline btn-xs" id="cam-sheet-retry-btn">Retry Feed</button>
+                    <a href="https://ctroads.org/cctv" target="_blank" rel="noopener noreferrer" class="btn btn-crimson btn-xs" id="cam-sheet-ctroads-fallback">
+                      Open on CTroads &nearr;
+                    </a>
+                  </div>
+                </div>
+                <span class="camera-live-chip" id="cam-sheet-live-chip">LIVE &middot; CTDOT</span>
+              </div>
+
+              <div class="camera-refresh-bar">
+                <span class="font-mono camera-refresh-meta" id="cam-sheet-refresh-meta">Auto-refresh: 15s</span>
+                <div class="camera-refresh-btns">
+                  <button type="button" class="btn btn-outline btn-xs" id="cam-autorefresh-toggle" aria-pressed="true">
+                    Pause
+                  </button>
+                  <button type="button" class="btn btn-outline btn-xs" id="cam-refresh-now-btn">
+                    &#x21bb; Refresh Now
+                  </button>
+                </div>
+              </div>
+
+              <div class="camera-nav-row">
+                <button type="button" class="btn btn-outline btn-sm" id="cam-prev-btn">
+                  &larr; Prev
+                </button>
+                <span class="font-mono camera-nav-pos" id="cam-nav-pos">1 / 1</span>
+                <button type="button" class="btn btn-outline btn-sm" id="cam-next-btn">
+                  Next &rarr;
+                </button>
+              </div>
+
+              <div class="camera-actions-row">
+                <button type="button" class="btn btn-crimson btn-sm" id="cam-pin-btn">
+                  &#9734; Pin to My Commute
+                </button>
+                <button type="button" class="btn btn-outline btn-sm share-btn-inline" id="cam-share-btn">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="18" cy="5" r="3" />
+                    <circle cx="6" cy="12" r="3" />
+                    <circle cx="18" cy="19" r="3" />
+                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+                  </svg>
+                  <span>Share</span>
+                </button>
+              </div>
+
+              <p class="camera-sheet-foot font-mono">
+                Source: <a href="https://ctroads.org/cctv" target="_blank" rel="noopener noreferrer" id="cam-sheet-source-link">CTDOT / CTroads &nearr;</a>
+                &middot; Snapshots refresh only while open or pinned.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pinned "My Commute" Cameras Section -->
+    <section class="my-commute-section" id="my-commute-section" aria-labelledby="commute-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Personal Watchlist &middot; Saved on This Device</span>
+            <h2 class="section-title" id="commute-heading">My Commute Cameras <span class="commute-count-inline" id="commute-heading-count">(0/6)</span></h2>
+            <p class="section-subtitle">
+              Pin up to 6 daily highway cameras to monitor them side-by-side. Only pinned cameras and the open viewer auto-refresh every 15 seconds.
+            </p>
+          </div>
+          <div class="commute-header-actions">
+            <button type="button" class="btn btn-outline btn-xs" id="commute-refresh-toggle" aria-pressed="true">
+              Auto-Refresh: ON
+            </button>
+            <button type="button" class="btn btn-outline btn-xs" id="commute-refresh-all-btn">
+              &#x21bb; Refresh All
+            </button>
+          </div>
+        </div>
+
+        <div class="commute-empty" id="commute-empty-state">
+          <strong>No cameras pinned yet.</strong> Tap any camera icon on the map above and click <strong>Pin to My Commute</strong> to build your personal multi-cam wall.
+        </div>
+        <div class="commute-grid" id="commute-grid" hidden></div>
+      </div>
+    </section>
+
+    <!-- Live CT Traffic Alerts Feed Section -->
+    <section class="traffic-alerts-section" id="traffic-alerts-section" aria-labelledby="alerts-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">
+              <span class="live-dot" aria-hidden="true"></span>
+              Sorted by Severity &middot; Updated Every 60s
+            </span>
+            <h2 class="section-title" id="alerts-heading">Active Connecticut Traffic Alerts</h2>
+            <p class="section-subtitle">
+              Closures, crashes, roadwork, and major delays across Connecticut highways — each paired with the closest live CTDOT cameras.
+            </p>
+          </div>
+          <span class="font-mono" style="font-size:0.76rem;color:var(--ink-muted);" id="alerts-showing-label">Loading alerts...</span>
+        </div>
+
+        <div class="traffic-alerts-grid" id="traffic-alerts-grid" aria-live="polite"></div>
+        <div class="traffic-empty-alerts" id="traffic-alerts-empty" hidden>
+          No active traffic alerts match your current corridor or search filter. Try selecting <strong>All CT</strong> or clearing your search.
+        </div>
+      </div>
+    </section>
+
+    <!-- Presenting Sponsor Banner (from SITE_CONFIG) -->
+    <section class="sponsor-slot-section" id="sponsor-slot" aria-label="Presenting Sponsor">
+      <div class="container">
+        <div class="sponsor-banner" id="sponsor-banner-card"></div>
+      </div>
+    </section>
+
+    <!-- Commuter Dashcam Pick (from SITE_CONFIG) -->
+    <section class="gear-section" id="commuter-gear" aria-labelledby="commuter-gear-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Commuter Protection Pick</span>
+            <h2 class="section-title" id="commuter-gear-heading">Recommended Dashcam Gear for CT Drivers</h2>
+          </div>
+        </div>
+        <div class="gear-grid gear-grid-single" id="traffic-gear-grid"></div>
+        <p class="gear-disclosure" id="traffic-gear-disclosure"></p>
+      </div>
+    </section>
+
+    <!-- Weekly Briefing Newsletter CTA -->
+    <section class="briefing-section" id="weekly-briefing" aria-labelledby="briefing-heading">
+      <div class="container">
+        <div class="briefing-card">
+          <div class="briefing-grid">
+            <div>
+              <span class="eyebrow">Delivered Weekly &middot; Sundays 7:00 AM EST &middot; Free</span>
+              <h2 class="briefing-title" id="briefing-heading">
+                The Weekly Briefing: CT Crime, Highway &amp; Court Roundup
+              </h2>
+              <p class="briefing-copy">
+                Get Connecticut’s biggest arrests, I-95 / I-84 / Route 15 highway advisories, and Superior Court docket updates delivered straight to your inbox every Sunday morning.
+              </p>
+              <ul class="briefing-perks">
+                <li><strong>&#10003; Commuter Alerts:</strong> Weekly construction &amp; public safety warnings for major CT routes.</li>
+                <li><strong>&#10003; Town-by-Town Highlights:</strong> Key arrests &amp; investigations across all 8 counties.</li>
+                <li><strong>&#10003; Court Docket Follow-Ups:</strong> Arraignments, bonds, and sentencings after the headline.</li>
+              </ul>
+            </div>
+
+            <div class="briefing-form-box">
+              <h3 style="font-family:var(--font-display);font-size:1.18rem;font-weight:800;margin-bottom:6px;">
+                Subscribe to The Weekly Briefing
+              </h3>
+              <p style="font-size:0.85rem;color:var(--ink-muted);margin-bottom:12px;">
+                100% free. Zero spam. Unsubscribe anytime.
+              </p>
+              <form
+                class="briefing-form-stack"
+                id="banner-newsletter-form"
+                name="newsletter-banner"
+                method="POST"
+                data-netlify="true"
+                netlify-honeypot="bot-field"
+                novalidate
+              >
+                <input type="hidden" name="form-name" value="newsletter-banner" />
+                <input type="hidden" name="source" value="traffic-page-newsletter" />
+                <input type="hidden" name="bot-field" />
+                <label for="banner-email" class="sr-only">Your email address</label>
+                <input
+                  type="email"
+                  id="banner-email"
+                  name="email"
+                  class="input-field"
+                  placeholder="you@connecticut.com"
+                  autocomplete="email"
+                  required
+                />
+                <button type="submit" class="btn btn-crimson">Subscribe Free &rarr;</button>
+              </form>
+              <div class="form-feedback" id="banner-newsletter-feedback" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Newsroom Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a href="index.html" class="brand-lockup" aria-label="ConnecticutianX Home">
+          <img src="assets/crest-emblem.png" alt="ConnecticutianX Crest" class="brand-crest-img" width="38" height="38" />
+          <span>
+            <span class="brand-wordmark" style="color:#FFFFFF;">Connecticutian<span class="brand-x">X</span></span>
+            <span class="brand-sub" style="color:#94A3B8;">Est. 1788 &middot; connecticutianx.com</span>
+          </span>
+        </a>
+
+        <div class="conn-social-row" aria-label="Footer Links">
+          <a href="index.html" class="conn-social-pill">Front Page</a>
+          <a href="traffic.html" class="conn-social-pill">Traffic &amp; Cams</a>
+          <a href="advertise.html" class="conn-social-pill">Advertise / Media Kit</a>
+          <a href="https://www.facebook.com/ConnecticutianX" target="_blank" rel="noopener noreferrer" class="conn-social-pill">Facebook</a>
+          <a href="https://www.instagram.com/connecticutianx/" target="_blank" rel="noopener noreferrer" class="conn-social-pill">Instagram</a>
+          <a href="https://www.tiktok.com/@connecticutianx" target="_blank" rel="noopener noreferrer" class="conn-social-pill">TikTok</a>
+          <a href="https://www.youtube.com/@connecticutianx" target="_blank" rel="noopener noreferrer" class="conn-social-pill">YouTube</a>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <p class="legal-disclaimer">
+          <strong>Traffic &amp; Camera Data Attribution:</strong> Live incidents, closures, roadwork, delays, and highway CCTV snapshots are sourced from Connecticut Department of Transportation (<a href="https://ctroads.org/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">CTDOT / CTroads</a>) public traveler feeds. Map tiles &copy; Esri, Garmin, NOAA, OpenStreetMap contributors. Never operate a device while driving — dial 911 for active emergencies.
+        </p>
+        <div class="copyright-row">
+          <span>&copy; 2026 ConnecticutianX Media. All rights reserved.</span>
+          <span>STAY SHARP, CONNECTICUT. &middot; EST. 1788</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Up Share Sheet Modal (shared design with index.html) -->
+  <div class="modal-backdrop share-sheet-backdrop" id="share-modal" role="dialog" aria-modal="true" aria-labelledby="share-modal-title" aria-hidden="true">
+    <div class="share-sheet-dialog">
+      <div class="share-sheet-handle" aria-hidden="true"></div>
+      <div class="modal-header">
+        <div class="modal-header-tags">
+          <span class="cat-badge cat-traffic" id="share-type-badge">SHARE ALERT</span>
+          <span class="town-badge" id="share-town-badge">CONNECTICUT</span>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="share-modal" aria-label="Close share sheet">
+          CLOSE &times;
+        </button>
+      </div>
+
+      <div class="share-sheet-body">
+        <h2 class="share-sheet-headline" id="share-modal-title"></h2>
+
+        <div class="share-link-box">
+          <label for="share-link-input" class="sr-only">Shareable link</label>
+          <input type="text" id="share-link-input" class="share-link-input" readonly />
+          <button type="button" class="btn btn-crimson btn-sm" id="share-copy-btn">Copy</button>
+        </div>
+
+        <div class="share-options-grid">
+          <a href="#" class="share-option-btn" id="share-sms-link">
+            <span class="share-option-icon share-icon-sms" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg>
+            </span>
+            <span>Text (SMS)</span>
+          </a>
+          <a href="#" class="share-option-btn" id="share-email-link">
+            <span class="share-option-icon share-icon-email" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </span>
+            <span>Email</span>
+          </a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="share-option-btn" id="share-fb-link">
+            <span class="share-option-icon share-icon-fb" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5H16.7V5c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V11H7.3v3H10v8h3.5z" />
+              </svg>
+            </span>
+            <span>Facebook</span>
+          </a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="share-option-btn" id="share-x-link">
+            <span class="share-option-icon share-icon-x" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+                <path d="M18.244 2H21.5l-7.11 8.127L22.75 22h-6.55l-5.13-6.71L5.2 22H1.94l7.61-8.697L1.5 2h6.72l4.64 6.135L18.244 2zm-1.14 18h1.8L7.23 3.89H5.3L17.104 20z" />
+              </svg>
+            </span>
+            <span>X</span>
+          </a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="share-option-btn" id="share-wa-link">
+            <span class="share-option-icon share-icon-wa" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+            </span>
+            <span>WhatsApp</span>
+          </a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="share-option-btn" id="share-reddit-link">
+            <span class="share-option-icon share-icon-reddit" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="14" r="7" />
+                <circle cx="9.5" cy="13.5" r="1" fill="currentColor" stroke="none" />
+                <circle cx="14.5" cy="13.5" r="1" fill="currentColor" stroke="none" />
+                <path d="M9.5 16.5c1.5 1 3.5 1 5 0" />
+                <path d="M12 7l2-3 3 1" />
+                <circle cx="18" cy="5.5" r="1.5" />
+              </svg>
+            </span>
+            <span>Reddit</span>
+          </a>
+        </div>
+
+        <button type="button" class="btn btn-outline share-native-btn" id="share-native-btn" hidden>
+          Share via Phone / More Apps &rarr;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Leaflet & MarkerCluster JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin=""></script>
+  <script type="module" src="js/traffic.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/api/ctroads"
+  to = "/.netlify/functions/ctroads"
+  status = 200
+  force = true

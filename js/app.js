@@ -482,6 +482,154 @@ document.addEventListener('DOMContentLoaded', async () => {
     return;
   }
 
+  // Non-blocking Live Traffic Alert Banner on index.html
+  async function initHomeTrafficBanner() {
+    const slot = document.getElementById('home-traffic-live-slot');
+    if (!slot) return;
+
+    const apiBase = SITE_CONFIG.trafficApiUrl || '/.netlify/functions/ctroads';
+    let payload = null;
+    try {
+      const controller = new AbortController();
+      const timer = window.setTimeout(() => controller.abort(), 5000);
+      const res = await fetch(`${apiBase}?type=traffic`, { signal: controller.signal });
+      window.clearTimeout(timer);
+      if (res.ok) payload = await res.json();
+    } catch {
+      // fall through to cached snapshot
+    }
+    if (!payload || !Array.isArray(payload.events)) {
+      try {
+        const res = await fetch('data/traffic-fallback.json');
+        if (res.ok) payload = await res.json();
+      } catch {
+        slot.innerHTML = '<span class="home-traffic-pill">CT HIGHWAYS &middot; ALL CLEAR</span>';
+        return;
+      }
+    }
+    const events = Array.isArray(payload?.events) ? payload.events : [];
+    if (events.length === 0) {
+      slot.innerHTML = '<span class="home-traffic-pill">CT HIGHWAYS &middot; ALL CLEAR</span>';
+      return;
+    }
+
+    const summary = payload.summary || {};
+    const severeCount = (summary.closures || 0) + (summary.incidents || 0);
+    const pillLabel =
+      severeCount > 0
+        ? `${severeCount} Active Crash${severeCount === 1 ? '' : 'es'} / Closure${severeCount === 1 ? '' : 's'}`
+        : `${events.length} Active CT Traffic Alert${events.length === 1 ? '' : 's'}`;
+
+    function formatMilitaryDateTime(raw) {
+      const s = String(raw || '').trim();
+      if (!s) return '';
+      const m = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4}),?\s+(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+      if (m) {
+        const mm = m[1].padStart(2, '0');
+        const dd = m[2].padStart(2, '0');
+        const yy = m[3].slice(-2);
+        let hh = parseInt(m[4], 10);
+        const min = m[5];
+        const mer = m[6].toUpperCase();
+        if (mer === 'AM' && hh === 12) hh = 0;
+        else if (mer === 'PM' && hh !== 12) hh += 12;
+        return `${mm}/${dd}/${yy} ${String(hh).padStart(2, '0')}:${min}`;
+      }
+      const parsed = new Date(s);
+      if (!Number.isNaN(parsed.getTime())) {
+        try {
+          const parts = new Intl.DateTimeFormat('en-US', {
+            timeZone: 'America/New_York',
+            year: '2-digit',
+            month: '2-digit',
+            day: '2-digit',
+            hour: '2-digit',
+            minute: '2-digit',
+            hour12: false
+          }).formatToParts(parsed);
+          const get = (t) => parts.find((p) => p.type === t)?.value || '';
+          const h = get('hour') === '24' ? '00' : get('hour');
+          return `${get('month')}/${get('day')}/${get('year')} ${h}:${get('minute')}`;
+        } catch {
+          return s;
+        }
+      }
+      return s;
+    }
+
+    function formatTickerDescription(rawText) {
+      let text = String(rawText || '').replace(/\s+/g, ' ').trim();
+      text = text.replace(
+        /\s*(?:Reported|Updated|Last\s+updated)\s+(?:[A-Za-z]+,?\s+)?[A-Za-z]+\s+\d{1,2}(?:,?\s+\d{2,4})?\s+at\s+\d{1,2}:\d{2}\s*(?:a\.?m\.?|p\.?m\.?)\.?$/i,
+        ''
+      );
+      text = text.replace(/\b(\d{1,2}):(\d{2})\s*(a\.?m\.?|p\.?m\.?)\b/gi, (_, hStr, min, merRaw) => {
+        let h = parseInt(hStr, 10);
+        const isPm = merRaw.toLowerCase().startsWith('p');
+        if (!isPm && h === 12) h = 0;
+        else if (isPm && h !== 12) h += 12;
+        return `${String(h).padStart(2, '0')}:${min}`;
+      });
+      return text.trim();
+    }
+
+    const tickerEvents = events.slice(0, 15).map((ev) => ({
+      ev,
+      milStamp: formatMilitaryDateTime(ev.lastUpdated || ev.startDate),
+      cleanText: formatTickerDescription(ev.description || ev.headline)
+    }));
+
+    const buildTickerItems = (isClone) =>
+      tickerEvents
+        .map(({ ev, milStamp, cleanText }) => {
+          const cat = String(ev.category || 'DELAY').toUpperCase();
+          const sevClass =
+            cat === 'CLOSURE' || cat === 'INCIDENT'
+              ? 'is-severe'
+              : cat === 'ROADWORK'
+              ? 'is-work'
+              : 'is-delay';
+          const tagLabel =
+            ev.corridor && ev.corridor !== 'Other' ? ev.corridor.toUpperCase() : cat;
+          return `
+            <a href="traffic.html#alert-${encodeURIComponent(ev.id)}" class="home-traffic-ticker-item"${
+              isClone ? ' tabindex="-1"' : ''
+            }>
+              <span class="ticker-corridor-tag ${sevClass}">${escapeHtml(tagLabel)}</span>
+              ${milStamp ? `<span class="ticker-time-tag">${escapeHtml(milStamp)}</span>` : ''}
+              <span class="ticker-item-text">${escapeHtml(cleanText)}</span>
+              <span class="ticker-sep" aria-hidden="true">&bull;</span>
+            </a>
+          `;
+        })
+        .join('');
+
+    const totalChars = tickerEvents.reduce(
+      (sum, item) => sum + item.cleanText.length + item.milStamp.length + 14,
+      0
+    );
+    const durationSec = Math.max(24, Math.min(180, Math.round(totalChars * 0.14)));
+
+    slot.innerHTML = `
+      <span class="home-traffic-pill ${severeCount > 0 ? 'is-severe' : ''}">
+        <span class="live-dot" aria-hidden="true"></span>
+        ${escapeHtml(pillLabel)}
+      </span>
+      <div class="home-traffic-ticker" role="region" aria-label="Latest Connecticut traffic alerts" style="--ticker-duration:${durationSec}s;">
+        <div class="home-traffic-ticker-inner">
+          <div class="home-traffic-ticker-track">
+            ${buildTickerItems(false)}
+          </div>
+          <div class="home-traffic-ticker-track" aria-hidden="true">
+            ${buildTickerItems(true)}
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  initHomeTrafficBanner();
+
   // Load live wire & featured reels on index.html
   const [wirePayload, featuredPayload] = await Promise.all([
     fetchJson('data/wire.json'),
@@ -514,39 +662,54 @@ document.addEventListener('DOMContentLoaded', async () => {
   let searchQuery = '';
   let visibleLimit = PAGE_SIZE;
 
-  // 1. Top Wire Status Bar Tags
-  const topWireTagsEl = document.getElementById('top-wire-tags');
-  if (topWireTagsEl) {
-    const tagDefs = [
-      { label: 'I-95', category: 'ALL', search: 'I-95', count: wireItems.filter((i) => /i-95/i.test(`${i.headline} ${i.summary}`)).length },
-      { label: 'I-84', category: 'ALL', search: 'I-84', count: wireItems.filter((i) => /i-84/i.test(`${i.headline} ${i.summary}`)).length },
-      { label: 'ROUTE 15', category: 'ALL', search: 'Merritt', count: wireItems.filter((i) => /merritt|route\s+15/i.test(`${i.headline} ${i.summary}`)).length },
-      { label: 'I-91', category: 'ALL', search: 'I-91', count: wireItems.filter((i) => /i-91/i.test(`${i.headline} ${i.summary}`)).length },
-      { label: 'PUBLIC SAFETY', category: 'CRIME', search: '', count: wireItems.filter((i) => i.category === 'CRIME' || i.category === 'ALERT').length }
-    ];
+  // 1. Top Wire Bar — Scrolling News Headlines Ticker
+  const topWireTickerEl = document.getElementById('top-wire-ticker');
+  if (topWireTickerEl) {
+    const tickerStories = wireItems.slice(0, 15);
+    if (tickerStories.length > 0) {
+      const buildWireTickerItems = (isClone) =>
+        tickerStories
+          .map((item) => {
+            const town = item.town && item.town !== 'Connecticut' ? item.town.toUpperCase() : item.category || 'CT';
+            const headline = String(item.headline || '').replace(/\s+/g, ' ').trim();
+            return `
+              <button type="button" class="wire-ticker-item" data-wire-story-id="${escapeHtml(item.id)}"${
+                isClone ? ' tabindex="-1"' : ''
+              }>
+                <span class="wire-ticker-town">${escapeHtml(town)}</span>
+                <span class="wire-ticker-text">${escapeHtml(headline)}</span>
+                <span class="wire-ticker-sep" aria-hidden="true">&bull;</span>
+              </button>
+            `;
+          })
+          .join('');
 
-    topWireTagsEl.innerHTML =
-      '<span class="wire-bar-label">LIVE CT WIRE:</span>' +
-      tagDefs
-        .map(
-          (t) =>
-            `<button type="button" class="wire-status-tag ${t.count > 0 ? 'has-alert' : ''}" data-top-cat="${escapeHtml(
-              t.category
-            )}" data-top-search="${escapeHtml(t.search)}">${escapeHtml(t.label)} (${t.count})</button>`
-        )
-        .join('');
+      const totalWireChars = tickerStories.reduce(
+        (sum, item) => sum + String(item.headline || '').length + String(item.town || '').length + 8,
+        0
+      );
+      const wireDurationSec = Math.max(28, Math.min(180, Math.round(totalWireChars * 0.14)));
 
-    topWireTagsEl.querySelectorAll('.wire-status-tag').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        activeCategory = btn.dataset.topCat || 'ALL';
-        activeCounty = 'ALL';
-        searchQuery = btn.dataset.topSearch || '';
-        visibleLimit = PAGE_SIZE;
-        syncFilterControls();
-        renderWire();
-        document.getElementById('live-wire')?.scrollIntoView({ behavior: 'smooth' });
+      topWireTickerEl.innerHTML = `
+        <div class="wire-ticker-inner" style="--wire-ticker-duration:${wireDurationSec}s;">
+          <div class="wire-ticker-track">
+            ${buildWireTickerItems(false)}
+          </div>
+          <div class="wire-ticker-track" aria-hidden="true">
+            ${buildWireTickerItems(true)}
+          </div>
+        </div>
+      `;
+
+      topWireTickerEl.querySelectorAll('[data-wire-story-id]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const found = wireItems.find((i) => i.id === btn.dataset.wireStoryId);
+          if (found) openDispatchModal(found);
+        });
       });
-    });
+    } else {
+      topWireTickerEl.innerHTML = '<span class="wire-ticker-loading">Connecticut dispatches standing by.</span>';
+    }
   }
 
   // 2. Hero Lead Story & 3-Item Breaking Sub-Strip

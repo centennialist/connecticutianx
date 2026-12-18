@@ -84,16 +84,12 @@
   </script>
 </head>
 <body>
-  <!-- Top Live Corridor Wire Strip -->
-  <div class="top-wire-bar" role="region" aria-label="Live Connecticut Highway and Safety Wire">
+  <!-- Top Live CT Wire News Headline Ticker -->
+  <div class="top-wire-bar" role="region" aria-label="Live Connecticut News Wire">
     <div class="container top-wire-inner">
-      <div class="wire-top-tags" id="top-wire-tags">
-        <span class="wire-bar-label">LIVE CT WIRE:</span>
-        <button type="button" class="wire-status-tag" data-wire-jump="I-95">I-95</button>
-        <button type="button" class="wire-status-tag" data-wire-jump="I-84">I-84</button>
-        <button type="button" class="wire-status-tag" data-wire-jump="ROUTE 15">ROUTE 15</button>
-        <button type="button" class="wire-status-tag" data-wire-jump="I-91">I-91</button>
-        <button type="button" class="wire-status-tag" data-wire-jump="PUBLIC SAFETY">PUBLIC SAFETY</button>
+      <span class="wire-bar-label">LIVE CT WIRE:</span>
+      <div class="wire-headline-ticker" id="top-wire-ticker" aria-label="Latest Connecticut news headlines">
+        <span class="wire-ticker-loading">Loading latest Connecticut dispatches...</span>
       </div>
       <span class="wire-updated-pill" id="wire-updated-label">WIRE UPDATED: SYNCING...</span>
     </div>
@@ -113,6 +109,7 @@
       <nav aria-label="Primary Navigation">
         <ul class="nav-links">
           <li><a href="#top" class="is-current">Front Page</a></li>
+          <li><a href="traffic.html">Traffic &amp; Cams</a></li>
           <li><a href="#ct-map-panel">County Map</a></li>
           <li><a href="#watch-reels">Featured Reels</a></li>
           <li><a href="#live-wire">Live Wire</a></li>
@@ -156,6 +153,7 @@
       </div>
       <ul class="mobile-drawer-links">
         <li><a href="#top" class="drawer-link">Front Page <span>&rarr;</span></a></li>
+        <li><a href="traffic.html" class="drawer-link">Traffic &amp; Cams <span>&rarr;</span></a></li>
         <li><a href="#ct-map-panel" class="drawer-link">CT County Map <span>&rarr;</span></a></li>
         <li><a href="#watch-reels" class="drawer-link">Featured Reels <span>&rarr;</span></a></li>
         <li><a href="#live-wire" class="drawer-link">Live CT Wire <span>&rarr;</span></a></li>
@@ -167,6 +165,18 @@
   </div>
 
   <main>
+    <!-- Compact Live CT Traffic Alert Banner -->
+    <section class="home-traffic-banner" id="home-traffic-banner" aria-label="Live Connecticut Traffic Alerts">
+      <div class="container home-traffic-inner" id="home-traffic-banner-inner">
+        <div class="home-traffic-live-slot" id="home-traffic-live-slot"></div>
+        <div class="home-traffic-actions">
+          <a href="traffic.html" class="btn btn-crimson btn-xs">
+            Live Map &amp; 347 Cams &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- Asymmetric Hero: Visual Lead Story + Interactive CT County Map -->
     <section class="hero-section" aria-label="Lead Story and Connecticut Map">
       <div class="container hero-grid">
@@ -496,6 +506,7 @@
         </a>
 
         <div class="conn-social-row" aria-label="Footer Links">
+          <a href="traffic.html" class="conn-social-pill">Traffic &amp; Cams</a>
           <a href="advertise.html" class="conn-social-pill">Advertise / Media Kit</a>
           <a href="https://www.facebook.com/ConnecticutianX" target="_blank" rel="noopener noreferrer" class="conn-social-pill">Facebook</a>
           <a href="https://www.instagram.com/connecticutianx/" target="_blank" rel="noopener noreferrer" class="conn-social-pill">Instagram</a>
