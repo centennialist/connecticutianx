@@ -1,24 +1,29 @@
 {
-  "updatedAt": "2026-12-18T19:31:56.635826+00:00",
-  "updatedDisplay": "DEC 18 · 2:31 PM EST",
-  "feedsScanned": 7,
-  "storyCount": 33,
+  "updatedAt": "2026-12-18T20:22:32.474165+00:00",
+  "updatedDisplay": "DEC 18 · 3:22 PM EST",
+  "feedsScanned": 8,
+  "storyCount": 40,
   "multiSourceCount": 7,
   "items": [
     {
-      "id": "ct-c635ece12c",
-      "headline": "Yale New Haven Health CFO arrested on DUI charge",
+      "id": "ct-35ff52fea8",
+      "headline": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
       "summary": "Yale New Haven Health’s chief financial officer Arnmin Dontes was charged with operating while under the influence, police said. On Dec. 12, around 8:15 p.m., the North Branford Police Department received a call reporting someone driving erratically and dangerously on Branford Road near the intersection of Twin...",
       "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//FUQH6W6RKRHV7EYCH7F574OIUA.jpg?auth=7e8e72438e7ab2c0ff9f0bf46fd63de48c6bed92a1f297974df7f5980e697b34&smart=false",
-      "town": "New Haven",
+      "town": "North Branford",
       "county": "New Haven County",
       "category": "CRIME",
       "publishedAt": "2026-12-18T18:44:44+00:00",
       "publishedDisplay": "Dec 18 · 1:44 PM EST",
       "primaryUrl": "https://www.nbcconnecticut.com/news/local/yale-new-haven-health-cfo-arrested-on-dui-charge/3807045/",
       "primaryPublisher": "NBC CT",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHEyb0swa19pbDBkaXZfLVRGVjlTbXZIcjFMSERlMVlCSFlTVmxNSHkzMV9jN1FfcTh1ZHVoUUlyZDhLcmplaDBfRnU4NUZwUnZzMThpd0NDYXJQaEE3bVJsRTQ1MnJGcUs0N2xUWkM4aVdSQmZfYi1WNVE1QlZjT0JCQUo4b1l0OW5CNWxkY2x6ZkxvdnBxMjF4U05LZw?oc=5"
+        },
         {
           "publisher": "NBC CT",
           "title": "Yale New Haven Health CFO arrested on DUI charge",
@@ -89,6 +94,48 @@
       ]
     },
     {
+      "id": "ct-9422fd242a",
+      "headline": "Arrest warrant details Waterford shooting that injured man, child",
+      "summary": "A Waterford man shot himself in the leg and a child was also hurt when a handgun went off inside a home Dec. 6.",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//SOQSYBD5RVEW7L45VLG256K46Y.jpg?auth=86bac002b9d14127273c3a09ab958d4709e27c6b83e17073f4b18c55f6ab99ac&smart=false",
+      "town": "Waterford",
+      "county": "New London County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-18T19:52:16+00:00",
+      "publishedDisplay": "Dec 18 · 2:52 PM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/18/arrest-warrant-details-waterford-shooting-that-injured-man-child/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Arrest warrant details Waterford shooting that injured man, child",
+          "url": "https://www.wfsb.com/2026/12/18/arrest-warrant-details-waterford-shooting-that-injured-man-child/"
+        }
+      ]
+    },
+    {
+      "id": "ct-7ecc7ee63b",
+      "headline": "Stolen delivery truck pursuit ends in Hartford, police say",
+      "summary": "A woman is facing charges after a delivery truck carrying about $5,000 worth of food was stolen and pursued by police from Windsor Locks to Hartford on Thursday, authorities said.",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//JQU3ZF7ONREZTJ542OIZA3CXRM.png?auth=fc577158a0a091573902e3be13b8550ea442ef3a0ddefaf28f2374dbbaed03f4&smart=false",
+      "town": "Hartford",
+      "county": "Hartford County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-18T19:36:23+00:00",
+      "publishedDisplay": "Dec 18 · 2:36 PM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/18/stolen-delivery-truck-pursuit-ends-hartford-police-say/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Stolen delivery truck pursuit ends in Hartford, police say",
+          "url": "https://www.wfsb.com/2026/12/18/stolen-delivery-truck-pursuit-ends-hartford-police-say/"
+        }
+      ]
+    },
+    {
       "id": "ct-7dd4a0b00a",
       "headline": "Manchester police investigate gunfire at Slater Street hotel",
       "summary": "Police are investigating after someone fired several shots at a car in the parking lot of a Manchester hotel early Friday.",
@@ -148,27 +195,6 @@
           "publisher": "WFSB 3",
           "title": "One person dies following overnight fire at Westport home",
           "url": "https://www.wfsb.com/2026/12/18/one-person-dies-after-overnight-fire-breaks-out-westport-home/"
-        }
-      ]
-    },
-    {
-      "id": "ct-220c5754d0",
-      "headline": "Connecticut flags directed to half staff on Monday for fallen firefighter",
-      "summary": "Connecticut’s governor directed flags to half staff on Monday in honor of a fallen firefighter in East Lyme.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//X4SLL3NAWJHEDPSG3TSERXUQ5Q.webp?auth=09ae9482129efa929112ac49fa872e7bf8fd996abe63c68162191ca90a7347c5&smart=false",
-      "town": "East Lyme",
-      "county": "New London County",
-      "category": "ALERT",
-      "publishedAt": "2026-12-18T16:54:59+00:00",
-      "publishedDisplay": "Dec 18 · 11:54 AM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/18/connecticut-flags-directed-half-staff-monday-fallen-firefighter/",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Connecticut flags directed to half staff on Monday for fallen firefighter",
-          "url": "https://www.wfsb.com/2026/12/18/connecticut-flags-directed-half-staff-monday-fallen-firefighter/"
         }
       ]
     },
@@ -278,29 +304,29 @@
       ]
     },
     {
-      "id": "ct-647a272a2d",
-      "headline": "Lyme man to get 12 years in boating crash that killed three",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Lyme",
-      "county": "New London County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-18T00:35:00+00:00",
-      "publishedDisplay": "Dec 17 · 7:35 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3I5RUx2dlcwWmFyYjdrODVGY2hvVVhjXzMxS0VwcTlHZWdtUHUxNlVnMGQtVlhPVmQxUlJIdHQxOURZLTNWNE1IVjdEYmpTMWVoRjNoWlF4S0E0MWtRYUVzRkw5SEJyMWFYZ0JTbWxac0ZzdUdDQVJfNUJUamFOX184aV9takdzRTdoUEwxTUk5SS1yalE?oc=5",
-      "primaryPublisher": "The Day",
+      "id": "ct-a80171becd",
+      "headline": "Arrest warrant released: Watertown substitute teacher accused of having inappropriate conversations with student",
+      "summary": "A substitute teacher at Watertown High School is accused of having inappropriate conversations with a student, police said. Margarita Baez, a 37-year-old from Waterbury, was a contracted substitute. She turned herself in to the Watertown Police Department on Dec. 8, where police arrested her and processed her on a...",
+      "imageUrl": "https://media.nbcconnecticut.com/2026/11/GettyImages-1202429977_078303.jpg?quality=85&strip=all&fit=6077,4051",
+      "town": "Watertown",
+      "county": "Litchfield County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-18T02:34:30+00:00",
+      "publishedDisplay": "Dec 17 · 9:34 PM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/arrest-warrant-released-watertown-substitute-teacher-accused-of-having-inappropriate-conversations-with-student/3807146/",
+      "primaryPublisher": "NBC CT",
       "sourceCount": 1,
       "sources": [
         {
-          "publisher": "The Day",
-          "title": "Lyme man to get 12 years in boating crash that killed three",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3I5RUx2dlcwWmFyYjdrODVGY2hvVVhjXzMxS0VwcTlHZWdtUHUxNlVnMGQtVlhPVmQxUlJIdHQxOURZLTNWNE1IVjdEYmpTMWVoRjNoWlF4S0E0MWtRYUVzRkw5SEJyMWFYZ0JTbWxac0ZzdUdDQVJfNUJUamFOX184aV9takdzRTdoUEwxTUk5SS1yalE?oc=5"
+          "publisher": "NBC CT",
+          "title": "Arrest warrant released: Watertown substitute teacher accused of having inappropriate conversations with student",
+          "url": "https://www.nbcconnecticut.com/news/local/arrest-warrant-released-watertown-substitute-teacher-accused-of-having-inappropriate-conversations-with-student/3807146/"
         }
       ]
     },
     {
-      "id": "ct-63a76a9c0d",
-      "headline": "Man charged in fatal 2024 boat crash in Old Saybrook accepts plea deal",
+      "id": "ct-929825790c",
+      "headline": "Lyme man accepts plea deal for 12 years in prison after fatal Old Saybrook boat crash",
       "summary": "The man charged in a fatal boat crash in Old Saybrook back on Labor Day weekend in 2024 has accepted a plea agreement from the state and pleaded no contest to the charges. Under the plea agreement, Clayton Hackling will be sentenced to 30 years suspended after 12, with 5 years’ probation. Hackling was charged in...",
       "imageUrl": "https://media.nbcconnecticut.com/2026/04/clayton-hackling-fatal-boat-crash-old-saybrook.jpg?quality=85&strip=all&fit=1920,1080",
       "town": "Old Saybrook",
@@ -313,14 +339,35 @@
       "sourceCount": 2,
       "sources": [
         {
-          "publisher": "NBC CT",
-          "title": "Man charged in fatal 2024 boat crash in Old Saybrook accepts plea deal",
-          "url": "https://www.nbcconnecticut.com/news/local/man-charged-in-fatal-2024-boat-crash-in-old-saybrook-accepts-plea-deal/3806756/"
-        },
-        {
           "publisher": "WTNH 8",
           "title": "Lyme man accepts plea deal for 12 years in prison after fatal Old Saybrook boat crash",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa1RsQjQ5OG5fVG5GRXZ3WmxMdWFXc0diQXFrVUlCb1hZSHlOaU1xMThxcVpMWEZoZ1paclRKUTlVWUYzSlc1b3hKWFplcEEtb0xuaUhBSHh3YTlLdTBjdlRJNW9Oc2JiRl80NjIyQXlLRGREYllpb1hoNTBXdWJpT1Y0MHpTdFB2TmJNay1EdXZhQWUtOGtEVVVyUlNfaWJ2d241dGNRRXRGVU1SZDAtaVZGWnlWdS0tV2kySmtJbGIxQWVGTlhDWjJLaVpMUFHSAdQBQVVfeXFMT2ZSV2FTRjhuVlZXZWFWd2dQbEVyRWxtZ1VqWmdZdWROa2JzaTlhajgyUS0zQ243UmVIZGF5UFVrQzNIVmYxSThfekdDVDIxSkRTQjRscjNyTTVWY3pGMUJ0OU1Zc3hEUTI5WlZCWlhxemE3U084NXVZOFI4b1RFb0ViVVlOX25SWkJ6UXZFMUNTUW50N3RzTjJmaWpkT3psR2FVTGlKSlFhenBtdG5LVHN1MFg4ZmtMYWF0R1gzYVh5cnhEcUE1ZEktb2ZjNGtwOHBZVkQ?oc=5"
+        },
+        {
+          "publisher": "NBC CT",
+          "title": "Man charged in fatal 2024 boat crash in Old Saybrook accepts plea deal",
+          "url": "https://www.nbcconnecticut.com/news/local/man-charged-in-fatal-2024-boat-crash-in-old-saybrook-accepts-plea-deal/3806756/"
+        }
+      ]
+    },
+    {
+      "id": "ct-1f984abcff",
+      "headline": "Yale New Haven Health chief financial officer charged with OUI",
+      "summary": "",
+      "imageUrl": "",
+      "town": "New Haven",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-17T21:16:52+00:00",
+      "publishedDisplay": "Dec 17 · 4:16 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb240NjNMZkY0RUJSNzZTdi1DcHZwLUkzVkFJYkVZLVlZaE9xZzZHNEpwTzVQT2V6QjN1MDQ1RUFNYjBjaGhRWGZrR1Z4VmptU2JfUktINzVWZ3NtTEdJM29UVkhzZnZ3bW9jQlF4OUtXX0M0dVEtcUt2eml2ZEhPM1JtMXZ0R0l2QXZ2YVdxZHcyVnliM0lLSjlGdk9mUUVHY09GMFZWcElUNGJva0FuN9IBtgFBVV95cUxOT0YybUFuZlRjUGJoYWstRDlJSklqSVJNWlZ1cFpiSk5CaWhTZGU1Wm5GOThOUVR1VklRMG1VV2RiMDYzV1pncG5GajdxRVNsMWRxWVFDNlVmc0RoSHhYbThMU0s4a2xLVGhIYXI3TlFmckR6NW9NRGNIQnkyOVRmOTVDZGlMa2l6MnpGRXlyMEU3OTdCRlRoWF9mdzdkWnltYkhhRl9jQk81aC1ZUm9lSkxqQU16dw?oc=5",
+      "primaryPublisher": "WTNH 8",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "Yale New Haven Health chief financial officer charged with OUI",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb240NjNMZkY0RUJSNzZTdi1DcHZwLUkzVkFJYkVZLVlZaE9xZzZHNEpwTzVQT2V6QjN1MDQ1RUFNYjBjaGhRWGZrR1Z4VmptU2JfUktINzVWZ3NtTEdJM29UVkhzZnZ3bW9jQlF4OUtXX0M0dVEtcUt2eml2ZEhPM1JtMXZ0R0l2QXZ2YVdxZHcyVnliM0lLSjlGdk9mUUVHY09GMFZWcElUNGJva0FuN9IBtgFBVV95cUxOT0YybUFuZlRjUGJoYWstRDlJSklqSVJNWlZ1cFpiSk5CaWhTZGU1Wm5GOThOUVR1VklRMG1VV2RiMDYzV1pncG5GajdxRVNsMWRxWVFDNlVmc0RoSHhYbThMU0s4a2xLVGhIYXI3TlFmckR6NW9NRGNIQnkyOVRmOTVDZGlMa2l6MnpGRXlyMEU3OTdCRlRoWF9mdzdkWnltYkhhRl9jQk81aC1ZUm9lSkxqQU16dw?oc=5"
         }
       ]
     },
@@ -346,23 +393,23 @@
       ]
     },
     {
-      "id": "ct-6c72f75527",
-      "headline": "Man suffers head injury after pedestrian crash in Middletown",
-      "summary": "MIDDLETOWN, Conn. (WTNH) — A man suffered a serious head injury after a crash involving a pedestrian in the area of Randolph Road and Farm Hill Road, according to police. Police said they were investigating a \"serious\" crash near Randolph Road and Farm Hill Road around 12:17 p.m. Arriving officers found a man in...",
-      "imageUrl": "https://www.wtnh.com/wp-content/uploads/sites/100/2023/08/Traffic-Team-8.jpg?w=743",
-      "town": "Middletown",
-      "county": "Middlesex County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-17T19:21:25+00:00",
-      "publishedDisplay": "Dec 17 · 2:21 PM EST",
-      "primaryUrl": "https://www.wtnh.com/news/connecticut/middlesex/portion-of-middletown-road-closed-due-to-serious-crash-pd/",
+      "id": "ct-f99885707a",
+      "headline": "FBI offering increased reward for information on Hartford girl missing since 1997",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Hartford",
+      "county": "Hartford County",
+      "category": "ALERT",
+      "publishedAt": "2026-12-17T20:58:25+00:00",
+      "publishedDisplay": "Dec 17 · 3:58 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSXlOcVgxZFk1bUR3aEhBWlRJc1ppQ3RnNklzRTVSYUZOclhpSGRxUTVKQmtQbTFMN19Jc2ZKMVJUT2xLTXNHOXowOHItUFM4MGFXUFFaSXRyTDJwWGpwS29lNTlSTkNnT0tKUkZZLWg3ZVNmelI2VURKNlEyaTJIcktRaFE5ZUtoeUQ0a1pvUjhkenpHY09sWlFnZUhfV0RNbFZGYU5fUms2a0JqSUhlUi1GMzV5clhzTW9zaTBlUmxFN1RoYi1nSdIBzgFBVV95cUxNYk1NOElCVkhyRVZfaEhLUkY1cUp3R0x6dFZXM09JOXBiVng1VG8yQnkteWRCQkQxSm9sdlVIdi04cU5lWnRTSUdhT1U5NWl4UkxDSDlCVkhyUmY4MkNpMUgzT2JXWlE2Ul9PaExjY3FhQTJZem9OelV1TXZ3YUkxcXUxUndGQWtSX1VkNERFdzdnaW1sQ3E0NjF3OGFVOUs0X01Ud3I5YkFyX20tc3UybmItT1lQTS15S3MyaThFNmpySjNHSmxkcmE0bC1tQQ?oc=5",
       "primaryPublisher": "WTNH 8",
       "sourceCount": 1,
       "sources": [
         {
           "publisher": "WTNH 8",
-          "title": "Man suffers head injury after pedestrian crash in Middletown",
-          "url": "https://www.wtnh.com/news/connecticut/middlesex/portion-of-middletown-road-closed-due-to-serious-crash-pd/"
+          "title": "FBI offering increased reward for information on Hartford girl missing since 1997",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSXlOcVgxZFk1bUR3aEhBWlRJc1ppQ3RnNklzRTVSYUZOclhpSGRxUTVKQmtQbTFMN19Jc2ZKMVJUT2xLTXNHOXowOHItUFM4MGFXUFFaSXRyTDJwWGpwS29lNTlSTkNnT0tKUkZZLWg3ZVNmelI2VURKNlEyaTJIcktRaFE5ZUtoeUQ0a1pvUjhkenpHY09sWlFnZUhfV0RNbFZGYU5fUms2a0JqSUhlUi1GMzV5clhzTW9zaTBlUmxFN1RoYi1nSdIBzgFBVV95cUxNYk1NOElCVkhyRVZfaEhLUkY1cUp3R0x6dFZXM09JOXBiVng1VG8yQnkteWRCQkQxSm9sdlVIdi04cU5lWnRTSUdhT1U5NWl4UkxDSDlCVkhyUmY4MkNpMUgzT2JXWlE2Ul9PaExjY3FhQTJZem9OelV1TXZ3YUkxcXUxUndGQWtSX1VkNERFdzdnaW1sQ3E0NjF3OGFVOUs0X01Ud3I5YkFyX20tc3UybmItT1lQTS15S3MyaThFNmpySjNHSmxkcmE0bC1tQQ?oc=5"
         }
       ]
     },
@@ -388,8 +435,8 @@
       ]
     },
     {
-      "id": "ct-da29470bb2",
-      "headline": "Danbury woman charged with third-degree murder in PA crash that killed toddler",
+      "id": "ct-809a25a977",
+      "headline": "Two Danbury residents charged after crash that killed 21-month-old in Pennsylvania",
       "summary": "",
       "imageUrl": "",
       "town": "Danbury",
@@ -397,19 +444,19 @@
       "category": "TRAFFIC",
       "publishedAt": "2026-12-17T13:49:55+00:00",
       "publishedDisplay": "Dec 17 · 8:49 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdWFVa2RkN2dLY29pSWgtb3FOYXo3VGlkNkRNRzUtdFpJb1JjbERUMmZOMWFrVTQ1QVlsNWJhbi1JSkF6X3BUZXYtOVBGV2Z6eDdvQXEtUXJmRFZrSXdMbGZranFLVGlHVDRTNDdicG9DWWtSamRsamFJNW9KWU1VWVZFLWxLYVVmdFhrMWI3ZWtvaUVLTjhHQnA0WTE3QQ?oc=5",
-      "primaryPublisher": "News-Times",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZVZPYzlBWmZyb1JPSTd0SkJKMlg2MjVqczZicEk3T3AzT09aNDJONXZCS05qU01nVlhIVlh6djBYQWtQcGVtVURsQ05Qc0c4aEJ3OWZuSC1jNzY4MmtoWEZLMjZwZ3VVM2ZldUZ3X3BQLXJkcFNxNnAtaHZoZThQN2dxMHFmRTlfYzdlU2Ffay12NXR2SGFxS19LSHlIdkMxaEJ1MkVza2lHRktnNGlhQ3Z3?oc=5",
+      "primaryPublisher": "WFSB 3",
       "sourceCount": 2,
       "sources": [
-        {
-          "publisher": "News-Times",
-          "title": "Danbury woman charged with third-degree murder in PA crash that killed toddler",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdWFVa2RkN2dLY29pSWgtb3FOYXo3VGlkNkRNRzUtdFpJb1JjbERUMmZOMWFrVTQ1QVlsNWJhbi1JSkF6X3BUZXYtOVBGV2Z6eDdvQXEtUXJmRFZrSXdMbGZranFLVGlHVDRTNDdicG9DWWtSamRsamFJNW9KWU1VWVZFLWxLYVVmdFhrMWI3ZWtvaUVLTjhHQnA0WTE3QQ?oc=5"
-        },
         {
           "publisher": "WFSB 3",
           "title": "Two Danbury residents charged after crash that killed 21-month-old in Pennsylvania",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZVZPYzlBWmZyb1JPSTd0SkJKMlg2MjVqczZicEk3T3AzT09aNDJONXZCS05qU01nVlhIVlh6djBYQWtQcGVtVURsQ05Qc0c4aEJ3OWZuSC1jNzY4MmtoWEZLMjZwZ3VVM2ZldUZ3X3BQLXJkcFNxNnAtaHZoZThQN2dxMHFmRTlfYzdlU2Ffay12NXR2SGFxS19LSHlIdkMxaEJ1MkVza2lHRktnNGlhQ3Z3?oc=5"
+        },
+        {
+          "publisher": "News-Times",
+          "title": "Danbury woman charged with third-degree murder in PA crash that killed toddler",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdWFVa2RkN2dLY29pSWgtb3FOYXo3VGlkNkRNRzUtdFpJb1JjbERUMmZOMWFrVTQ1QVlsNWJhbi1JSkF6X3BUZXYtOVBGV2Z6eDdvQXEtUXJmRFZrSXdMbGZranFLVGlHVDRTNDdicG9DWWtSamRsamFJNW9KWU1VWVZFLWxLYVVmdFhrMWI3ZWtvaUVLTjhHQnA0WTE3QQ?oc=5"
         }
       ]
     },
@@ -503,6 +550,90 @@
       ]
     },
     {
+      "id": "ct-66341c2474",
+      "headline": "Police 3 Men Arrested Following Series Of Vehicle Break Ins Vandalism In Stamford",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Stamford",
+      "county": "Fairfield County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-17T02:55:59+00:00",
+      "publishedDisplay": "Dec 16 · 9:55 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSUhoYW8xUE5CUXZLNjBQcHBpUnRsM0RkeWlYaFBUM1lFWHc1aWF0eUcwYUdXZExNYkZuTFp0YUdnQjRvY21XbC1wQmY1WldoZTZpWmNSTHJaWkMwLUxoNmExSkdjemlzVXpkU3pPcHByUUJ6eHVKZE5oUHpkLVNQalY5aFROUmFJakRoS2YyWktDZ0c2cjFpYWNNcC1rZ2hZeHFSbHFGRTZTc0diY0VhUEJaRjlLSjRUWTE5S1VDOXd3VElyREhmRlY0QkM5SXFXb0hJbWEtd25KRGpGOWZV?oc=5",
+      "primaryPublisher": "News 12 CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "News 12 CT",
+          "title": "Police 3 Men Arrested Following Series Of Vehicle Break Ins Vandalism In Stamford",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSUhoYW8xUE5CUXZLNjBQcHBpUnRsM0RkeWlYaFBUM1lFWHc1aWF0eUcwYUdXZExNYkZuTFp0YUdnQjRvY21XbC1wQmY1WldoZTZpWmNSTHJaWkMwLUxoNmExSkdjemlzVXpkU3pPcHByUUJ6eHVKZE5oUHpkLVNQalY5aFROUmFJakRoS2YyWktDZ0c2cjFpYWNNcC1rZ2hZeHFSbHFGRTZTc0diY0VhUEJaRjlLSjRUWTE5S1VDOXd3VElyREhmRlY0QkM5SXFXb0hJbWEtd25KRGpGOWZV?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-eb4707448b",
+      "headline": "'They come to the rescue.' Wilton first selectman makes personal $100k donation to town's volunteer ambulance corps",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Wilton",
+      "county": "Fairfield County",
+      "category": "ALERT",
+      "publishedAt": "2026-12-17T02:33:51+00:00",
+      "publishedDisplay": "Dec 16 · 9:33 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWUhVTkZGV211enJRVWE5TDRGMGloVU5xZTU4MzdkOEhjRk02aU5weXZpSWxtWXFDZ2R4QXdLcEdMNmFpeWxTZEpYZWVOQWpBT1hVNXdZTXNmdTVQT3RFYlE2QkZ6WmFDUWdBSG5RZ1lLSVFJNVFYcXp0eHhGTm5vYnZYSzEyaGF1NXRMaUNtbFZpRDByaWE3REJSeGNibUpxNWFwSy1WbnI0aTNzQ3JCUVF3Nm5sQnF1dnE3MnpJTVRHVEVZU1FFMEd3SXNCNi1LU0ZmYmttUUZmSG9PU2RWeVZjRFBlazBZekhqQnVfeVRFR1JYX0Fwd0NkNTVLMkRtbG92WVZR?oc=5",
+      "primaryPublisher": "News 12 CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "News 12 CT",
+          "title": "'They come to the rescue.' Wilton first selectman makes personal $100k donation to town's volunteer ambulance corps",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWUhVTkZGV211enJRVWE5TDRGMGloVU5xZTU4MzdkOEhjRk02aU5weXZpSWxtWXFDZ2R4QXdLcEdMNmFpeWxTZEpYZWVOQWpBT1hVNXdZTXNmdTVQT3RFYlE2QkZ6WmFDUWdBSG5RZ1lLSVFJNVFYcXp0eHhGTm5vYnZYSzEyaGF1NXRMaUNtbFZpRDByaWE3REJSeGNibUpxNWFwSy1WbnI0aTNzQ3JCUVF3Nm5sQnF1dnE3MnpJTVRHVEVZU1FFMEd3SXNCNi1LU0ZmYmttUUZmSG9PU2RWeVZjRFBlazBZekhqQnVfeVRFR1JYX0Fwd0NkNTVLMkRtbG92WVZR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-3e5d64d990",
+      "headline": "Norwalk men charged after 30 cars hit in Stamford break-in spree, police say",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Stamford",
+      "county": "Fairfield County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-17T00:27:21+00:00",
+      "publishedDisplay": "Dec 16 · 7:27 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMk1pb2NCUWQzQ2NTZkVWRGRrQ3B1bEpQN3FsMV95NG5makZzMGVINHZYQXBXd0FPY1F5RGxCbDVmbGc4ZFpuTnY0cnpxNmM3QTZRNmZnVDVibGpxNVBnRENNYkxjZ2FZQkZvQjBENmRlSkZoV1pibjR2NjRMZ1lxNXc4QUFRalhhTkZVMmhES2R4U3lUTUNaQVd5NmpLUWlEeVk4WlBOS1pqUQ?oc=5",
+      "primaryPublisher": "Stamford Advocate",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "Stamford Advocate",
+          "title": "Norwalk men charged after 30 cars hit in Stamford break-in spree, police say",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMk1pb2NCUWQzQ2NTZkVWRGRrQ3B1bEpQN3FsMV95NG5makZzMGVINHZYQXBXd0FPY1F5RGxCbDVmbGc4ZFpuTnY0cnpxNmM3QTZRNmZnVDVibGpxNVBnRENNYkxjZ2FZQkZvQjBENmRlSkZoV1pibjR2NjRMZ1lxNXc4QUFRalhhTkZVMmhES2R4U3lUTUNaQVd5NmpLUWlEeVk4WlBOS1pqUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-12c77386aa",
+      "headline": "Police 70 Year Old Man Among 6 Arrested On Drug Related Charges In Derby",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Derby",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-16T22:13:58+00:00",
+      "publishedDisplay": "Dec 16 · 5:13 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQW13RVVHLW1Nb0Y1ekd5WkxhYXowaC1YY1FfYmZCSkxhY3hRT05TdHBJcVdzeS12TjRqeWZzSnlsbnppZnZKX1d1M2tMNGI4Qm5LU1BkRlY3NzZDZHpSbzAtRXlvd05oRUZDb09rTlRvTlE4YkZYc3BOWkhQc0hOMmYxMS0zQmxOS2t5RDFCc1VPRFM4NndEaWo1amJNR293bS1zNHZGdjRJLWZtYWZYZU50TExFX194MHhvQVdONkZoOV9scGhZdzB3cS02ZXh4cEE?oc=5",
+      "primaryPublisher": "News 12 CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "News 12 CT",
+          "title": "Police 70 Year Old Man Among 6 Arrested On Drug Related Charges In Derby",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQW13RVVHLW1Nb0Y1ekd5WkxhYXowaC1YY1FfYmZCSkxhY3hRT05TdHBJcVdzeS12TjRqeWZzSnlsbnppZnZKX1d1M2tMNGI4Qm5LU1BkRlY3NzZDZHpSbzAtRXlvd05oRUZDb09rTlRvTlE4YkZYc3BOWkhQc0hOMmYxMS0zQmxOS2t5RDFCc1VPRFM4NndEaWo1amJNR293bS1zNHZGdjRJLWZtYWZYZU50TExFX194MHhvQVdONkZoOV9scGhZdzB3cS02ZXh4cEE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-a13f0bc43d",
       "headline": "Man in critical condition after Route 34 head-on crash in Seymour, police say",
       "summary": "",
@@ -550,6 +681,27 @@
       ]
     },
     {
+      "id": "ct-03b509f474",
+      "headline": "1 person hospitalized after two-car crash in Westport",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Westport",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-16T11:13:46+00:00",
+      "publishedDisplay": "Dec 16 · 6:13 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSDdXLWM2MHR5YWJfeG04V3JzQVJRem50bHhRNmpEZ09hUjNpNGxIMk0wZkZXN0trOFNRYXdTLTZlYk5YcjJYTDQ3UUEwZGNaMnJxbjhVUEk2cFNTOVc0dmQ1YlRieWY1M2JOY1FJd0Y3R3I2U0Fkbmx6T2lfbzRBOXY4YWZFOTRUMUgtNg?oc=5",
+      "primaryPublisher": "News 12 CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "News 12 CT",
+          "title": "1 person hospitalized after two-car crash in Westport",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSDdXLWM2MHR5YWJfeG04V3JzQVJRem50bHhRNmpEZ09hUjNpNGxIMk0wZkZXN0trOFNRYXdTLTZlYk5YcjJYTDQ3UUEwZGNaMnJxbjhVUEk2cFNTOVc0dmQ1YlRieWY1M2JOY1FJd0Y3R3I2U0Fkbmx6T2lfbzRBOXY4YWZFOTRUMUgtNg?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-b397f9f553",
       "headline": "Former East Windsor teacher accused of AI-generated sexually explicit images of minors remains on $1M bond",
       "summary": "Former East Windsor High teacher Christopher Gold Thomas faces a possession of child sex abuse materials charge, where police say he took publicly available images of children and used AI to make them sexually explicit. He now remains on a $1 million bond after a hearing Thursday. It’s the next step in a unique...",
@@ -567,6 +719,27 @@
           "publisher": "NBC CT",
           "title": "Former East Windsor teacher accused of AI-generated sexually explicit images of minors remains on $1M bond",
           "url": "https://www.nbcconnecticut.com/news/local/former-teacher-accused-of-ai-generated-sexually-explicit-images-of-minors-remains-on-1-million-bond/3806511/"
+        }
+      ]
+    },
+    {
+      "id": "ct-beefb06506",
+      "headline": "Police: New York woman had gun inside vehicle parked in lot of well-known Ridgefield salon",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Ridgefield",
+      "county": "Fairfield County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-16T02:41:22+00:00",
+      "publishedDisplay": "Dec 15 · 9:41 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWUluelVXRjhHWEVRRFM1VXJ4XzB2ZXdhMGZONlBmYjRTTmdROWNEeUJ2SVd1NkFyMkFGZXFNMXVfZzdnczYydXpBRVhzOWU4OUFMX3d2cG9FRGhVZVhMV1RtSkhXaWNlOWF2blRWUk03UWVlb1owUjVRLWRYNnZSOTZLN1h6VHZnbmVuZnlMZXRoeGc3NXRPOE5UY2ZtUHVKZl9sdmFUZEoxeEU5ckhXc3dTYWJvOGR0c0l6RmxTd0hRcV9XOXR2OE9MR3o2bjl0T1BUNUJKZEExMFVtN3F4T3lWZmVrNzRncEE?oc=5",
+      "primaryPublisher": "News 12 CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "News 12 CT",
+          "title": "Police: New York woman had gun inside vehicle parked in lot of well-known Ridgefield salon",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWUluelVXRjhHWEVRRFM1VXJ4XzB2ZXdhMGZONlBmYjRTTmdROWNEeUJ2SVd1NkFyMkFGZXFNMXVfZzdnczYydXpBRVhzOWU4OUFMX3d2cG9FRGhVZVhMV1RtSkhXaWNlOWF2blRWUk03UWVlb1owUjVRLWRYNnZSOTZLN1h6VHZnbmVuZnlMZXRoeGc3NXRPOE5UY2ZtUHVKZl9sdmFUZEoxeEU5ckhXc3dTYWJvOGR0c0l6RmxTd0hRcV9XOXR2OE9MR3o2bjl0T1BUNUJKZEExMFVtN3F4T3lWZmVrNzRncEE?oc=5"
         }
       ]
     },
@@ -592,6 +765,48 @@
       ]
     },
     {
+      "id": "ct-11d65b89f8",
+      "headline": "1 dead after tractor-trailer, pickup truck collide on Route 8 in Trumbull",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Trumbull",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-15T22:32:49+00:00",
+      "publishedDisplay": "Dec 15 · 5:32 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0U0aFZRWm5oeGduaVBWUUJzeTY0UnpxMGdaS3llRVVkdXdkUFd6Zkt1eHB0ZjAyejlIZ29NZVhaT3ZaZEtOZ19RU2pWcU1McGM2MkZPeHVUZkc3S2xtbWRvSDVlTnNyU3l1cW4xdHBocFRmQ3FEOGRZb3VXMlZaYTNNcktLM3lCeERiY25yZEh4Z3NIMWN2RUlqVzhUbWEzSW4zQUF2b1ZZYTBrY2xBTVF6VlVtOVl1Zmoxd2tqVUxNdC13b3N3ZUE0b01Ka1MyZXB6X2xkblBMSzVOZG0xSzUweFpCVUowOXc?oc=5",
+      "primaryPublisher": "News 12 CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "News 12 CT",
+          "title": "1 dead after tractor-trailer, pickup truck collide on Route 8 in Trumbull",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0U0aFZRWm5oeGduaVBWUUJzeTY0UnpxMGdaS3llRVVkdXdkUFd6Zkt1eHB0ZjAyejlIZ29NZVhaT3ZaZEtOZ19RU2pWcU1McGM2MkZPeHVUZkc3S2xtbWRvSDVlTnNyU3l1cW4xdHBocFRmQ3FEOGRZb3VXMlZaYTNNcktLM3lCeERiY25yZEh4Z3NIMWN2RUlqVzhUbWEzSW4zQUF2b1ZZYTBrY2xBTVF6VlVtOVl1Zmoxd2tqVUxNdC13b3N3ZUE0b01Ka1MyZXB6X2xkblBMSzVOZG0xSzUweFpCVUowOXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-e8d925257d",
+      "headline": "Ring camera captures Norwalk police arresting suspected car burglar; chief issues holiday warning",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Norwalk",
+      "county": "Fairfield County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-15T22:27:38+00:00",
+      "publishedDisplay": "Dec 15 · 5:27 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQT0pxV0dhTk5Vc0d5RTREWS0zRDc0cXZuX0F5MlEyaFZ6OGxodDYxaUlmUmN5VUo5bUdXOGhFWnA5cGVKWlR2RjBZcTN1ejRYZzYtSUFNRUVTNUQ1S0VleUl4S2ZzR0l2bC1tQmpvbkJqN19XVjVwU2xSbkg0MDU2V1hNTThEV1lBcmxMUVA2MXJ2eWxWSXRJMWZONFh1U3pxelJJZERkRnMwbVF1ZjZzekdwWkdDSWE4clRTSmd5eWlIaWljUEg1amgwaERKdW1UVzl6UjBlNzI1WHhPemxlcUpSRVpfZDdoaG5RdE9vSDdXLWs?oc=5",
+      "primaryPublisher": "News 12 CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "News 12 CT",
+          "title": "Ring camera captures Norwalk police arresting suspected car burglar; chief issues holiday warning",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQT0pxV0dhTk5Vc0d5RTREWS0zRDc0cXZuX0F5MlEyaFZ6OGxodDYxaUlmUmN5VUo5bUdXOGhFWnA5cGVKWlR2RjBZcTN1ejRYZzYtSUFNRUVTNUQ1S0VleUl4S2ZzR0l2bC1tQmpvbkJqN19XVjVwU2xSbkg0MDU2V1hNTThEV1lBcmxMUVA2MXJ2eWxWSXRJMWZONFh1U3pxelJJZERkRnMwbVF1ZjZzekdwWkdDSWE4clRTSmd5eWlIaWljUEg1amgwaERKdW1UVzl6UjBlNzI1WHhPemxlcUpSRVpfZDdoaG5RdE9vSDdXLWs?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-c8b1d0234c",
       "headline": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
       "summary": "",
@@ -609,27 +824,6 @@
           "publisher": "WFSB 3",
           "title": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dxRTR6VkUxZ2NWa2dGWlZHbE03N0tNd2tfQnljRXRvNUFmRlNFcTZacEN4bkwtZFVyT3dmaW1IX2VfaG1fWEhhQmtOMTRQaFVPeHg3UlNKWFE0aE5sM2VQSU1VNTNwZDRxUVZ4Y3d2MHlzVlgwTHBoLVMzN25KMVFUakJTOHItZ3REdEVxemNKLVVadFFn0gGrAUFVX3lxTE5BQXhwOE5CWlNpZTFFcXd5b2tOMTgzckFVM0RYNmJJZk9jV1hzMmF0REdadVRlb1dXa2FwMWNhTjJxMW5CV0hXbEs0UVM0MVVHMkFwUVMydjJtUHMzanJ3OUQ5MFUwMmlLdXlQejNIeXNnQkM4Y2lWejdqYU5uclc1R3A1WXJ2eTJob0VGX2VJZWJpWm41bWkzRUZ5U1hudEpyT2Q0R08xOEl1UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-c3b579bbbc",
-      "headline": "Multi-vehicle crash shuts down Route 15 North in New Haven",
-      "summary": "",
-      "imageUrl": "",
-      "town": "New Haven",
-      "county": "New Haven County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T14:03:48+00:00",
-      "publishedDisplay": "Dec 15 · 9:03 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG1sZE9UMjhmeTBlck5hYTNYbWpvbWI4Y21lNHc1UUlaUGk0ZkFIdnZaYkRHWTZnazFXSmxLNl9IbUI2TkI1b0lxakIwUWZ4Qmc0TDJua29tMEVfVjZYZTFpUWg0dXNHdEpmRGVReEtwRlh3SHZBUi1xZHFtWi1tdzRKaHRoUm1VVXUyanlvNmNuaWpWRUE3cDZxeG91bjhoMVBTSE8wdEJDeXfSAbABQVVfeXFMTkxMZ3J4V2ljWG9PZmpKOVhoTDBERnEzbXhSOW1YOGxzVDZMdFlSa3J2ZlNYR1M5d1doa3hjRjRDUzBBMi1raE5fR2o1RUx0eG5EdjBCZURTVTdfR19Dejc4dWZhaDZkUGNQWWtEdHdpZVEwVWRIbkRzRXp5dUVsUjFvUDFubnBNUk96TEdyQlA4T1RUTV8xa1U2RHk2OTFFNmMtNkpDZ3hXdTNuMmtZS00?oc=5",
-      "primaryPublisher": "WTNH 8",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WTNH 8",
-          "title": "Multi-vehicle crash shuts down Route 15 North in New Haven",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG1sZE9UMjhmeTBlck5hYTNYbWpvbWI4Y21lNHc1UUlaUGk0ZkFIdnZaYkRHWTZnazFXSmxLNl9IbUI2TkI1b0lxakIwUWZ4Qmc0TDJua29tMEVfVjZYZTFpUWg0dXNHdEpmRGVReEtwRlh3SHZBUi1xZHFtWi1tdzRKaHRoUm1VVXUyanlvNmNuaWpWRUE3cDZxeG91bjhoMVBTSE8wdEJDeXfSAbABQVVfeXFMTkxMZ3J4V2ljWG9PZmpKOVhoTDBERnEzbXhSOW1YOGxzVDZMdFlSa3J2ZlNYR1M5d1doa3hjRjRDUzBBMi1raE5fR2o1RUx0eG5EdjBCZURTVTdfR19Dejc4dWZhaDZkUGNQWWtEdHdpZVEwVWRIbkRzRXp5dUVsUjFvUDFubnBNUk96TEdyQlA4T1RUTV8xa1U2RHk2OTFFNmMtNkpDZ3hXdTNuMmtZS00?oc=5"
         }
       ]
     },
@@ -693,48 +887,6 @@
           "publisher": "News-Times",
           "title": "Probable cause hearing still undecided for Danbury woman charged in 2018 newborn death",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlp6ZU9xcW1abnNvc3dTNEhSODh3aTFKOU4ybkhPeklaWWZSQjhTTHlmSGZOMEJ1dFFrNGpOSzBCU2d0UU5meVVtNVh2Y25qRmhRZlI1bGdzbTc5bFNzQnktaGp0cjZxY3VqRDJGdGxnQ0hnQ2F3YWstYXZ1ZjBUTUZXaVltSG1Wb1JDWFExLTdrbXM0R28wLUJmWDJ1RTVWcWtv?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-9c0fb36a67",
-      "headline": "District of Connecticut | Middletown Man Who Operated Unlawful Money Transmitting Business is Sentenced",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Middletown",
-      "county": "Middlesex County",
-      "category": "COURT",
-      "publishedAt": "2026-12-14T21:31:06+00:00",
-      "publishedDisplay": "Dec 14 · 4:31 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1ZSMnYzVUR3SFBXcjMwQ25wQ0gyMnRaMFVhSE1rOF9pYjZNcGpJWFY2VjJURmxwWl9hbTFjd1FJcFNXNHZncTVNTFRhOHM0ejZaajl2dGZzRjFlaGZiUFl2M1A4VldMaGo5ZVlnUEVpaXJFSmdPV0FUWllUMjFwTnctQ3V3NFJPZWtzSGVqZEVvaG9JbUpFYzRxRHlNeVNicnZ0NXhrMUVUN3dyZXc?oc=5",
-      "primaryPublisher": "Department of Justice (.gov)",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "Department of Justice (.gov)",
-          "title": "District of Connecticut | Middletown Man Who Operated Unlawful Money Transmitting Business is Sentenced",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1ZSMnYzVUR3SFBXcjMwQ25wQ0gyMnRaMFVhSE1rOF9pYjZNcGpJWFY2VjJURmxwWl9hbTFjd1FJcFNXNHZncTVNTFRhOHM0ejZaajl2dGZzRjFlaGZiUFl2M1A4VldMaGo5ZVlnUEVpaXJFSmdPV0FUWllUMjFwTnctQ3V3NFJPZWtzSGVqZEVvaG9JbUpFYzRxRHlNeVNicnZ0NXhrMUVUN3dyZXc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-5731db1398",
-      "headline": "BODYCAM VIDEO: Tractor-trailer catches fire after crash involving state police cruiser on I-84 in Union",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Union",
-      "county": "Tolland County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-13T12:19:00+00:00",
-      "publishedDisplay": "Dec 13 · 7:19 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnA2ODJFbUNWN2JERUF4eDM5NXBmV2ZYUEY0eDUwMFpLWHlnbVdHVUR0VEdDN0toeGVSelp2Z1JjcHpkVDg2X2VETzBoRkNzMDBBM1J2NVE4UHFDeFhuNVNYbG5NaFhzcDB5SlBSUm56bV9aR0RacFhhbmJVYnZoZjlGMTU1VDFX0gGcAUFVX3lxTFBwdlhRRnA4elk0TllUN0dPZkp5cTZ2WExNQ1VlNTE4R0hjQU5vQkw1ZjRZUHl5YVRRS1JaN200dGdrS29zZmVnSHBXMFd4c1hWVEhSTWJDQ25hQWZKVUsxN0t0VzZXUThyYnJKRTJVQTNSSUd5bnVnV1lEZ240Tlc4aXdTREhUWjRaQk5GR1hVa05qMkN1YVh0ajh1Rw?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "BODYCAM VIDEO: Tractor-trailer catches fire after crash involving state police cruiser on I-84 in Union",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnA2ODJFbUNWN2JERUF4eDM5NXBmV2ZYUEY0eDUwMFpLWHlnbVdHVUR0VEdDN0toeGVSelp2Z1JjcHpkVDg2X2VETzBoRkNzMDBBM1J2NVE4UHFDeFhuNVNYbG5NaFhzcDB5SlBSUm56bV9aR0RacFhhbmJVYnZoZjlGMTU1VDFX0gGcAUFVX3lxTFBwdlhRRnA4elk0TllUN0dPZkp5cTZ2WExNQ1VlNTE4R0hjQU5vQkw1ZjRZUHl5YVRRS1JaN200dGdrS29zZmVnSHBXMFd4c1hWVEhSTWJDQ25hQWZKVUsxN0t0VzZXUThyYnJKRTJVQTNSSUd5bnVnV1lEZ240Tlc4aXdTREhUWjRaQk5GR1hVa05qMkN1YVh0ajh1Rw?oc=5"
         }
       ]
     }
