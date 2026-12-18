@@ -1,20 +1,51 @@
 {
-  "updatedAt": "2026-12-18T17:22:16.461053+00:00",
-  "updatedDisplay": "DEC 18 · 12:22 PM EST",
+  "updatedAt": "2026-12-18T18:24:37.732735+00:00",
+  "updatedDisplay": "DEC 18 · 1:24 PM EST",
   "feedsScanned": 7,
-  "storyCount": 35,
-  "multiSourceCount": 7,
+  "storyCount": 34,
+  "multiSourceCount": 8,
   "items": [
+    {
+      "id": "ct-c3f37c0535",
+      "headline": "Arrest made in September crash that killed five-year-old in East Haven",
+      "summary": "EAST HAVEN, Conn. (WTNH) — East Haven police arrested a woman this week for allegedly striking and killing a 5-year-old boy with her car on Foxon Road in September. East Haven police said 39-year-old Rosalba Nunez De Castillo turned herself in and was charged with misconduct with a motor vehicle and failure to obey...",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//EXLT54RYYJC5XJVSABFIEVVXK4.png?auth=dbe6fe60e343b2204f2552edaf1bf9ef5c293d613d44afd5eef2a9d030c44576&smart=false",
+      "town": "East Haven",
+      "county": "New Haven County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-18T17:27:13+00:00",
+      "publishedDisplay": "Dec 18 · 12:27 PM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/18/arrest-made-september-crash-that-killed-five-year-old-east-haven/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Arrest made in September crash that killed five-year-old in East Haven",
+          "url": "https://www.wfsb.com/2026/12/18/arrest-made-september-crash-that-killed-five-year-old-east-haven/"
+        },
+        {
+          "publisher": "WTNH 8",
+          "title": "Woman arrested in September death of 5-year-old boy on Foxon Road in East Haven",
+          "url": "https://www.wtnh.com/news/connecticut/new-haven/woman-arrested-in-september-death-of-5-year-old-boy-on-foxon-road-in-east-haven/"
+        },
+        {
+          "publisher": "NBC CT",
+          "title": "East Haven makes arrest in crash that killed 5-year-old",
+          "url": "https://www.nbcconnecticut.com/news/local/east-haven-makes-arrest-in-crash-that-killed-5-year-old/3807121/"
+        }
+      ]
+    },
     {
       "id": "ct-fab81f1705",
       "headline": "Former Quinnipiac University student accused of creating AI images appears in court",
       "summary": "A former Quinnipiac student charged with creating a fake photo of a gunman on campus during a school-wide lockdown last month appeared before a judge Friday.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//OK3SWBID7BADVCAEQDOJGKQEXE.jpg?auth=43d73f8c0e739b7ffbaddf4a3ec2f748fba4986a2394e15c0028d97543a4ddc2&smart=false",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//DPWNUGIJVBCENDJVYLKLBYP6LQ.jpg?auth=386d214d2ae59c3bbaaac9cc31057bcf81ab4e8ff1eca9f3fd07c99a3ca3e58b&smart=false",
       "town": "Quinnipiac",
       "county": "New Haven County",
       "category": "COURT",
-      "publishedAt": "2026-12-18T17:14:19+00:00",
-      "publishedDisplay": "Dec 18 · 12:14 PM EST",
+      "publishedAt": "2026-12-18T17:19:16+00:00",
+      "publishedDisplay": "Dec 18 · 12:19 PM EST",
       "primaryUrl": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/",
       "primaryPublisher": "WFSB 3",
       "sourceCount": 2,
@@ -54,27 +85,6 @@
           "publisher": "NBC CT",
           "title": "3 charged in connection with fatal New London shooting: Police",
           "url": "https://www.nbcconnecticut.com/news/local/3-charged-in-connection-with-fatal-new-london-shooting-police/3807068/"
-        }
-      ]
-    },
-    {
-      "id": "ct-de42681925",
-      "headline": "Woman arrested in September death of 5-year-old boy on Foxon Road in East Haven",
-      "summary": "EAST HAVEN, Conn. (WTNH) — East Haven police arrested a woman this week for allegedly striking and killing a 5-year-old boy with her car on Foxon Road in September. East Haven police said 39-year-old Rosalba Nunez De Castillo turned herself in and was charged with misconduct with a motor vehicle and failure to obey...",
-      "imageUrl": "https://www.wtnh.com/wp-content/uploads/sites/100/2026/09/b8fcd77e-5da2-4a17-9272-33b38807ccff.jpg?w=900",
-      "town": "East Haven",
-      "county": "New Haven County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-18T17:18:32+00:00",
-      "publishedDisplay": "Dec 18 · 12:18 PM EST",
-      "primaryUrl": "https://www.wtnh.com/news/connecticut/new-haven/woman-arrested-in-september-death-of-5-year-old-boy-on-foxon-road-in-east-haven/",
-      "primaryPublisher": "WTNH 8",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WTNH 8",
-          "title": "Woman arrested in September death of 5-year-old boy on Foxon Road in East Haven",
-          "url": "https://www.wtnh.com/news/connecticut/new-haven/woman-arrested-in-september-death-of-5-year-old-boy-on-foxon-road-in-east-haven/"
         }
       ]
     },
@@ -215,27 +225,6 @@
       ]
     },
     {
-      "id": "ct-2261750198",
-      "headline": "East Haven makes arrest in crash that killed 5-year-old",
-      "summary": "An East Haven woman has been charged in connection with a crash that killed a 5-year-old back in September, police said. On Sep. 17, East Haven police were called to the area of Foxon Road and Bennett Road around 3:20 p.m. for a report of a crash involving a pedestrian. When first responders arrived, they found the...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/09/IMG_0148.jpg?quality=85&strip=all&fit=4032,3024",
-      "town": "East Haven",
-      "county": "New Haven County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-18T12:10:08+00:00",
-      "publishedDisplay": "Dec 18 · 7:10 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/east-haven-makes-arrest-in-crash-that-killed-5-year-old/3807121/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "East Haven makes arrest in crash that killed 5-year-old",
-          "url": "https://www.nbcconnecticut.com/news/local/east-haven-makes-arrest-in-crash-that-killed-5-year-old/3807121/"
-        }
-      ]
-    },
-    {
       "id": "ct-edbc59f702",
       "headline": "1 dead in Westport house fire: Officials",
       "summary": "One person is dead after a fire in Westport, officials said. The fire happened just after midnight on Friday in the Coleytown area. Officials said no other people were reported injured. Connecticut State Police, the Westport Fire Marshal’s Office, and the Westport Police Department are investigating the cause of...",
@@ -299,8 +288,8 @@
       ]
     },
     {
-      "id": "ct-63a76a9c0d",
-      "headline": "Man charged in fatal 2024 boat crash in Old Saybrook accepts plea deal",
+      "id": "ct-929825790c",
+      "headline": "Lyme man accepts plea deal for 12 years in prison after fatal Old Saybrook boat crash",
       "summary": "The man charged in a fatal boat crash in Old Saybrook back on Labor Day weekend in 2024 has accepted a plea agreement from the state and pleaded no contest to the charges. Under the plea agreement, Clayton Hackling will be sentenced to 30 years suspended after 12, with 5 years’ probation. Hackling was charged in...",
       "imageUrl": "https://media.nbcconnecticut.com/2026/04/clayton-hackling-fatal-boat-crash-old-saybrook.jpg?quality=85&strip=all&fit=1920,1080",
       "town": "Old Saybrook",
@@ -313,14 +302,14 @@
       "sourceCount": 2,
       "sources": [
         {
-          "publisher": "NBC CT",
-          "title": "Man charged in fatal 2024 boat crash in Old Saybrook accepts plea deal",
-          "url": "https://www.nbcconnecticut.com/news/local/man-charged-in-fatal-2024-boat-crash-in-old-saybrook-accepts-plea-deal/3806756/"
-        },
-        {
           "publisher": "WTNH 8",
           "title": "Lyme man accepts plea deal for 12 years in prison after fatal Old Saybrook boat crash",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa1RsQjQ5OG5fVG5GRXZ3WmxMdWFXc0diQXFrVUlCb1hZSHlOaU1xMThxcVpMWEZoZ1paclRKUTlVWUYzSlc1b3hKWFplcEEtb0xuaUhBSHh3YTlLdTBjdlRJNW9Oc2JiRl80NjIyQXlLRGREYllpb1hoNTBXdWJpT1Y0MHpTdFB2TmJNay1EdXZhQWUtOGtEVVVyUlNfaWJ2d241dGNRRXRGVU1SZDAtaVZGWnlWdS0tV2kySmtJbGIxQWVGTlhDWjJLaVpMUFHSAdQBQVVfeXFMT2ZSV2FTRjhuVlZXZWFWd2dQbEVyRWxtZ1VqWmdZdWROa2JzaTlhajgyUS0zQ243UmVIZGF5UFVrQzNIVmYxSThfekdDVDIxSkRTQjRscjNyTTVWY3pGMUJ0OU1Zc3hEUTI5WlZCWlhxemE3U084NXVZOFI4b1RFb0ViVVlOX25SWkJ6UXZFMUNTUW50N3RzTjJmaWpkT3psR2FVTGlKSlFhenBtdG5LVHN1MFg4ZmtMYWF0R1gzYVh5cnhEcUE1ZEktb2ZjNGtwOHBZVkQ?oc=5"
+        },
+        {
+          "publisher": "NBC CT",
+          "title": "Man charged in fatal 2024 boat crash in Old Saybrook accepts plea deal",
+          "url": "https://www.nbcconnecticut.com/news/local/man-charged-in-fatal-2024-boat-crash-in-old-saybrook-accepts-plea-deal/3806756/"
         }
       ]
     },
@@ -655,23 +644,23 @@
       ]
     },
     {
-      "id": "ct-c8b1d0234c",
-      "headline": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
+      "id": "ct-c3b579bbbc",
+      "headline": "Multi-vehicle crash shuts down Route 15 North in New Haven",
       "summary": "",
       "imageUrl": "",
-      "town": "Newtown",
-      "county": "Fairfield County",
+      "town": "New Haven",
+      "county": "New Haven County",
       "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T20:33:00+00:00",
-      "publishedDisplay": "Dec 15 · 3:33 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dxRTR6VkUxZ2NWa2dGWlZHbE03N0tNd2tfQnljRXRvNUFmRlNFcTZacEN4bkwtZFVyT3dmaW1IX2VfaG1fWEhhQmtOMTRQaFVPeHg3UlNKWFE0aE5sM2VQSU1VNTNwZDRxUVZ4Y3d2MHlzVlgwTHBoLVMzN25KMVFUakJTOHItZ3REdEVxemNKLVVadFFn0gGrAUFVX3lxTE5BQXhwOE5CWlNpZTFFcXd5b2tOMTgzckFVM0RYNmJJZk9jV1hzMmF0REdadVRlb1dXa2FwMWNhTjJxMW5CV0hXbEs0UVM0MVVHMkFwUVMydjJtUHMzanJ3OUQ5MFUwMmlLdXlQejNIeXNnQkM4Y2lWejdqYU5uclc1R3A1WXJ2eTJob0VGX2VJZWJpWm41bWkzRUZ5U1hudEpyT2Q0R08xOEl1UQ?oc=5",
-      "primaryPublisher": "WFSB 3",
+      "publishedAt": "2026-12-15T14:03:48+00:00",
+      "publishedDisplay": "Dec 15 · 9:03 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG1sZE9UMjhmeTBlck5hYTNYbWpvbWI4Y21lNHc1UUlaUGk0ZkFIdnZaYkRHWTZnazFXSmxLNl9IbUI2TkI1b0lxakIwUWZ4Qmc0TDJua29tMEVfVjZYZTFpUWg0dXNHdEpmRGVReEtwRlh3SHZBUi1xZHFtWi1tdzRKaHRoUm1VVXUyanlvNmNuaWpWRUE3cDZxeG91bjhoMVBTSE8wdEJDeXfSAbABQVVfeXFMTkxMZ3J4V2ljWG9PZmpKOVhoTDBERnEzbXhSOW1YOGxzVDZMdFlSa3J2ZlNYR1M5d1doa3hjRjRDUzBBMi1raE5fR2o1RUx0eG5EdjBCZURTVTdfR19Dejc4dWZhaDZkUGNQWWtEdHdpZVEwVWRIbkRzRXp5dUVsUjFvUDFubnBNUk96TEdyQlA4T1RUTV8xa1U2RHk2OTFFNmMtNkpDZ3hXdTNuMmtZS00?oc=5",
+      "primaryPublisher": "WTNH 8",
       "sourceCount": 1,
       "sources": [
         {
-          "publisher": "WFSB 3",
-          "title": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dxRTR6VkUxZ2NWa2dGWlZHbE03N0tNd2tfQnljRXRvNUFmRlNFcTZacEN4bkwtZFVyT3dmaW1IX2VfaG1fWEhhQmtOMTRQaFVPeHg3UlNKWFE0aE5sM2VQSU1VNTNwZDRxUVZ4Y3d2MHlzVlgwTHBoLVMzN25KMVFUakJTOHItZ3REdEVxemNKLVVadFFn0gGrAUFVX3lxTE5BQXhwOE5CWlNpZTFFcXd5b2tOMTgzckFVM0RYNmJJZk9jV1hzMmF0REdadVRlb1dXa2FwMWNhTjJxMW5CV0hXbEs0UVM0MVVHMkFwUVMydjJtUHMzanJ3OUQ5MFUwMmlLdXlQejNIeXNnQkM4Y2lWejdqYU5uclc1R3A1WXJ2eTJob0VGX2VJZWJpWm41bWkzRUZ5U1hudEpyT2Q0R08xOEl1UQ?oc=5"
+          "publisher": "WTNH 8",
+          "title": "Multi-vehicle crash shuts down Route 15 North in New Haven",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG1sZE9UMjhmeTBlck5hYTNYbWpvbWI4Y21lNHc1UUlaUGk0ZkFIdnZaYkRHWTZnazFXSmxLNl9IbUI2TkI1b0lxakIwUWZ4Qmc0TDJua29tMEVfVjZYZTFpUWg0dXNHdEpmRGVReEtwRlh3SHZBUi1xZHFtWi1tdzRKaHRoUm1VVXUyanlvNmNuaWpWRUE3cDZxeG91bjhoMVBTSE8wdEJDeXfSAbABQVVfeXFMTkxMZ3J4V2ljWG9PZmpKOVhoTDBERnEzbXhSOW1YOGxzVDZMdFlSa3J2ZlNYR1M5d1doa3hjRjRDUzBBMi1raE5fR2o1RUx0eG5EdjBCZURTVTdfR19Dejc4dWZhaDZkUGNQWWtEdHdpZVEwVWRIbkRzRXp5dUVsUjFvUDFubnBNUk96TEdyQlA4T1RUTV8xa1U2RHk2OTFFNmMtNkpDZ3hXdTNuMmtZS00?oc=5"
         }
       ]
     },
