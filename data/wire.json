@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T11:24:48.051836+00:00",
-  "updatedDisplay": "DEC 18 · 6:24 AM EST",
+  "updatedAt": "2026-12-18T12:25:58.451980+00:00",
+  "updatedDisplay": "DEC 18 · 7:25 AM EST",
   "feedsScanned": 7,
-  "storyCount": 34,
+  "storyCount": 33,
   "multiSourceCount": 3,
   "items": [
     {
@@ -13,8 +13,8 @@
       "town": "Quinnipiac",
       "county": "New Haven County",
       "category": "COURT",
-      "publishedAt": "2026-12-18T09:41:20+00:00",
-      "publishedDisplay": "Dec 18 · 4:41 AM EST",
+      "publishedAt": "2026-12-18T11:55:35+00:00",
+      "publishedDisplay": "Dec 18 · 6:55 AM EST",
       "primaryUrl": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/",
       "primaryPublisher": "WFSB 3",
       "sourceCount": 1,
@@ -268,27 +268,6 @@
       ]
     },
     {
-      "id": "ct-463e9c8e5e",
-      "headline": "Stamford police make arrests following break-in, attempted theft, vandalism of 30 vehicles",
-      "summary": "STAMFORD, Conn. (WTNH) — Three Norwalk residents are facing charges after about 30 vehicles were affected by break-ins, attempted theft and vandalism on the morning of Nov. 23, police said. Norwalk police ordered arrest warrants for 23-year-old Anthony Lincoln Yetman and 20-year-old Kirvin Harley Galdamez. Jacqai...",
-      "imageUrl": "https://www.wtnh.com/wp-content/uploads/sites/100/2026/12/Stamford-vehicle-arrests.png?w=900",
-      "town": "Stamford",
-      "county": "Fairfield County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-17T11:29:33+00:00",
-      "publishedDisplay": "Dec 17 · 6:29 AM EST",
-      "primaryUrl": "https://www.wtnh.com/news/connecticut/fairfield/stamford-police-make-arrests-following-break-in-attempted-theft-vandalism-of-30-vehicles/",
-      "primaryPublisher": "WTNH 8",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WTNH 8",
-          "title": "Stamford police make arrests following break-in, attempted theft, vandalism of 30 vehicles",
-          "url": "https://www.wtnh.com/news/connecticut/fairfield/stamford-police-make-arrests-following-break-in-attempted-theft-vandalism-of-30-vehicles/"
-        }
-      ]
-    },
-    {
       "id": "ct-aefb0e916b",
       "headline": "CT's Child Advocate report recommends youth mental health and shelter reform",
       "summary": "The Office of Child Advocate released a report on investigations into short-term youth shelters and two teens killed in a car crash in January 2026. Thirteen-year-old Marshall Curry lost control while driving a stolen car and slammed into a tree in New Haven. 16-year-old Destiny Ellis was in the passenger seat....",
@@ -504,6 +483,27 @@
       ]
     },
     {
+      "id": "ct-c8b1d0234c",
+      "headline": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Newtown",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-15T20:33:00+00:00",
+      "publishedDisplay": "Dec 15 · 3:33 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dxRTR6VkUxZ2NWa2dGWlZHbE03N0tNd2tfQnljRXRvNUFmRlNFcTZacEN4bkwtZFVyT3dmaW1IX2VfaG1fWEhhQmtOMTRQaFVPeHg3UlNKWFE0aE5sM2VQSU1VNTNwZDRxUVZ4Y3d2MHlzVlgwTHBoLVMzN25KMVFUakJTOHItZ3REdEVxemNKLVVadFFn0gGrAUFVX3lxTE5BQXhwOE5CWlNpZTFFcXd5b2tOMTgzckFVM0RYNmJJZk9jV1hzMmF0REdadVRlb1dXa2FwMWNhTjJxMW5CV0hXbEs0UVM0MVVHMkFwUVMydjJtUHMzanJ3OUQ5MFUwMmlLdXlQejNIeXNnQkM4Y2lWejdqYU5uclc1R3A1WXJ2eTJob0VGX2VJZWJpWm41bWkzRUZ5U1hudEpyT2Q0R08xOEl1UQ?oc=5",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dxRTR6VkUxZ2NWa2dGWlZHbE03N0tNd2tfQnljRXRvNUFmRlNFcTZacEN4bkwtZFVyT3dmaW1IX2VfaG1fWEhhQmtOMTRQaFVPeHg3UlNKWFE0aE5sM2VQSU1VNTNwZDRxUVZ4Y3d2MHlzVlgwTHBoLVMzN25KMVFUakJTOHItZ3REdEVxemNKLVVadFFn0gGrAUFVX3lxTE5BQXhwOE5CWlNpZTFFcXd5b2tOMTgzckFVM0RYNmJJZk9jV1hzMmF0REdadVRlb1dXa2FwMWNhTjJxMW5CV0hXbEs0UVM0MVVHMkFwUVMydjJtUHMzanJ3OUQ5MFUwMmlLdXlQejNIeXNnQkM4Y2lWejdqYU5uclc1R3A1WXJ2eTJob0VGX2VJZWJpWm41bWkzRUZ5U1hudEpyT2Q0R08xOEl1UQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-c3b579bbbc",
       "headline": "Multi-vehicle crash shuts down Route 15 North in New Haven",
       "summary": "",
@@ -626,27 +626,6 @@
           "publisher": "Department of Justice (.gov)",
           "title": "District of Connecticut | Middletown Man Who Operated Unlawful Money Transmitting Business is Sentenced",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1ZSMnYzVUR3SFBXcjMwQ25wQ0gyMnRaMFVhSE1rOF9pYjZNcGpJWFY2VjJURmxwWl9hbTFjd1FJcFNXNHZncTVNTFRhOHM0ejZaajl2dGZzRjFlaGZiUFl2M1A4VldMaGo5ZVlnUEVpaXJFSmdPV0FUWllUMjFwTnctQ3V3NFJPZWtzSGVqZEVvaG9JbUpFYzRxRHlNeVNicnZ0NXhrMUVUN3dyZXc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-dfb3829ae1",
-      "headline": "Pennsylvania man cited in Merritt Parkway gas tanker crash at Connecticut-New York line, police say",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Merritt Parkway",
-      "county": "Statewide / Highway",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-14T17:57:10+00:00",
-      "publishedDisplay": "Dec 14 · 12:57 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLTdjaTNCaUZLOUVDdnFQYzN0dVdjQVBtbXIxaVU0eVFQY1FTTG5JMEtDR2NVWTBiU0tmaVJSeVRtcDRtS1JUaWxOcXkwV2xnUHBBX0dlUEVNZkI0SUQ5dWNTc1QyTE93TmhadmJXcGZjR0NrUFZjYnRxdWlVLTJMRU5hRGdyNW5pTHBjYW9peEpKQVJGNGdFVE0xWmJDOHNDQm5TaFNn?oc=5",
-      "primaryPublisher": "Greenwich Time",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "Greenwich Time",
-          "title": "Pennsylvania man cited in Merritt Parkway gas tanker crash at Connecticut-New York line, police say",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLTdjaTNCaUZLOUVDdnFQYzN0dVdjQVBtbXIxaVU0eVFQY1FTTG5JMEtDR2NVWTBiU0tmaVJSeVRtcDRtS1JUaWxOcXkwV2xnUHBBX0dlUEVNZkI0SUQ5dWNTc1QyTE93TmhadmJXcGZjR0NrUFZjYnRxdWlVLTJMRU5hRGdyNW5pTHBjYW9peEpKQVJGNGdFVE0xWmJDOHNDQm5TaFNn?oc=5"
         }
       ]
     },
