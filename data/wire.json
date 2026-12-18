@@ -1,38 +1,28 @@
 {
-  "updatedAt": "2026-12-18T09:31:31.410456+00:00",
-  "updatedDisplay": "DEC 18 · 4:31 AM EST",
+  "updatedAt": "2026-12-18T10:29:03.600748+00:00",
+  "updatedDisplay": "DEC 18 · 5:29 AM EST",
   "feedsScanned": 7,
-  "storyCount": 35,
-  "multiSourceCount": 4,
+  "storyCount": 39,
+  "multiSourceCount": 3,
   "items": [
     {
-      "id": "ct-63a76a9c0d",
-      "headline": "Man charged in fatal 2024 boat crash in Old Saybrook accepts plea deal",
-      "summary": "The man charged in a fatal boat crash in Old Saybrook back on Labor Day weekend in 2024 has accepted a plea agreement from the state and pleaded no contest to the charges. Under the plea agreement, Clayton Hackling will be sentenced to 30 years suspended after 12, with 5 years’ probation. Hackling was charged in...",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//MLGHPD3UFFAUXP53JEUDJ3YB4Q.jpg?auth=8f6967e1e38e1bc34fbe84277b06f74f319feab18d6f82c2121fd1d590f91168&smart=false",
-      "town": "Old Saybrook",
-      "county": "Middlesex County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-17T23:25:21+00:00",
-      "publishedDisplay": "Dec 17 · 6:25 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/man-charged-in-fatal-2024-boat-crash-in-old-saybrook-accepts-plea-deal/3806756/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 3,
+      "id": "ct-291dcfcb8e",
+      "headline": "Former Quinnipiac University student accused of creating AI gunman image during lockdown due in court",
+      "summary": "A Southington man is scheduled to appear in court Friday on charges connected to a swatting call at Quinnipiac University.",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//OK3SWBID7BADVCAEQDOJGKQEXE.jpg?auth=43d73f8c0e739b7ffbaddf4a3ec2f748fba4986a2394e15c0028d97543a4ddc2&smart=false",
+      "town": "Quinnipiac",
+      "county": "New Haven County",
+      "category": "COURT",
+      "publishedAt": "2026-12-18T09:41:20+00:00",
+      "publishedDisplay": "Dec 18 · 4:41 AM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
       "sources": [
         {
-          "publisher": "NBC CT",
-          "title": "Man charged in fatal 2024 boat crash in Old Saybrook accepts plea deal",
-          "url": "https://www.nbcconnecticut.com/news/local/man-charged-in-fatal-2024-boat-crash-in-old-saybrook-accepts-plea-deal/3806756/"
-        },
-        {
-          "publisher": "WTNH 8",
-          "title": "Lyme man accepts plea deal for 12 years in prison after fatal Old Saybrook boat crash",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa1RsQjQ5OG5fVG5GRXZ3WmxMdWFXc0diQXFrVUlCb1hZSHlOaU1xMThxcVpMWEZoZ1paclRKUTlVWUYzSlc1b3hKWFplcEEtb0xuaUhBSHh3YTlLdTBjdlRJNW9Oc2JiRl80NjIyQXlLRGREYllpb1hoNTBXdWJpT1Y0MHpTdFB2TmJNay1EdXZhQWUtOGtEVVVyUlNfaWJ2d241dGNRRXRGVU1SZDAtaVZGWnlWdS0tV2kySmtJbGIxQWVGTlhDWjJLaVpMUFHSAdQBQVVfeXFMT2ZSV2FTRjhuVlZXZWFWd2dQbEVyRWxtZ1VqWmdZdWROa2JzaTlhajgyUS0zQ243UmVIZGF5UFVrQzNIVmYxSThfekdDVDIxSkRTQjRscjNyTTVWY3pGMUJ0OU1Zc3hEUTI5WlZCWlhxemE3U084NXVZOFI4b1RFb0ViVVlOX25SWkJ6UXZFMUNTUW50N3RzTjJmaWpkT3psR2FVTGlKSlFhenBtdG5LVHN1MFg4ZmtMYWF0R1gzYVh5cnhEcUE1ZEktb2ZjNGtwOHBZVkQ?oc=5"
-        },
-        {
           "publisher": "WFSB 3",
-          "title": "Driver in deadly Old Saybrook boat crash to serve 12 years in prison under plea deal",
-          "url": "https://www.wfsb.com/2026/12/17/suspect-charged-deadly-old-saybrook-boat-crash-expected-court/"
+          "title": "Former Quinnipiac University student accused of creating AI gunman image during lockdown due in court",
+          "url": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/"
         }
       ]
     },
@@ -96,6 +86,53 @@
           "publisher": "CT Insider",
           "title": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHEyb0swa19pbDBkaXZfLVRGVjlTbXZIcjFMSERlMVlCSFlTVmxNSHkzMV9jN1FfcTh1ZHVoUUlyZDhLcmplaDBfRnU4NUZwUnZzMThpd0NDYXJQaEE3bVJsRTQ1MnJGcUs0N2xUWkM4aVdSQmZfYi1WNVE1QlZjT0JCQUo4b1l0OW5CNWxkY2x6ZkxvdnBxMjF4U05LZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-63a76a9c0d",
+      "headline": "Man charged in fatal 2024 boat crash in Old Saybrook accepts plea deal",
+      "summary": "The man charged in a fatal boat crash in Old Saybrook back on Labor Day weekend in 2024 has accepted a plea agreement from the state and pleaded no contest to the charges. Under the plea agreement, Clayton Hackling will be sentenced to 30 years suspended after 12, with 5 years’ probation. Hackling was charged in...",
+      "imageUrl": "https://media.nbcconnecticut.com/2026/04/clayton-hackling-fatal-boat-crash-old-saybrook.jpg?quality=85&strip=all&fit=1920,1080",
+      "town": "Old Saybrook",
+      "county": "Middlesex County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-17T20:35:27+00:00",
+      "publishedDisplay": "Dec 17 · 3:35 PM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/man-charged-in-fatal-2024-boat-crash-in-old-saybrook-accepts-plea-deal/3806756/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "Man charged in fatal 2024 boat crash in Old Saybrook accepts plea deal",
+          "url": "https://www.nbcconnecticut.com/news/local/man-charged-in-fatal-2024-boat-crash-in-old-saybrook-accepts-plea-deal/3806756/"
+        },
+        {
+          "publisher": "WTNH 8",
+          "title": "Lyme man accepts plea deal for 12 years in prison after fatal Old Saybrook boat crash",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa1RsQjQ5OG5fVG5GRXZ3WmxMdWFXc0diQXFrVUlCb1hZSHlOaU1xMThxcVpMWEZoZ1paclRKUTlVWUYzSlc1b3hKWFplcEEtb0xuaUhBSHh3YTlLdTBjdlRJNW9Oc2JiRl80NjIyQXlLRGREYllpb1hoNTBXdWJpT1Y0MHpTdFB2TmJNay1EdXZhQWUtOGtEVVVyUlNfaWJ2d241dGNRRXRGVU1SZDAtaVZGWnlWdS0tV2kySmtJbGIxQWVGTlhDWjJLaVpMUFHSAdQBQVVfeXFMT2ZSV2FTRjhuVlZXZWFWd2dQbEVyRWxtZ1VqWmdZdWROa2JzaTlhajgyUS0zQ243UmVIZGF5UFVrQzNIVmYxSThfekdDVDIxSkRTQjRscjNyTTVWY3pGMUJ0OU1Zc3hEUTI5WlZCWlhxemE3U084NXVZOFI4b1RFb0ViVVlOX25SWkJ6UXZFMUNTUW50N3RzTjJmaWpkT3psR2FVTGlKSlFhenBtdG5LVHN1MFg4ZmtMYWF0R1gzYVh5cnhEcUE1ZEktb2ZjNGtwOHBZVkQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-904b98fe41",
+      "headline": "Wallingford woman charged with animal cruelty after 63 cats removed from home",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Wallingford",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-17T21:18:28+00:00",
+      "publishedDisplay": "Dec 17 · 4:18 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNalJuVnRRRmo2VWxTZVlmQVZ5bU9KUEo2R3Vmd1k0Ri0yVURsa1JSckJEWmtUVkRhb2x2SGlDOFZ2UzNUZUZMQUZLdzBBSGRlaDhYQTRHQUlEMnItVS1BeXppejJTN0ZNQXpwT25VeG5YU0Y1Z245U0w3YW0wT3J1TWVLeWVMZWVPTDNOMnJyWlhtMmdpNXZKdzRlNXF2MmFUbTJoNFRGakFOMEg4NXJERFZ1dlQ2U1p0QVJTRWxiQ3V5b2RG0gHKAUFVX3lxTE9rYzYxYndxc29NZDU5dW55OExmcjJyYXdlWkZQRjBDaWdudTVXVjJXdVVhT0xIUVNSaF9RTmFpejJVUEZ0TVhiNFdSaWZ1Y3hMNXJUczJvV3BTVHN3bmlaZUUxTl9YWDR5bnd4Z2lpQVpSbkd0dXd5YnozZFRCaVhLZ0ZYbjd5Y3poTlhRd2VNUTNDSzVaSXczcl80UmRpQ1h2RDhReEZZaWVHVWNEUlpfSmk0V0NPRG1vVzY5cnJEdkxVMDFVSmstNUE?oc=5",
+      "primaryPublisher": "WTNH 8",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "Wallingford woman charged with animal cruelty after 63 cats removed from home",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNalJuVnRRRmo2VWxTZVlmQVZ5bU9KUEo2R3Vmd1k0Ri0yVURsa1JSckJEWmtUVkRhb2x2SGlDOFZ2UzNUZUZMQUZLdzBBSGRlaDhYQTRHQUlEMnItVS1BeXppejJTN0ZNQXpwT25VeG5YU0Y1Z245U0w3YW0wT3J1TWVLeWVMZWVPTDNOMnJyWlhtMmdpNXZKdzRlNXF2MmFUbTJoNFRGakFOMEg4NXJERFZ1dlQ2U1p0QVJTRWxiQ3V5b2RG0gHKAUFVX3lxTE9rYzYxYndxc29NZDU5dW55OExmcjJyYXdlWkZQRjBDaWdudTVXVjJXdVVhT0xIUVNSaF9RTmFpejJVUEZ0TVhiNFdSaWZ1Y3hMNXJUczJvV3BTVHN3bmlaZUUxTl9YWDR5bnd4Z2lpQVpSbkd0dXd5YnozZFRCaVhLZ0ZYbjd5Y3poTlhRd2VNUTNDSzVaSXczcl80UmRpQ1h2RDhReEZZaWVHVWNEUlpfSmk0V0NPRG1vVzY5cnJEdkxVMDFVSmstNUE?oc=5"
         }
       ]
     },
@@ -404,32 +441,6 @@
       ]
     },
     {
-      "id": "ct-152946e22d",
-      "headline": "Route 272 in Torrington closed in both directions after overnight crash",
-      "summary": "Both sides of Route 272 in Torrington remain closed after a crash overnight. The crash was first reported by CTRoads around 11:20 p.m. on Tuesday. As of Wednesday morning, Route 272 still remains closed in both directions between Stillwater Pond Road and Hodges Hill Road. There is no estimate for the duration of...",
-      "imageUrl": "https://media.nbcconnecticut.com/2019/09/POLICE-LIGHTS-Connecticut.jpg?quality=85&strip=all&fit=1200,675",
-      "town": "Torrington",
-      "county": "Litchfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-16T09:11:00+00:00",
-      "publishedDisplay": "Dec 16 · 4:11 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 2,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Route 272 in Torrington closed in both directions after overnight crash",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeXEwcGlrRWJSNnJLMEdUR09JUXJqVmJaWlVMejdqTTJWUU82THFZMVJ3TzB4NFlCUHdUbXBMWG03THltdW80VnAtMU42YnN3bl9Wd0NQNHpYb2xhRkRVdFNoWUw3ZjRIZ3NWQ1E0TUViMF9Nby1ZNEREM243ZTgyNkFjODkyXzlpaUZ6cE44S1hXQdIBpgFBVV95cUxOaUF5REZUVGVNb2tYZHV5WTd6bmxOc2UzVGVPdFc3UjF0aGNSLWt5cVNtWXhxUHV0SE85cWF5aFRic3lpelNYZ3FKU3pFQVdzaUh6ZktKM1lSdnJtdXQ1cnpfSl9ma1pMNWV3b1B6TGtzRXd0RzIwWVdpVFJUbUVyYU9GaFptRzF0Zm5feTI0NnlvTHRxRmU4OXozbXJwYXYxMUJyOWFB?oc=5"
-        },
-        {
-          "publisher": "NBC CT",
-          "title": "Crash closes Route 272 in both directions in Torrington",
-          "url": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/"
-        }
-      ]
-    },
-    {
       "id": "ct-766a27a886",
       "headline": "Danbury man beat 11-year-old with hose after DCF warned about 'illegal punishment,' warrant says",
       "summary": "",
@@ -468,6 +479,27 @@
           "publisher": "NBC CT",
           "title": "Former East Windsor teacher accused of AI-generated sexually explicit images of minors remains on $1M bond",
           "url": "https://www.nbcconnecticut.com/news/local/former-teacher-accused-of-ai-generated-sexually-explicit-images-of-minors-remains-on-1-million-bond/3806511/"
+        }
+      ]
+    },
+    {
+      "id": "ct-c01da11152",
+      "headline": "Crash closes Route 272 in both directions in Torrington",
+      "summary": "Both sides of Route 272 in Torrington remain closed after a crash overnight. The crash was first reported by CTRoads around 11:20 p.m. on Tuesday. As of Wednesday morning, Route 272 still remains closed in both directions between Stillwater Pond Road and Hodges Hill Road. There is no estimate for the duration of...",
+      "imageUrl": "https://media.nbcconnecticut.com/2019/09/POLICE-LIGHTS-Connecticut.jpg?quality=85&strip=all&fit=1200,675",
+      "town": "Torrington",
+      "county": "Litchfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-16T05:41:24+00:00",
+      "publishedDisplay": "Dec 16 · 12:41 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "Crash closes Route 272 in both directions in Torrington",
+          "url": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/"
         }
       ]
     },
@@ -556,8 +588,8 @@
       ]
     },
     {
-      "id": "ct-ee78e7b318",
-      "headline": "Shelton man dead after Route 8 crash in Trumbull: State Police",
+      "id": "ct-bd532efa81",
+      "headline": "Crash closes Route 8 northbound in Trumbull: State police",
       "summary": "An adult male was pronounced dead after a crash on Route 8 northbound in Trumbull Monday morning. The crash happened around 8:30 a.m. around Exit 6 and involved two vehicles. According to Connecticut state police, a Volvo tractor trailer was parked in the right shoulder of the highway after a mechanical issue. A...",
       "imageUrl": "https://media.nbcconnecticut.com/2022/07/connecticut-state-police-generic.jpg?quality=85&strip=all&fit=4032,3024",
       "town": "Trumbull",
@@ -615,6 +647,27 @@
           "publisher": "News-Times",
           "title": "Probable cause hearing still undecided for Danbury woman charged in 2018 newborn death",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlp6ZU9xcW1abnNvc3dTNEhSODh3aTFKOU4ybkhPeklaWWZSQjhTTHlmSGZOMEJ1dFFrNGpOSzBCU2d0UU5meVVtNVh2Y25qRmhRZlI1bGdzbTc5bFNzQnktaGp0cjZxY3VqRDJGdGxnQ0hnQ2F3YWstYXZ1ZjBUTUZXaVltSG1Wb1JDWFExLTdrbXM0R28wLUJmWDJ1RTVWcWtv?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-0a94091bac",
+      "headline": "Middletown man avoids prison time in $1.9M Medicare fraud scheme",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Middletown",
+      "county": "Middlesex County",
+      "category": "COURT",
+      "publishedAt": "2026-12-14T22:26:53+00:00",
+      "publishedDisplay": "Dec 14 · 5:26 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOczhyMXVOblBKRklMZ1VneFQxWmMwelhVU3Q4R1pJUUoyUFFoalRiRjhaajRyNHYwWVZ2LTJKQlhMSERWVGcwRllNeENUZ2tSb0NDb0VEdWJELUJoUE0wOFRKVUhIejR3NHl3M1dXNDdxNURMUE5DUFQ0VENITXQ1cWVLVkVUNzdVZW5zUjFmekNCTGVDMmpETl9nYXpXSEk?oc=5",
+      "primaryPublisher": "CT Insider",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "Middletown man avoids prison time in $1.9M Medicare fraud scheme",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOczhyMXVOblBKRklMZ1VneFQxWmMwelhVU3Q4R1pJUUoyUFFoalRiRjhaajRyNHYwWVZ2LTJKQlhMSERWVGcwRllNeENUZ2tSb0NDb0VEdWJELUJoUE0wOFRKVUhIejR3NHl3M1dXNDdxNURMUE5DUFQ0VENITXQ1cWVLVkVUNzdVZW5zUjFmekNCTGVDMmpETl9nYXpXSEk?oc=5"
         }
       ]
     },
@@ -741,6 +794,27 @@
           "publisher": "NBC CT",
           "title": "Connecticut Department of Labor shuts down unemployment system site due to suspicious activity",
           "url": "https://www.nbcconnecticut.com/news/local/connecticut-department-of-labor-shuts-down-unemployment-system-site-due-to-suspicious-activity/3805798/"
+        }
+      ]
+    },
+    {
+      "id": "ct-65f31965c8",
+      "headline": "Plainfield man charged after liquor store crash, police say",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Plainfield",
+      "county": "Windham County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-13T21:30:52+00:00",
+      "publishedDisplay": "Dec 13 · 4:30 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMEY1Tzlud0lHS1ZmaG5RZ1YzV3ktUkVITXJXczA4UDVtTzljTG42NDNtRVBmODNzM3c1SlVPMzdFUWR5aU92N01Gai1DQkw3MnlGalJ3MUl5eVlHdGlpTUZuX2c2MXRoWVBKdjNmdm9GZjJhYjJkdVloaUVfb3NKNlRGcFhPcFBOTDA0eXB3?oc=5",
+      "primaryPublisher": "CT Insider",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "Plainfield man charged after liquor store crash, police say",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMEY1Tzlud0lHS1ZmaG5RZ1YzV3ktUkVITXJXczA4UDVtTzljTG42NDNtRVBmODNzM3c1SlVPMzdFUWR5aU92N01Gai1DQkw3MnlGalJ3MUl5eVlHdGlpTUZuX2c2MXRoWVBKdjNmdm9GZjJhYjJkdVloaUVfb3NKNlRGcFhPcFBOTDA0eXB3?oc=5"
         }
       ]
     },
