@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T01:42:10.910623+00:00",
-  "updatedDisplay": "DEC 17 · 8:42 PM EST",
+  "updatedAt": "2026-12-18T02:30:53.690480+00:00",
+  "updatedDisplay": "DEC 17 · 9:30 PM EST",
   "feedsScanned": 7,
-  "storyCount": 31,
+  "storyCount": 36,
   "multiSourceCount": 5,
   "items": [
     {
@@ -53,6 +53,27 @@
       ]
     },
     {
+      "id": "ct-35ff52fea8",
+      "headline": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
+      "summary": "",
+      "imageUrl": "",
+      "town": "North Branford",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-17T23:38:40+00:00",
+      "publishedDisplay": "Dec 17 · 6:38 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHEyb0swa19pbDBkaXZfLVRGVjlTbXZIcjFMSERlMVlCSFlTVmxNSHkzMV9jN1FfcTh1ZHVoUUlyZDhLcmplaDBfRnU4NUZwUnZzMThpd0NDYXJQaEE3bVJsRTQ1MnJGcUs0N2xUWkM4aVdSQmZfYi1WNVE1QlZjT0JCQUo4b1l0OW5CNWxkY2x6ZkxvdnBxMjF4U05LZw?oc=5",
+      "primaryPublisher": "CT Insider",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHEyb0swa19pbDBkaXZfLVRGVjlTbXZIcjFMSERlMVlCSFlTVmxNSHkzMV9jN1FfcTh1ZHVoUUlyZDhLcmplaDBfRnU4NUZwUnZzMThpd0NDYXJQaEE3bVJsRTQ1MnJGcUs0N2xUWkM4aVdSQmZfYi1WNVE1QlZjT0JCQUo4b1l0OW5CNWxkY2x6ZkxvdnBxMjF4U05LZw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-6c72f75527",
       "headline": "Man suffers head injury after pedestrian crash in Middletown",
       "summary": "MIDDLETOWN, Conn. (WTNH) — A man suffered a serious head injury after a crash involving a pedestrian in the area of Randolph Road and Farm Hill Road, according to police. Police said they were investigating a \"serious\" crash near Randolph Road and Farm Hill Road around 12:17 p.m. Arriving officers found a man in...",
@@ -70,6 +91,27 @@
           "publisher": "WTNH 8",
           "title": "Man suffers head injury after pedestrian crash in Middletown",
           "url": "https://www.wtnh.com/news/connecticut/middlesex/portion-of-middletown-road-closed-due-to-serious-crash-pd/"
+        }
+      ]
+    },
+    {
+      "id": "ct-8443afadca",
+      "headline": "Randolph Road reopens in Middletown after serious crash",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Middletown",
+      "county": "Middlesex County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-17T19:14:00+00:00",
+      "publishedDisplay": "Dec 17 · 2:14 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMl8wZTIyMm1mSDI3VXI1SkptbDBsejNwSEtnT3FBV3Joc1dKX3gzbnpOb1VfN2tlZnBkM2NMaXIzTGxlLTdMcThLT3J0VXVaVVYtazNBeHV0dnJDRU1ab0xENEE0S2N0MkItaUZuMHRWb25nOVd0ejVDak9oUENVUDQxQnF1Y3VLTDhyMw?oc=5",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Randolph Road reopens in Middletown after serious crash",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMl8wZTIyMm1mSDI3VXI1SkptbDBsejNwSEtnT3FBV3Joc1dKX3gzbnpOb1VfN2tlZnBkM2NMaXIzTGxlLTdMcThLT3J0VXVaVVYtazNBeHV0dnJDRU1ab0xENEE0S2N0MkItaUZuMHRWb25nOVd0ejVDak9oUENVUDQxQnF1Y3VLTDhyMw?oc=5"
         }
       ]
     },
@@ -341,27 +383,6 @@
       ]
     },
     {
-      "id": "ct-c01da11152",
-      "headline": "Crash closes Route 272 in both directions in Torrington",
-      "summary": "Both sides of Route 272 in Torrington remain closed after a crash overnight. The crash was first reported by CTRoads around 11:20 p.m. on Tuesday. As of Wednesday morning, Route 272 still remains closed in both directions between Stillwater Pond Road and Hodges Hill Road. There is no estimate for the duration of...",
-      "imageUrl": "https://media.nbcconnecticut.com/2019/09/POLICE-LIGHTS-Connecticut.jpg?quality=85&strip=all&fit=1200,675",
-      "town": "Torrington",
-      "county": "Litchfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-16T10:41:24+00:00",
-      "publishedDisplay": "Dec 16 · 5:41 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Crash closes Route 272 in both directions in Torrington",
-          "url": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/"
-        }
-      ]
-    },
-    {
       "id": "ct-766a27a886",
       "headline": "Danbury man beat 11-year-old with hose after DCF warned about 'illegal punishment,' warrant says",
       "summary": "",
@@ -400,6 +421,27 @@
           "publisher": "NBC CT",
           "title": "Former East Windsor teacher accused of AI-generated sexually explicit images of minors remains on $1M bond",
           "url": "https://www.nbcconnecticut.com/news/local/former-teacher-accused-of-ai-generated-sexually-explicit-images-of-minors-remains-on-1-million-bond/3806511/"
+        }
+      ]
+    },
+    {
+      "id": "ct-c01da11152",
+      "headline": "Crash closes Route 272 in both directions in Torrington",
+      "summary": "Both sides of Route 272 in Torrington remain closed after a crash overnight. The crash was first reported by CTRoads around 11:20 p.m. on Tuesday. As of Wednesday morning, Route 272 still remains closed in both directions between Stillwater Pond Road and Hodges Hill Road. There is no estimate for the duration of...",
+      "imageUrl": "https://media.nbcconnecticut.com/2019/09/POLICE-LIGHTS-Connecticut.jpg?quality=85&strip=all&fit=1200,675",
+      "town": "Torrington",
+      "county": "Litchfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-16T05:41:24+00:00",
+      "publishedDisplay": "Dec 16 · 12:41 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "Crash closes Route 272 in both directions in Torrington",
+          "url": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/"
         }
       ]
     },
@@ -473,6 +515,27 @@
           "publisher": "WTNH 8",
           "title": "Multi-vehicle crash shuts down Route 15 North in New Haven",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG1sZE9UMjhmeTBlck5hYTNYbWpvbWI4Y21lNHc1UUlaUGk0ZkFIdnZaYkRHWTZnazFXSmxLNl9IbUI2TkI1b0lxakIwUWZ4Qmc0TDJua29tMEVfVjZYZTFpUWg0dXNHdEpmRGVReEtwRlh3SHZBUi1xZHFtWi1tdzRKaHRoUm1VVXUyanlvNmNuaWpWRUE3cDZxeG91bjhoMVBTSE8wdEJDeXfSAbABQVVfeXFMTkxMZ3J4V2ljWG9PZmpKOVhoTDBERnEzbXhSOW1YOGxzVDZMdFlSa3J2ZlNYR1M5d1doa3hjRjRDUzBBMi1raE5fR2o1RUx0eG5EdjBCZURTVTdfR19Dejc4dWZhaDZkUGNQWWtEdHdpZVEwVWRIbkRzRXp5dUVsUjFvUDFubnBNUk96TEdyQlA4T1RUTV8xa1U2RHk2OTFFNmMtNkpDZ3hXdTNuMmtZS00?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-11ab7005d5",
+      "headline": "Former Connecticut lawmaker appeals campaign finance fraud conviction",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "COURT",
+      "publishedAt": "2026-12-15T12:32:21+00:00",
+      "publishedDisplay": "Dec 15 · 7:32 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkQ4cGtiY2NIUGY1Y2lXNUV2WXo1dGFiQTRKcTIyMXk4OG1mcUpZYlU1alYxSGdqR3JVUmNqRm5GU29nU1ZmNndEUDAtN1BneUxiM3pxTTgwQWRfUmdOQkNZU3J0ajNZdWRjak1saFB6WW8tWkJkZVFQYlhmTzdTcTg1emdUTkpxelZiN0prS1B2RjFfMlBrRVZMRE9XMlo1?oc=5",
+      "primaryPublisher": "CT Post",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "CT Post",
+          "title": "Former Connecticut lawmaker appeals campaign finance fraud conviction",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkQ4cGtiY2NIUGY1Y2lXNUV2WXo1dGFiQTRKcTIyMXk4OG1mcUpZYlU1alYxSGdqR3JVUmNqRm5GU29nU1ZmNndEUDAtN1BneUxiM3pxTTgwQWRfUmdOQkNZU3J0ajNZdWRjak1saFB6WW8tWkJkZVFQYlhmTzdTcTg1emdUTkpxelZiN0prS1B2RjFfMlBrRVZMRE9XMlo1?oc=5"
         }
       ]
     },
@@ -578,6 +641,48 @@
           "publisher": "NBC CT",
           "title": "Connecticut unemployment outage: How to avoid scams and protect your credit",
           "url": "https://www.nbcconnecticut.com/news/local/connecticut-unemployment-outage-how-to-avoid-scams-and-protect-your-credit/3806062/"
+        }
+      ]
+    },
+    {
+      "id": "ct-d4405acd8c",
+      "headline": "Probable cause hearing still undecided for Danbury woman charged in 2018 newborn death",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Danbury",
+      "county": "Fairfield County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-15T00:31:43+00:00",
+      "publishedDisplay": "Dec 14 · 7:31 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlp6ZU9xcW1abnNvc3dTNEhSODh3aTFKOU4ybkhPeklaWWZSQjhTTHlmSGZOMEJ1dFFrNGpOSzBCU2d0UU5meVVtNVh2Y25qRmhRZlI1bGdzbTc5bFNzQnktaGp0cjZxY3VqRDJGdGxnQ0hnQ2F3YWstYXZ1ZjBUTUZXaVltSG1Wb1JDWFExLTdrbXM0R28wLUJmWDJ1RTVWcWtv?oc=5",
+      "primaryPublisher": "News-Times",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "News-Times",
+          "title": "Probable cause hearing still undecided for Danbury woman charged in 2018 newborn death",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlp6ZU9xcW1abnNvc3dTNEhSODh3aTFKOU4ybkhPeklaWWZSQjhTTHlmSGZOMEJ1dFFrNGpOSzBCU2d0UU5meVVtNVh2Y25qRmhRZlI1bGdzbTc5bFNzQnktaGp0cjZxY3VqRDJGdGxnQ0hnQ2F3YWstYXZ1ZjBUTUZXaVltSG1Wb1JDWFExLTdrbXM0R28wLUJmWDJ1RTVWcWtv?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-9c0fb36a67",
+      "headline": "District of Connecticut | Middletown Man Who Operated Unlawful Money Transmitting Business is Sentenced",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Middletown",
+      "county": "Middlesex County",
+      "category": "COURT",
+      "publishedAt": "2026-12-14T21:31:06+00:00",
+      "publishedDisplay": "Dec 14 · 4:31 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1ZSMnYzVUR3SFBXcjMwQ25wQ0gyMnRaMFVhSE1rOF9pYjZNcGpJWFY2VjJURmxwWl9hbTFjd1FJcFNXNHZncTVNTFRhOHM0ejZaajl2dGZzRjFlaGZiUFl2M1A4VldMaGo5ZVlnUEVpaXJFSmdPV0FUWllUMjFwTnctQ3V3NFJPZWtzSGVqZEVvaG9JbUpFYzRxRHlNeVNicnZ0NXhrMUVUN3dyZXc?oc=5",
+      "primaryPublisher": "Department of Justice (.gov)",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "Department of Justice (.gov)",
+          "title": "District of Connecticut | Middletown Man Who Operated Unlawful Money Transmitting Business is Sentenced",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1ZSMnYzVUR3SFBXcjMwQ25wQ0gyMnRaMFVhSE1rOF9pYjZNcGpJWFY2VjJURmxwWl9hbTFjd1FJcFNXNHZncTVNTFRhOHM0ejZaajl2dGZzRjFlaGZiUFl2M1A4VldMaGo5ZVlnUEVpaXJFSmdPV0FUWllUMjFwTnctQ3V3NFJPZWtzSGVqZEVvaG9JbUpFYzRxRHlNeVNicnZ0NXhrMUVUN3dyZXc?oc=5"
         }
       ]
     },
