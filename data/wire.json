@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T12:25:58.451980+00:00",
-  "updatedDisplay": "DEC 18 · 7:25 AM EST",
+  "updatedAt": "2026-12-18T13:40:21.152791+00:00",
+  "updatedDisplay": "DEC 18 · 8:40 AM EST",
   "feedsScanned": 7,
-  "storyCount": 33,
-  "multiSourceCount": 3,
+  "storyCount": 30,
+  "multiSourceCount": 4,
   "items": [
     {
       "id": "ct-291dcfcb8e",
@@ -27,6 +27,53 @@
       ]
     },
     {
+      "id": "ct-35ff52fea8",
+      "headline": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
+      "summary": "Yale New Haven Health’s chief financial officer Arnmin Dontes was charged with operating while under the influence, police said. On Dec. 12, around 8:15 p.m., the North Branford Police Department received a call reporting someone driving erratically and dangerously on Branford Road near the intersection of Twin...",
+      "imageUrl": "https://media.nbcconnecticut.com/2026/11/GettyImages-1202429977.jpg?quality=85&strip=all&fit=6077,4051",
+      "town": "North Branford",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-18T08:34:45+00:00",
+      "publishedDisplay": "Dec 18 · 3:34 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/yale-new-haven-health-cfo-arrested-on-dui-charge/3807045/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHEyb0swa19pbDBkaXZfLVRGVjlTbXZIcjFMSERlMVlCSFlTVmxNSHkzMV9jN1FfcTh1ZHVoUUlyZDhLcmplaDBfRnU4NUZwUnZzMThpd0NDYXJQaEE3bVJsRTQ1MnJGcUs0N2xUWkM4aVdSQmZfYi1WNVE1QlZjT0JCQUo4b1l0OW5CNWxkY2x6ZkxvdnBxMjF4U05LZw?oc=5"
+        },
+        {
+          "publisher": "NBC CT",
+          "title": "Yale New Haven Health CFO arrested on DUI charge",
+          "url": "https://www.nbcconnecticut.com/news/local/yale-new-haven-health-cfo-arrested-on-dui-charge/3807045/"
+        }
+      ]
+    },
+    {
+      "id": "ct-3d6c543418",
+      "headline": "Seymour therapist told patient he had to have sex with her after ‘bad days’ with ex, warrant says",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Seymour",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-18T09:06:18+00:00",
+      "publishedDisplay": "Dec 18 · 4:06 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYWJ0LWtEQUp0V1lVNldpcXBoYVhnNEFtNGVXUkJzcEpGWGVQM01YY3lSd2J5eWpkRk5Mb3FEUkpSQ2VZTllfNEJOSENxZ01td3REVlNJNGhqU2VDdjFuMU5IYl9mMFZJSXpMa1RtR3d1a1lNR0lxblluWUZrNDhaM214czZaU21IQkRCWmZFTXMtSGM5RXo1LUg1TTVjQ0lOTkYwcnp3WnA0UQ?oc=5",
+      "primaryPublisher": "CT Post",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "CT Post",
+          "title": "Seymour therapist told patient he had to have sex with her after ‘bad days’ with ex, warrant says",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYWJ0LWtEQUp0V1lVNldpcXBoYVhnNEFtNGVXUkJzcEpGWGVQM01YY3lSd2J5eWpkRk5Mb3FEUkpSQ2VZTllfNEJOSENxZ01td3REVlNJNGhqU2VDdjFuMU5IYl9mMFZJSXpMa1RtR3d1a1lNR0lxblluWUZrNDhaM214czZaU21IQkRCWmZFTXMtSGM5RXo1LUg1TTVjQ0lOTkYwcnp3WnA0UQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-08066dff4c",
       "headline": "Motorcyclist seriously hurt in crash with vehicle on Talcottville Road in Vernon",
       "summary": "A motorcyclist was seriously hurt Thursday evening in a crash with a car on Talcottville Road in Vernon, police said.",
@@ -44,48 +91,6 @@
           "publisher": "WFSB 3",
           "title": "Motorcyclist seriously hurt in crash with vehicle on Talcottville Road in Vernon",
           "url": "https://www.wfsb.com/2026/12/18/motorcyclist-seriously-hurt-crash-with-vehicle-talcottville-road-vernon/"
-        }
-      ]
-    },
-    {
-      "id": "ct-647a272a2d",
-      "headline": "Lyme man to get 12 years in boating crash that killed three",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Lyme",
-      "county": "New London County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-18T00:35:00+00:00",
-      "publishedDisplay": "Dec 17 · 7:35 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3I5RUx2dlcwWmFyYjdrODVGY2hvVVhjXzMxS0VwcTlHZWdtUHUxNlVnMGQtVlhPVmQxUlJIdHQxOURZLTNWNE1IVjdEYmpTMWVoRjNoWlF4S0E0MWtRYUVzRkw5SEJyMWFYZ0JTbWxac0ZzdUdDQVJfNUJUamFOX184aV9takdzRTdoUEwxTUk5SS1yalE?oc=5",
-      "primaryPublisher": "The Day",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "The Day",
-          "title": "Lyme man to get 12 years in boating crash that killed three",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3I5RUx2dlcwWmFyYjdrODVGY2hvVVhjXzMxS0VwcTlHZWdtUHUxNlVnMGQtVlhPVmQxUlJIdHQxOURZLTNWNE1IVjdEYmpTMWVoRjNoWlF4S0E0MWtRYUVzRkw5SEJyMWFYZ0JTbWxac0ZzdUdDQVJfNUJUamFOX184aV9takdzRTdoUEwxTUk5SS1yalE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-35ff52fea8",
-      "headline": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
-      "summary": "",
-      "imageUrl": "",
-      "town": "North Branford",
-      "county": "New Haven County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-17T23:39:03+00:00",
-      "publishedDisplay": "Dec 17 · 6:39 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHEyb0swa19pbDBkaXZfLVRGVjlTbXZIcjFMSERlMVlCSFlTVmxNSHkzMV9jN1FfcTh1ZHVoUUlyZDhLcmplaDBfRnU4NUZwUnZzMThpd0NDYXJQaEE3bVJsRTQ1MnJGcUs0N2xUWkM4aVdSQmZfYi1WNVE1QlZjT0JCQUo4b1l0OW5CNWxkY2x6ZkxvdnBxMjF4U05LZw?oc=5",
-      "primaryPublisher": "CT Insider",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "CT Insider",
-          "title": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHEyb0swa19pbDBkaXZfLVRGVjlTbXZIcjFMSERlMVlCSFlTVmxNSHkzMV9jN1FfcTh1ZHVoUUlyZDhLcmplaDBfRnU4NUZwUnZzMThpd0NDYXJQaEE3bVJsRTQ1MnJGcUs0N2xUWkM4aVdSQmZfYi1WNVE1QlZjT0JCQUo4b1l0OW5CNWxkY2x6ZkxvdnBxMjF4U05LZw?oc=5"
         }
       ]
     },
@@ -462,27 +467,6 @@
       ]
     },
     {
-      "id": "ct-30e82536b0",
-      "headline": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
-      "summary": "",
-      "imageUrl": "",
-      "town": "New Haven",
-      "county": "New Haven County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-15T23:53:00+00:00",
-      "publishedDisplay": "Dec 15 · 6:53 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Man arrested in connection with fatal 2025 Halloween shooting in New Haven",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZBRzJ2NDVXRHdWRS1DMHhTOUw1R3FSVi1DTWlKRzJQZmk1T29lVi1ucGJmQ29nQUZsaElBTm16cVJiOWd5dHIzb2xUYXFvSmZuTUJnMXd1Z3A5STRJNDBMcE96VXNXeXk3WHJYQV9iU0NDenpVRkZmTG1aMVJCaFJHR251dllJR3ZaTWdfMXJ6WUJtdDdvbUNpMWp6UjRYNzU0?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-c8b1d0234c",
       "headline": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
       "summary": "",
@@ -546,8 +530,8 @@
       ]
     },
     {
-      "id": "ct-bd532efa81",
-      "headline": "Crash closes Route 8 northbound in Trumbull: State police",
+      "id": "ct-ee78e7b318",
+      "headline": "Shelton man dead after Route 8 crash in Trumbull: State Police",
       "summary": "An adult male was pronounced dead after a crash on Route 8 northbound in Trumbull Monday morning. The crash happened around 8:30 a.m. around Exit 6 and involved two vehicles. According to Connecticut state police, a Volvo tractor trailer was parked in the right shoulder of the highway after a mechanical issue. A...",
       "imageUrl": "https://media.nbcconnecticut.com/2022/07/connecticut-state-police-generic.jpg?quality=85&strip=all&fit=4032,3024",
       "town": "Trumbull",
@@ -647,48 +631,6 @@
           "publisher": "NBC CT",
           "title": "Connecticut unemployment system shutdown leaves claimants worried about payments",
           "url": "https://www.nbcconnecticut.com/news/local/connecticut-unemployment-system-shutdown-leaves-claimants-worried-about-payments/3805889/"
-        }
-      ]
-    },
-    {
-      "id": "ct-5830ddad6f",
-      "headline": "West Hartford police investigate M&T Bank robbery",
-      "summary": "West Hartford police are investigating after a robbery occurred at M&T Bank in West Hartford on Friday. Officers responded to 714 North Main Street just before 4 pm. for a robbery complaint. According to police a male suspect had entered the bank and gave the teller a note that demanded money and indicated that he...",
-      "imageUrl": "https://media.nbcconnecticut.com/2022/03/West-Hartford-Police.webp?fit=975,548&quality=85&strip=all",
-      "town": "West Hartford",
-      "county": "Hartford County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T05:59:26+00:00",
-      "publishedDisplay": "Dec 14 · 12:59 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/west-hartford-police-investigate-mt-bank-robbery/3805874/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "West Hartford police investigate M&T Bank robbery",
-          "url": "https://www.nbcconnecticut.com/news/local/west-hartford-police-investigate-mt-bank-robbery/3805874/"
-        }
-      ]
-    },
-    {
-      "id": "ct-ea92ca7075",
-      "headline": "Southington Town Council tables decision to add more firefighter staffing after deadly fire",
-      "summary": "A deadly house fire in Southington has renewed calls for more firefighters as the Town Council met to reconsider a $3.03 million federal grant that could provide around-the-clock staffing at one of the town’s fire stations. The council met Monday night to revisit its decision to seek a reduction in a federal...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/12/IMG_3638.jpg?quality=85&strip=all&fit=4032,3024",
-      "town": "Southington",
-      "county": "Hartford County",
-      "category": "ALERT",
-      "publishedAt": "2026-12-14T03:57:56+00:00",
-      "publishedDisplay": "Dec 13 · 10:57 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/southington-town-council-to-reconsider-3-million-firefighter-staffing-grant-after-deadly-fire/3805814/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Southington Town Council tables decision to add more firefighter staffing after deadly fire",
-          "url": "https://www.nbcconnecticut.com/news/local/southington-town-council-to-reconsider-3-million-firefighter-staffing-grant-after-deadly-fire/3805814/"
         }
       ]
     },
