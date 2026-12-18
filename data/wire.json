@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T05:27:57.967024+00:00",
-  "updatedDisplay": "DEC 18 · 12:27 AM EST",
+  "updatedAt": "2026-12-18T06:28:00.630439+00:00",
+  "updatedDisplay": "DEC 18 · 1:28 AM EST",
   "feedsScanned": 7,
-  "storyCount": 37,
-  "multiSourceCount": 3,
+  "storyCount": 36,
+  "multiSourceCount": 4,
   "items": [
     {
       "id": "ct-63a76a9c0d",
@@ -248,27 +248,6 @@
           "publisher": "NBC CT",
           "title": "CT's Child Advocate report recommends youth mental health and shelter reform",
           "url": "https://www.nbcconnecticut.com/news/local/cts-child-advocate-report-recommends-youth-mental-health-and-shelter-reform/3806972/"
-        }
-      ]
-    },
-    {
-      "id": "ct-ae5eba5de6",
-      "headline": "Fairfield crash data points to I-95 exits as fatal crash hot spots",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Fairfield",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-17T09:18:12+00:00",
-      "publishedDisplay": "Dec 17 · 4:18 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3d0UEZBYkRQLXhiZTlmLWdCc1RpRXFWcDRrVG5LZS1ZZHQtcDVpSlB6RVhsX1M5ai1UOUc2SW14Z3laZ000b0RxNWltclotY2g0MFpqN05ROENpRV8xclJRUDJMUnF1RG5rN1pmTGNQa3phUjRYMFljT2RvQWJNdXUwSFRRS0ZQZlBPX2kySDhqSE5ZbXJRSg?oc=5",
-      "primaryPublisher": "CT Insider",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "CT Insider",
-          "title": "Fairfield crash data points to I-95 exits as fatal crash hot spots",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3d0UEZBYkRQLXhiZTlmLWdCc1RpRXFWcDRrVG5LZS1ZZHQtcDVpSlB6RVhsX1M5ai1UOUc2SW14Z3laZ000b0RxNWltclotY2g0MFpqN05ROENpRV8xclJRUDJMUnF1RG5rN1pmTGNQa3phUjRYMFljT2RvQWJNdXUwSFRRS0ZQZlBPX2kySDhqSE5ZbXJRSg?oc=5"
         }
       ]
     },
@@ -698,6 +677,32 @@
       ]
     },
     {
+      "id": "ct-5731db1398",
+      "headline": "BODYCAM VIDEO: Tractor-trailer catches fire after crash involving state police cruiser on I-84 in Union",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Union",
+      "county": "Tolland County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-14T17:53:06+00:00",
+      "publishedDisplay": "Dec 14 · 12:53 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnA2ODJFbUNWN2JERUF4eDM5NXBmV2ZYUEY0eDUwMFpLWHlnbVdHVUR0VEdDN0toeGVSelp2Z1JjcHpkVDg2X2VETzBoRkNzMDBBM1J2NVE4UHFDeFhuNVNYbG5NaFhzcDB5SlBSUm56bV9aR0RacFhhbmJVYnZoZjlGMTU1VDFX0gGcAUFVX3lxTFBwdlhRRnA4elk0TllUN0dPZkp5cTZ2WExNQ1VlNTE4R0hjQU5vQkw1ZjRZUHl5YVRRS1JaN200dGdrS29zZmVnSHBXMFd4c1hWVEhSTWJDQ25hQWZKVUsxN0t0VzZXUThyYnJKRTJVQTNSSUd5bnVnV1lEZ240Tlc4aXdTREhUWjRaQk5GR1hVa05qMkN1YVh0ajh1Rw?oc=5",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "BODYCAM VIDEO: Tractor-trailer catches fire after crash involving state police cruiser on I-84 in Union",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnA2ODJFbUNWN2JERUF4eDM5NXBmV2ZYUEY0eDUwMFpLWHlnbVdHVUR0VEdDN0toeGVSelp2Z1JjcHpkVDg2X2VETzBoRkNzMDBBM1J2NVE4UHFDeFhuNVNYbG5NaFhzcDB5SlBSUm56bV9aR0RacFhhbmJVYnZoZjlGMTU1VDFX0gGcAUFVX3lxTFBwdlhRRnA4elk0TllUN0dPZkp5cTZ2WExNQ1VlNTE4R0hjQU5vQkw1ZjRZUHl5YVRRS1JaN200dGdrS29zZmVnSHBXMFd4c1hWVEhSTWJDQ25hQWZKVUsxN0t0VzZXUThyYnJKRTJVQTNSSUd5bnVnV1lEZ240Tlc4aXdTREhUWjRaQk5GR1hVa05qMkN1YVh0ajh1Rw?oc=5"
+        },
+        {
+          "publisher": "WTNH 8",
+          "title": "Bodycam footage released of Union crash involving state police cruiser and tractor-trailer: WATCH",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVTR0VHl6cGRVX2c2SlhqTFl5WGVFUzVVNEJBRGtiS20wR0NWWFRNeWh5WDZGbkI5WWd4QTNDT3pSNVltM1BHdTVHNW5TM3hqQWJ3Z3laMmlKZDVOSDBLaG9pYnpVbkhjMU44d3NHeno5dkJqVWw3LUtRS1hRa1A5dGZGTDlQSWNUTFkwcFdRenZidUV1WHBjOExvMF9RNjljYkg4NS1IY1ZPZmhOSjd0S2gzYzROMG9nU2FYX01zamJKOE90RGtOSjJGQl8xVHRvUWFBV2ZjQ3Njek3SAeABQVVfeXFMTzNUS0F3NHBqbFNrYzdmdWN1TlMtU3FXRGRLcW02YzdOeHBxUi1ud0RfcUFBblMzTWF4MW5uWnFmOWJPUE4xdHJTNUh4NkRpYmxyVmEwUGJfWGdFTFhYSF9veHdnREtHM1BVNlg5d0dxeDIwYjdEWW9GcUVBb2I1ejNRSGtmc21OSVBkeHpSa2pxbEVkWndVUlp0ckZMNnJXSGljUl8wb3dRS19UTFJQcS1id3phdFVFXzhGaUt6dUI3cERVa1hmY1JMY0lKZkJ3MWVOX1M1V01EMlcwem5JdmU?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-f6eba1cef6",
       "headline": "Connecticut unemployment system shutdown leaves claimants worried about payments",
       "summary": "The system was taken offline to prevent the theft of unemployment funds and could remain down for several days. Less than two weeks before Christmas, thousands of people who rely on unemployment benefits in Connecticut are left wondering when they’ll receive their next payment after the state shut down its...",
@@ -778,27 +783,6 @@
           "publisher": "NBC CT",
           "title": "Connecticut Department of Labor shuts down unemployment system site due to suspicious activity",
           "url": "https://www.nbcconnecticut.com/news/local/connecticut-department-of-labor-shuts-down-unemployment-system-site-due-to-suspicious-activity/3805798/"
-        }
-      ]
-    },
-    {
-      "id": "ct-5731db1398",
-      "headline": "BODYCAM VIDEO: Tractor-trailer catches fire after crash involving state police cruiser on I-84 in Union",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Union",
-      "county": "Tolland County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-13T12:19:00+00:00",
-      "publishedDisplay": "Dec 13 · 7:19 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnA2ODJFbUNWN2JERUF4eDM5NXBmV2ZYUEY0eDUwMFpLWHlnbVdHVUR0VEdDN0toeGVSelp2Z1JjcHpkVDg2X2VETzBoRkNzMDBBM1J2NVE4UHFDeFhuNVNYbG5NaFhzcDB5SlBSUm56bV9aR0RacFhhbmJVYnZoZjlGMTU1VDFX0gGcAUFVX3lxTFBwdlhRRnA4elk0TllUN0dPZkp5cTZ2WExNQ1VlNTE4R0hjQU5vQkw1ZjRZUHl5YVRRS1JaN200dGdrS29zZmVnSHBXMFd4c1hWVEhSTWJDQ25hQWZKVUsxN0t0VzZXUThyYnJKRTJVQTNSSUd5bnVnV1lEZ240Tlc4aXdTREhUWjRaQk5GR1hVa05qMkN1YVh0ajh1Rw?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "BODYCAM VIDEO: Tractor-trailer catches fire after crash involving state police cruiser on I-84 in Union",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnA2ODJFbUNWN2JERUF4eDM5NXBmV2ZYUEY0eDUwMFpLWHlnbVdHVUR0VEdDN0toeGVSelp2Z1JjcHpkVDg2X2VETzBoRkNzMDBBM1J2NVE4UHFDeFhuNVNYbG5NaFhzcDB5SlBSUm56bV9aR0RacFhhbmJVYnZoZjlGMTU1VDFX0gGcAUFVX3lxTFBwdlhRRnA4elk0TllUN0dPZkp5cTZ2WExNQ1VlNTE4R0hjQU5vQkw1ZjRZUHl5YVRRS1JaN200dGdrS29zZmVnSHBXMFd4c1hWVEhSTWJDQ25hQWZKVUsxN0t0VzZXUThyYnJKRTJVQTNSSUd5bnVnV1lEZ240Tlc4aXdTREhUWjRaQk5GR1hVa05qMkN1YVh0ajh1Rw?oc=5"
         }
       ]
     }
