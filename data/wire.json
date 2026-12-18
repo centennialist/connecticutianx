@@ -1,10 +1,62 @@
 {
-  "updatedAt": "2026-12-18T13:40:21.152791+00:00",
-  "updatedDisplay": "DEC 18 · 8:40 AM EST",
+  "updatedAt": "2026-12-18T14:33:36.060836+00:00",
+  "updatedDisplay": "DEC 18 · 9:33 AM EST",
   "feedsScanned": 7,
-  "storyCount": 30,
+  "storyCount": 36,
   "multiSourceCount": 4,
   "items": [
+    {
+      "id": "ct-35ff52fea8",
+      "headline": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
+      "summary": "Yale New Haven Health’s chief financial officer Arnmin Dontes was charged with operating while under the influence, police said. On Dec. 12, around 8:15 p.m., the North Branford Police Department received a call reporting someone driving erratically and dangerously on Branford Road near the intersection of Twin...",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//LQAJ5ZUKQFAJ5KFI5ZMLBAO7IY.png?auth=08acd49a78134dd28c0226aff46d3f420a86831c269d0e21cc0185c4374d21be&smart=false",
+      "town": "North Branford",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-18T14:09:35+00:00",
+      "publishedDisplay": "Dec 18 · 9:09 AM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/18/yale-new-haven-health-cfo-arrested-dui-charge-north-branford-officials-say/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHEyb0swa19pbDBkaXZfLVRGVjlTbXZIcjFMSERlMVlCSFlTVmxNSHkzMV9jN1FfcTh1ZHVoUUlyZDhLcmplaDBfRnU4NUZwUnZzMThpd0NDYXJQaEE3bVJsRTQ1MnJGcUs0N2xUWkM4aVdSQmZfYi1WNVE1QlZjT0JCQUo4b1l0OW5CNWxkY2x6ZkxvdnBxMjF4U05LZw?oc=5"
+        },
+        {
+          "publisher": "WFSB 3",
+          "title": "Yale New Haven Health CFO arrested on DUI charge in North Branford, officials say",
+          "url": "https://www.wfsb.com/2026/12/18/yale-new-haven-health-cfo-arrested-dui-charge-north-branford-officials-say/"
+        },
+        {
+          "publisher": "NBC CT",
+          "title": "Yale New Haven Health CFO arrested on DUI charge",
+          "url": "https://www.nbcconnecticut.com/news/local/yale-new-haven-health-cfo-arrested-on-dui-charge/3807045/"
+        }
+      ]
+    },
+    {
+      "id": "ct-531bb0c8af",
+      "headline": "Senate Leaders Seek Grace From Bills For Those Missing Unemployment Payments Following Cyberattack",
+      "summary": "Senate Democratic leaders are asking landlords, utility companies, and bill collectors to go easy on Connecticut residents who can’t collect benefits because of an apparent AI cyberattack on more than a dozen states’ unemployment systems.",
+      "imageUrl": "https://i0.wp.com/ctnewsjunkie.com/wp-content/uploads/2026/12/connecticut-senate-leadership-duff-winfield-de-20260414-1200x900-1.jpg?fit=100%2C75&ssl=1",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "ALERT",
+      "publishedAt": "2026-12-18T14:00:00+00:00",
+      "publishedDisplay": "Dec 18 · 9:00 AM EST",
+      "primaryUrl": "https://ctnewsjunkie.com/2026/12/18/senate-leaders-seek-grace-from-bills-for-those-missing-unemployment-payments-following-cyberattack/",
+      "primaryPublisher": "CT News Junkie",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "CT News Junkie",
+          "title": "Senate Leaders Seek Grace From Bills For Those Missing Unemployment Payments Following Cyberattack",
+          "url": "https://ctnewsjunkie.com/2026/12/18/senate-leaders-seek-grace-from-bills-for-those-missing-unemployment-payments-following-cyberattack/"
+        }
+      ]
+    },
     {
       "id": "ct-291dcfcb8e",
       "headline": "Former Quinnipiac University student accused of creating AI gunman image during lockdown due in court",
@@ -27,34 +79,8 @@
       ]
     },
     {
-      "id": "ct-35ff52fea8",
-      "headline": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
-      "summary": "Yale New Haven Health’s chief financial officer Arnmin Dontes was charged with operating while under the influence, police said. On Dec. 12, around 8:15 p.m., the North Branford Police Department received a call reporting someone driving erratically and dangerously on Branford Road near the intersection of Twin...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/11/GettyImages-1202429977.jpg?quality=85&strip=all&fit=6077,4051",
-      "town": "North Branford",
-      "county": "New Haven County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-18T08:34:45+00:00",
-      "publishedDisplay": "Dec 18 · 3:34 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/yale-new-haven-health-cfo-arrested-on-dui-charge/3807045/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 2,
-      "sources": [
-        {
-          "publisher": "CT Insider",
-          "title": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHEyb0swa19pbDBkaXZfLVRGVjlTbXZIcjFMSERlMVlCSFlTVmxNSHkzMV9jN1FfcTh1ZHVoUUlyZDhLcmplaDBfRnU4NUZwUnZzMThpd0NDYXJQaEE3bVJsRTQ1MnJGcUs0N2xUWkM4aVdSQmZfYi1WNVE1QlZjT0JCQUo4b1l0OW5CNWxkY2x6ZkxvdnBxMjF4U05LZw?oc=5"
-        },
-        {
-          "publisher": "NBC CT",
-          "title": "Yale New Haven Health CFO arrested on DUI charge",
-          "url": "https://www.nbcconnecticut.com/news/local/yale-new-haven-health-cfo-arrested-on-dui-charge/3807045/"
-        }
-      ]
-    },
-    {
-      "id": "ct-3d6c543418",
-      "headline": "Seymour therapist told patient he had to have sex with her after ‘bad days’ with ex, warrant says",
+      "id": "ct-782c1b8700",
+      "headline": "Seymour therapist demanded sex with patient when she was having 'bad days,' warrant says",
       "summary": "",
       "imageUrl": "",
       "town": "Seymour",
@@ -68,7 +94,7 @@
       "sources": [
         {
           "publisher": "CT Post",
-          "title": "Seymour therapist told patient he had to have sex with her after ‘bad days’ with ex, warrant says",
+          "title": "Seymour therapist demanded sex with patient when she was having 'bad days,' warrant says",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYWJ0LWtEQUp0V1lVNldpcXBoYVhnNEFtNGVXUkJzcEpGWGVQM01YY3lSd2J5eWpkRk5Mb3FEUkpSQ2VZTllfNEJOSENxZ01td3REVlNJNGhqU2VDdjFuMU5IYl9mMFZJSXpMa1RtR3d1a1lNR0lxblluWUZrNDhaM214czZaU21IQkRCWmZFTXMtSGM5RXo1LUg1TTVjQ0lOTkYwcnp3WnA0UQ?oc=5"
         }
       ]
@@ -121,6 +147,27 @@
       ]
     },
     {
+      "id": "ct-904b98fe41",
+      "headline": "Wallingford woman charged with animal cruelty after 63 cats removed from home",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Wallingford",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-17T21:18:28+00:00",
+      "publishedDisplay": "Dec 17 · 4:18 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNalJuVnRRRmo2VWxTZVlmQVZ5bU9KUEo2R3Vmd1k0Ri0yVURsa1JSckJEWmtUVkRhb2x2SGlDOFZ2UzNUZUZMQUZLdzBBSGRlaDhYQTRHQUlEMnItVS1BeXppejJTN0ZNQXpwT25VeG5YU0Y1Z245U0w3YW0wT3J1TWVLeWVMZWVPTDNOMnJyWlhtMmdpNXZKdzRlNXF2MmFUbTJoNFRGakFOMEg4NXJERFZ1dlQ2U1p0QVJTRWxiQ3V5b2RG0gHKAUFVX3lxTE9rYzYxYndxc29NZDU5dW55OExmcjJyYXdlWkZQRjBDaWdudTVXVjJXdVVhT0xIUVNSaF9RTmFpejJVUEZ0TVhiNFdSaWZ1Y3hMNXJUczJvV3BTVHN3bmlaZUUxTl9YWDR5bnd4Z2lpQVpSbkd0dXd5YnozZFRCaVhLZ0ZYbjd5Y3poTlhRd2VNUTNDSzVaSXczcl80UmRpQ1h2RDhReEZZaWVHVWNEUlpfSmk0V0NPRG1vVzY5cnJEdkxVMDFVSmstNUE?oc=5",
+      "primaryPublisher": "WTNH 8",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "Wallingford woman charged with animal cruelty after 63 cats removed from home",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNalJuVnRRRmo2VWxTZVlmQVZ5bU9KUEo2R3Vmd1k0Ri0yVURsa1JSckJEWmtUVkRhb2x2SGlDOFZ2UzNUZUZMQUZLdzBBSGRlaDhYQTRHQUlEMnItVS1BeXppejJTN0ZNQXpwT25VeG5YU0Y1Z245U0w3YW0wT3J1TWVLeWVMZWVPTDNOMnJyWlhtMmdpNXZKdzRlNXF2MmFUbTJoNFRGakFOMEg4NXJERFZ1dlQ2U1p0QVJTRWxiQ3V5b2RG0gHKAUFVX3lxTE9rYzYxYndxc29NZDU5dW55OExmcjJyYXdlWkZQRjBDaWdudTVXVjJXdVVhT0xIUVNSaF9RTmFpejJVUEZ0TVhiNFdSaWZ1Y3hMNXJUczJvV3BTVHN3bmlaZUUxTl9YWDR5bnd4Z2lpQVpSbkd0dXd5YnozZFRCaVhLZ0ZYbjd5Y3poTlhRd2VNUTNDSzVaSXczcl80UmRpQ1h2RDhReEZZaWVHVWNEUlpfSmk0V0NPRG1vVzY5cnJEdkxVMDFVSmstNUE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-1f984abcff",
       "headline": "Yale New Haven Health chief financial officer charged with OUI",
       "summary": "",
@@ -159,6 +206,27 @@
           "publisher": "NBC CT",
           "title": "Connecticut's first state-owned firefighter gear-cleaning truck aims to reduce cancer risks",
           "url": "https://www.nbcconnecticut.com/news/local/connecticuts-first-state-owned-gear-cleaning-truck-aims-to-reduce-firefighter-cancer-risks/3806858/"
+        }
+      ]
+    },
+    {
+      "id": "ct-69e3fcb3bf",
+      "headline": "Middlebury must reinstate 2 fired officers with back pay after appeals court ruling",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Middlebury",
+      "county": "New Haven County",
+      "category": "COURT",
+      "publishedAt": "2026-12-17T20:32:35+00:00",
+      "publishedDisplay": "Dec 17 · 3:32 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeGY1ZGVQekFFNktiZVdGU0d1Nnk0V1ZzUjZyWF85RW9jblR6ZHZzNGtVUXBUSU8wdHJvUk16QWkzSUt4UWNUNk4yay1BcEpPbXoxRk9nUkdXS0ZvVmU2TjlZNkgxOEpUSmRwN2ZVUWR5MHc2WGprdVdIMV9kd3U4YlgxdVFuNjZYUFZ5a1c3aE9fTUc5VGF3SWJWRENLdm8?oc=5",
+      "primaryPublisher": "CT Insider",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "Middlebury must reinstate 2 fired officers with back pay after appeals court ruling",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeGY1ZGVQekFFNktiZVdGU0d1Nnk0V1ZzUjZyWF85RW9jblR6ZHZzNGtVUXBUSU8wdHJvUk16QWkzSUt4UWNUNk4yay1BcEpPbXoxRk9nUkdXS0ZvVmU2TjlZNkgxOEpUSmRwN2ZVUWR5MHc2WGprdVdIMV9kd3U4YlgxdVFuNjZYUFZ5a1c3aE9fTUc5VGF3SWJWRENLdm8?oc=5"
         }
       ]
     },
@@ -226,8 +294,29 @@
       ]
     },
     {
-      "id": "ct-809a25a977",
-      "headline": "Two Danbury residents charged after crash that killed 21-month-old in Pennsylvania",
+      "id": "ct-1aeaaade5f",
+      "headline": "Person found dead after jumping from Connecticut's Gold Star Bridge, state police say",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "CRIME",
+      "publishedAt": "2026-12-17T17:59:42+00:00",
+      "publishedDisplay": "Dec 17 · 12:59 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTY0S2RQLTU2OUJfZWE5SkRUTjVkYTIxakI3bzJudXNvalVkc3c1WXQwcjJTSkNlQW5Hd3J6a2pqX2txcjFmaEpfV0NmaHVpN2JnVjVIUTdGNjNHYXRyWnAxejl6UHpBeXVGWUIwVTRzSFo3czhsLUh2T0lBalV1ZXVkaFZrUWJrWWYyV2J2dVBwSkNQUzl3dDgzTlR5TUE?oc=5",
+      "primaryPublisher": "New Haven Register",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "New Haven Register",
+          "title": "Person found dead after jumping from Connecticut's Gold Star Bridge, state police say",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTY0S2RQLTU2OUJfZWE5SkRUTjVkYTIxakI3bzJudXNvalVkc3c1WXQwcjJTSkNlQW5Hd3J6a2pqX2txcjFmaEpfV0NmaHVpN2JnVjVIUTdGNjNHYXRyWnAxejl6UHpBeXVGWUIwVTRzSFo3czhsLUh2T0lBalV1ZXVkaFZrUWJrWWYyV2J2dVBwSkNQUzl3dDgzTlR5TUE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-da29470bb2",
+      "headline": "Danbury woman charged with third-degree murder in PA crash that killed toddler",
       "summary": "",
       "imageUrl": "",
       "town": "Danbury",
@@ -235,19 +324,19 @@
       "category": "TRAFFIC",
       "publishedAt": "2026-12-17T13:49:55+00:00",
       "publishedDisplay": "Dec 17 · 8:49 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZVZPYzlBWmZyb1JPSTd0SkJKMlg2MjVqczZicEk3T3AzT09aNDJONXZCS05qU01nVlhIVlh6djBYQWtQcGVtVURsQ05Qc0c4aEJ3OWZuSC1jNzY4MmtoWEZLMjZwZ3VVM2ZldUZ3X3BQLXJkcFNxNnAtaHZoZThQN2dxMHFmRTlfYzdlU2Ffay12NXR2SGFxS19LSHlIdkMxaEJ1MkVza2lHRktnNGlhQ3Z3?oc=5",
-      "primaryPublisher": "WFSB 3",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdWFVa2RkN2dLY29pSWgtb3FOYXo3VGlkNkRNRzUtdFpJb1JjbERUMmZOMWFrVTQ1QVlsNWJhbi1JSkF6X3BUZXYtOVBGV2Z6eDdvQXEtUXJmRFZrSXdMbGZranFLVGlHVDRTNDdicG9DWWtSamRsamFJNW9KWU1VWVZFLWxLYVVmdFhrMWI3ZWtvaUVLTjhHQnA0WTE3QQ?oc=5",
+      "primaryPublisher": "News-Times",
       "sourceCount": 2,
       "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Two Danbury residents charged after crash that killed 21-month-old in Pennsylvania",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZVZPYzlBWmZyb1JPSTd0SkJKMlg2MjVqczZicEk3T3AzT09aNDJONXZCS05qU01nVlhIVlh6djBYQWtQcGVtVURsQ05Qc0c4aEJ3OWZuSC1jNzY4MmtoWEZLMjZwZ3VVM2ZldUZ3X3BQLXJkcFNxNnAtaHZoZThQN2dxMHFmRTlfYzdlU2Ffay12NXR2SGFxS19LSHlIdkMxaEJ1MkVza2lHRktnNGlhQ3Z3?oc=5"
-        },
         {
           "publisher": "News-Times",
           "title": "Danbury woman charged with third-degree murder in PA crash that killed toddler",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdWFVa2RkN2dLY29pSWgtb3FOYXo3VGlkNkRNRzUtdFpJb1JjbERUMmZOMWFrVTQ1QVlsNWJhbi1JSkF6X3BUZXYtOVBGV2Z6eDdvQXEtUXJmRFZrSXdMbGZranFLVGlHVDRTNDdicG9DWWtSamRsamFJNW9KWU1VWVZFLWxLYVVmdFhrMWI3ZWtvaUVLTjhHQnA0WTE3QQ?oc=5"
+        },
+        {
+          "publisher": "WFSB 3",
+          "title": "Two Danbury residents charged after crash that killed 21-month-old in Pennsylvania",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZVZPYzlBWmZyb1JPSTd0SkJKMlg2MjVqczZicEk3T3AzT09aNDJONXZCS05qU01nVlhIVlh6djBYQWtQcGVtVURsQ05Qc0c4aEJ3OWZuSC1jNzY4MmtoWEZLMjZwZ3VVM2ZldUZ3X3BQLXJkcFNxNnAtaHZoZThQN2dxMHFmRTlfYzdlU2Ffay12NXR2SGFxS19LSHlIdkMxaEJ1MkVza2lHRktnNGlhQ3Z3?oc=5"
         }
       ]
     },
@@ -290,6 +379,27 @@
           "publisher": "NBC CT",
           "title": "CT's Child Advocate report recommends youth mental health and shelter reform",
           "url": "https://www.nbcconnecticut.com/news/local/cts-child-advocate-report-recommends-youth-mental-health-and-shelter-reform/3806972/"
+        }
+      ]
+    },
+    {
+      "id": "ct-ae5eba5de6",
+      "headline": "Fairfield crash data points to I-95 exits as fatal crash hot spots",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Fairfield",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-17T09:18:12+00:00",
+      "publishedDisplay": "Dec 17 · 4:18 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3d0UEZBYkRQLXhiZTlmLWdCc1RpRXFWcDRrVG5LZS1ZZHQtcDVpSlB6RVhsX1M5ai1UOUc2SW14Z3laZ000b0RxNWltclotY2g0MFpqN05ROENpRV8xclJRUDJMUnF1RG5rN1pmTGNQa3phUjRYMFljT2RvQWJNdXUwSFRRS0ZQZlBPX2kySDhqSE5ZbXJRSg?oc=5",
+      "primaryPublisher": "CT Insider",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "Fairfield crash data points to I-95 exits as fatal crash hot spots",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3d0UEZBYkRQLXhiZTlmLWdCc1RpRXFWcDRrVG5LZS1ZZHQtcDVpSlB6RVhsX1M5ai1UOUc2SW14Z3laZ000b0RxNWltclotY2g0MFpqN05ROENpRV8xclJRUDJMUnF1RG5rN1pmTGNQa3phUjRYMFljT2RvQWJNdXUwSFRRS0ZQZlBPX2kySDhqSE5ZbXJRSg?oc=5"
         }
       ]
     },
@@ -463,6 +573,27 @@
           "publisher": "NBC CT",
           "title": "Kosta Diamantis' attorney says he plans to return to the US in January",
           "url": "https://www.nbcconnecticut.com/news/local/kosta-diamantis-attorney-says-he-plans-to-return-to-the-us-in-january/3806448/"
+        }
+      ]
+    },
+    {
+      "id": "ct-2188d372e4",
+      "headline": "Fugitive arrested in deadly New Haven Halloween shooting, officials say",
+      "summary": "",
+      "imageUrl": "",
+      "town": "New Haven",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-16T00:50:44+00:00",
+      "publishedDisplay": "Dec 15 · 7:50 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWmlFbGVTS2Z6R09zOVc3NFlUTldjMzh1OHdfWVVoblJLQ0pSdTIySWxoOHBIRUxVWDFtOHJGNkFNMmgtazRqYUUzaGlJeWRXczJhazJkNXl4R3B3VjhQZmJoNm5xdjNvSnBIS1Jkcm5JdWozN1RiRzVCaVp6U0dRRFhMT0N4Y1lzdFJ0WFdSQ09oQjVJUVhwQ1lYbHdYUXZMQVNtM01B?oc=5",
+      "primaryPublisher": "New Haven Register",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "New Haven Register",
+          "title": "Fugitive arrested in deadly New Haven Halloween shooting, officials say",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWmlFbGVTS2Z6R09zOVc3NFlUTldjMzh1OHdfWVVoblJLQ0pSdTIySWxoOHBIRUxVWDFtOHJGNkFNMmgtazRqYUUzaGlJeWRXczJhazJkNXl4R3B3VjhQZmJoNm5xdjNvSnBIS1Jkcm5JdWozN1RiRzVCaVp6U0dRRFhMT0N4Y1lzdFJ0WFdSQ09oQjVJUVhwQ1lYbHdYUXZMQVNtM01B?oc=5"
         }
       ]
     },
