@@ -121,21 +121,156 @@ function showFeedback(el, type, message) {
   el.textContent = message;
 }
 
+function pickNoteVariant(id, options) {
+  let hash = 0;
+  const s = String(id || '');
+  for (let i = 0; i < s.length; i += 1) {
+    hash = (hash * 31 + s.charCodeAt(i)) >>> 0;
+  }
+  return options[hash % options.length];
+}
+
 function buildHistorianNote(item) {
   if (!item) {
-    return 'Over two centuries of stagecoaches, turnpikes, and state troopers since 1788 have yet to teach Connecticut drivers patience on a wet road.';
+    return 'All charges are allegations, and we will keep watching the Superior Court docket as more records become public.';
   }
-  const town = item.town && item.town !== 'Connecticut' ? item.town : 'Hartford';
+  const town = item.town && item.town !== 'Connecticut' ? item.town : 'Connecticut';
+  const loc = town === 'Connecticut' ? 'across Connecticut' : `in ${town}`;
+  const text = `${item.headline || ''} ${item.summary || ''}`.toLowerCase();
+
+  // Solemn, grounded tone for fatal crashes, deaths, memorials, and grieving communities
+  if (
+    /\b(killed|dead|death|died|dies|fatal|homicide|murdered|passed away|passing|line-of-duty|line of duty|sandy hook|remembrance|memorial|found dead|mourn|obituary)\b/.test(
+      text
+    ) &&
+    !/\b(fugitive|extradition|u\.s\. marshals|manhunt|years in prison|sentenced)\b/.test(text)
+  ) {
+    if (/\b(firefighter|officer|trooper|police officer)\b/.test(text)) {
+      return `Tough loss ${loc}. We are keeping the family and department in mind as the community gathers to honor their service.`;
+    }
+    if (/\b(sandy hook|remembrance|memorial)\b/.test(text)) {
+      return `Some dates in Connecticut never fade, and the obligation to remember the victims stays just as heavy years later.`;
+    }
+    if (/\b(child|boy|girl|infant|toddler|\b[1-9]-year-old\b|pedestrian|crosswalk|sidewalk|school bus)\b/.test(text)) {
+      return `Following the rules and getting home safely is supposed to be enough. We will keep watching the docket as investigators release more out of ${town}.`;
+    }
+    return pickNoteVariant(item.id, [
+      `No dry joke here—someone did not make it home ${loc}. We will follow the official report and court docket as more confirmed details come out.`,
+      `A serious loss ${loc}. Everything reported remains under active investigation, and we will update as investigators share verified updates.`
+    ]);
+  }
+
+  // Specific story-beat commentary modeled on The Connecticutian's deadpan voiceover scripts
+  if (/\b(merritt|overpass|low bridge|low stone bridge|king street bridge|hutchinson)\b/.test(text)) {
+    return pickNoteVariant(item.id, [
+      `The Merritt Parkway's low stone bridges have been undefeated for nearly a century, yet somehow another truck still tries its luck in the dark.`,
+      `Putting a commercial truck onto the Merritt Parkway never ends with the bridge taking the loss—it just closes half of Fairfield County.`
+    ]);
+  }
+
+  if (/\b(pursuit|chase|fled|fleeing|sped off|engaging police)\b/.test(text)) {
+    return pickNoteVariant(item.id, [
+      `Flooring it away from State Police doesn't mean you beat the stop—it just means the radio alert gets there ahead of you.`,
+      `Turning a routine stop ${loc} into a pursuit doesn't erase the plate number—it just multiplies the court date.`
+    ]);
+  }
+
+  if (/\b(wrong-way|100 mph|triple-digit|reckless driving|street racing|excessive speed)\b/.test(text)) {
+    return pickNoteVariant(item.id, [
+      `Treating Connecticut highways like a personal drag strip is a reliable way to trade your license for a Superior Court date.`,
+      `Pushing past eighty-five on a state highway crosses straight into reckless territory—State Police are rarely impressed by the excuse.`
+    ]);
+  }
+
+  if (/\b(dui|dwi|oui|intoxicated|operating under the influence|drunk driv)\b/.test(text)) {
+    return pickNoteVariant(item.id, [
+      `No job title, license plate, or excuse buys you a separate lane of traffic after drinking. All charges remain allegations ahead of court.`,
+      `Getting behind the wheel impaired ${loc} turns a twenty-minute ride into a booking sheet and a long explanation.`
+    ]);
+  }
+
+  if (/\b(hit-and-run|evading|leaving the scene|left the scene)\b/.test(text)) {
+    return pickNoteVariant(item.id, [
+      `Leaving the scene doesn't make the case disappear—it just stretches the reckoning out until the warrant catches up.`,
+      `Dashcams, plate readers, and witness tips tend to outlast a head start ${loc}.`
+    ]);
+  }
+
+  if (/\b(fugitive|u\.s\. marshals|extradition|manhunt|captured in|arrested in another state)\b/.test(text)) {
+    return pickNoteVariant(item.id, [
+      `Putting state lines between yourself and a warrant doesn't close the file—it just puts U.S. Marshals on your trail.`,
+      `A head start can turn months into years, yet the docket still waits patiently back in Connecticut.`
+    ]);
+  }
+
+  if (/\b(shooting|shot|gun|firearm|ghost gun|weapons|glock|ammo|ammunition|shots fired)\b/.test(text)) {
+    return pickNoteVariant(item.id, [
+      `Pulling a trigger ${loc} guarantees two things: shell casings on the pavement and investigators reading every camera on the block.`,
+      `A shooting doesn't cool off once the scene tape comes down—task forces and warrants have a long memory in Connecticut.`
+    ]);
+  }
+
+  if (/\b(drug factory|fentanyl|narcotics|heroin|cocaine|controlled substance|paraphernalia|trafficking)\b/.test(text)) {
+    return pickNoteVariant(item.id, [
+      `Moving narcotics ${loc} is a reliable way to invite a knock from detectives and a fast trip to the booking room.`,
+      `What starts as a misused plate or a single tip often ends with detectives bagging everything else in the vehicle.`
+    ]);
+  }
+
+  if (/\b(carjacking|stolen|break-in|break-ins|burglary|robbery|larceny|shoplifting|theft)\b/.test(text)) {
+    return pickNoteVariant(item.id, [
+      `Taking what isn't yours ${loc} usually looks easy right up until the surveillance footage hits the detectives' desk.`,
+      `Public tips and camera rolls have a habit of turning overnight theft sprees into matched warrant packets.`
+    ]);
+  }
+
+  if (/\b(scam|cyberattack|unemployment|fraud|identity theft|phishing|ransomware|money transmitting)\b/.test(text)) {
+    return pickNoteVariant(item.id, [
+      `Urgent messages and frozen portals are exactly when scammers count on people moving too fast to verify the link.`,
+      `Digital paper trails rarely disappear quietly—federal prosecutors tend to read every receipt twice.`
+    ]);
+  }
+
+  if (/\b(animal cruelty|cats|dogs|neglect|animal control)\b/.test(text)) {
+    return `Hoarding animals past the point of care isn't a rescue operation—it's a welfare check waiting on a warrant ${loc}.`;
+  }
+
+  if (/\b(school|campus|lockdown|student|quinnipiac|teacher|counselor)\b/.test(text)) {
+    return pickNoteVariant(item.id, [
+      `Anything disrupting a school or campus ${loc} draws an immediate response—and investigators rarely treat fake threats lightly.`,
+      `When a school employee or campus incident lands on the blotter, the district explanation gets very short very fast.`
+    ]);
+  }
+
+  if (/\b(fire|firefighters|extricate|rescue|hazmat|structure fire|greenhouse|brush fire)\b/.test(text)) {
+    return pickNoteVariant(item.id, [
+      `Local crews ${loc} spend half their week pulling people out of situations that looked routine five minutes earlier.`,
+      `We will keep tracking the fire marshal's report as crews wrap up on scene ${loc}.`
+    ]);
+  }
+
+  if (item.category === 'COURT' || /\b(sentenced|arraigned|verdict|trial|lawsuit|pleads guilty|court|judge|bond|indicted)\b/.test(text)) {
+    return pickNoteVariant(item.id, [
+      `The headlines fade after the arrest, yet the real record gets written months later in Superior Court.`,
+      `All charges remain allegations while the docket plays out—we will keep watching what changes at the next court date.`
+    ]);
+  }
+
   if (item.category === 'TRAFFIC') {
-    return `In 1788, overturning a freight wagon on the post road near ${town} held up the mail until Tuesday. Horsepower changed; driver patience has not.`;
+    return pickNoteVariant(item.id, [
+      `One bad merge or distracted second ${loc} is all it takes to turn half the county into a parking lot.`,
+      `Leave an extra ten minutes and put the phone down—Connecticut roads rarely give second chances.`
+    ]);
   }
+
   if (item.category === 'ALERT') {
-    return `Town watchmen in ${town} once answered an alarm with leather buckets and hand bells. The sirens are louder now, yet the margin remains thin.`;
+    return `Worth keeping on your radar ${loc} today—stick to verified official alerts while crews work through it.`;
   }
-  if (item.category === 'COURT') {
-    return `Since Connecticut joined the Union in 1788, clever schemes in ${town} still end in the exact same Superior Court ink.`;
-  }
-  return `Between 1788 and tonight, the charges logged in ${town} prove human impulse evolves far slower than the statutes written to curb it.`;
+
+  return pickNoteVariant(item.id, [
+    `All charges are allegations, and we will keep watching the court docket as more details from ${loc} become public.`,
+    `The short version of the blotter ${loc}: bad decisions tend to age poorly once police write up the warrant.`
+  ]);
 }
 
 async function fetchWithTimeout(url, timeoutMs = 4500) {

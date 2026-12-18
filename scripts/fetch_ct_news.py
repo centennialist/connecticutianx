@@ -69,6 +69,11 @@ CT_FEEDS: list[dict[str, str]] = [
         "default_category": "CRIME",
     },
     {
+        "name": "News 12 Connecticut",
+        "url": "https://news.google.com/rss/search?q=site:connecticut.news12.com+(police+OR+arrest+OR+charged+OR+crash+OR+court+OR+fire+OR+sentenced+OR+highway+OR+scam+OR+shooting)+when:4d&hl=en-US&gl=US&ceid=US:en",
+        "default_category": "CRIME",
+    },
+    {
         "name": "CT News Junkie",
         "url": "https://ctnewsjunkie.com/feed/",
         "default_category": "ALERT",
@@ -463,7 +468,7 @@ NYC_HEADLINE_BLOCK_RE = re.compile(
 )
 
 OUT_OF_STATE_SIGNALS_RE = re.compile(
-    r"\b(?:new york city|nyc|nypd|fdny|mayor adams|manhattan|bronx|queens|staten island|long island|"
+    r"\b(?:new york city|nyc|nypd|fdny|con edison|coned|mayor adams|manhattan|bronx|queens|staten island|long island|"
     r"westchester|rockland county|putnam county,?\s*n\.?y\.?|new jersey|boston|providence|worcester|"
     r"springfield,?\s*mass|brown university|rhode island|massachusetts|texas|houston|pearland|nevada|"
     r"henderson|florida|california|milwaukee|haiti|russian court|james comey|trump administration)\b",
