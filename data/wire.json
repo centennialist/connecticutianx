@@ -1,10 +1,83 @@
 {
-  "updatedAt": "2026-12-18T16:23:39.532078+00:00",
-  "updatedDisplay": "DEC 18 · 11:23 AM EST",
+  "updatedAt": "2026-12-18T17:22:16.461053+00:00",
+  "updatedDisplay": "DEC 18 · 12:22 PM EST",
   "feedsScanned": 7,
-  "storyCount": 36,
-  "multiSourceCount": 4,
+  "storyCount": 35,
+  "multiSourceCount": 7,
   "items": [
+    {
+      "id": "ct-fab81f1705",
+      "headline": "Former Quinnipiac University student accused of creating AI images appears in court",
+      "summary": "A former Quinnipiac student charged with creating a fake photo of a gunman on campus during a school-wide lockdown last month appeared before a judge Friday.",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//OK3SWBID7BADVCAEQDOJGKQEXE.jpg?auth=43d73f8c0e739b7ffbaddf4a3ec2f748fba4986a2394e15c0028d97543a4ddc2&smart=false",
+      "town": "Quinnipiac",
+      "county": "New Haven County",
+      "category": "COURT",
+      "publishedAt": "2026-12-18T17:14:19+00:00",
+      "publishedDisplay": "Dec 18 · 12:14 PM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "Former Quinnipiac University student accused of creating AI images appears in court",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSFphNGg4TFZtaV9YcXp5U0FWay1odW8tSk5jSkVGTGY4QlBNTVJIQ1Q2eUU5Q000ZUY4Q0RPZ2dVUXpWWmpLOXJYR1ZlR1B0c1ROcmRkalRhWVFCV1h3SjNJd3BBempiUTQ4cGp4R1RqdVlLYWpZQXFNS0lwb2pNS05VUlBUOGRLWTE1SEFZOEJxSmpKMi05aUYzODdsamkyRUhJTWZhX010aW1BeVN4R1BsZUJNQ2F0OGZndVJSbUUxVDE1ZXd2VEVhUTZMdkxpQTNzRW9nWl9FNW13TVHSAeMBQVVfeXFMT0VYWVRQZlJnWHBVajgwb3NhU18xbE1KMk02WVBHODYwVnhkYmFaWEtqUVNVVG16V2R5RnF0dXlvUDdVYVNrM2lIRm5oZjdNZTdjbGdTMEZxZHFvUDBtTURfVzRYNUN1TmthX243eC1nUDRwVWlwa084YXF0bTlCWWZXN1gxd1psVlpGNllrTUpTeTA1eXJTMGVNUU9waEFmUWFHSV9pbnhQNnlFaEItVW1abFpsY1FjSGdha0lmOEhWVHZkMnQ2alpmUGxnbkNwUVdBT09ucUdMOG05dUdEcGE4azQ?oc=5"
+        },
+        {
+          "publisher": "WFSB 3",
+          "title": "Former Quinnipiac student appears in court over fake gunman photo during campus lockdown",
+          "url": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/"
+        }
+      ]
+    },
+    {
+      "id": "ct-7a6a16216a",
+      "headline": "3 charged in connection with fatal October shooting of 18-year-old in New London",
+      "summary": "New London police have arrested three people in connection with a fatal shooting in October. The shooting happened on Oct. 14 on Garfield Avenue. When first responders got to the scene, they found 18-year-old Richard Rowell, Jr., shot inside a vehicle. He was taken to Lawrence + Memorial Hospital for treatment but...",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//Y4DZMLDHCNC3FEDHRZY3KC2WDA.png?auth=8bc37d3722f43b42d4323e507ffc99ee7d50db4e0ae2184f54649008e6a37a47&smart=false",
+      "town": "New London",
+      "county": "New London County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-18T16:34:52+00:00",
+      "publishedDisplay": "Dec 18 · 11:34 AM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/18/3-charged-connection-with-fatal-october-shooting-18-year-old-new-london/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "3 charged in connection with fatal October shooting of 18-year-old in New London",
+          "url": "https://www.wfsb.com/2026/12/18/3-charged-connection-with-fatal-october-shooting-18-year-old-new-london/"
+        },
+        {
+          "publisher": "NBC CT",
+          "title": "3 charged in connection with fatal New London shooting: Police",
+          "url": "https://www.nbcconnecticut.com/news/local/3-charged-in-connection-with-fatal-new-london-shooting-police/3807068/"
+        }
+      ]
+    },
+    {
+      "id": "ct-de42681925",
+      "headline": "Woman arrested in September death of 5-year-old boy on Foxon Road in East Haven",
+      "summary": "EAST HAVEN, Conn. (WTNH) — East Haven police arrested a woman this week for allegedly striking and killing a 5-year-old boy with her car on Foxon Road in September. East Haven police said 39-year-old Rosalba Nunez De Castillo turned herself in and was charged with misconduct with a motor vehicle and failure to obey...",
+      "imageUrl": "https://www.wtnh.com/wp-content/uploads/sites/100/2026/09/b8fcd77e-5da2-4a17-9272-33b38807ccff.jpg?w=900",
+      "town": "East Haven",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-18T17:18:32+00:00",
+      "publishedDisplay": "Dec 18 · 12:18 PM EST",
+      "primaryUrl": "https://www.wtnh.com/news/connecticut/new-haven/woman-arrested-in-september-death-of-5-year-old-boy-on-foxon-road-in-east-haven/",
+      "primaryPublisher": "WTNH 8",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "Woman arrested in September death of 5-year-old boy on Foxon Road in East Haven",
+          "url": "https://www.wtnh.com/news/connecticut/new-haven/woman-arrested-in-september-death-of-5-year-old-boy-on-foxon-road-in-east-haven/"
+        }
+      ]
+    },
     {
       "id": "ct-35ff52fea8",
       "headline": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
@@ -33,6 +106,27 @@
           "publisher": "WFSB 3",
           "title": "Yale New Haven Health CFO arrested on OUI charge in North Branford, officials say",
           "url": "https://www.wfsb.com/2026/12/18/yale-new-haven-health-cfo-arrested-dui-charge-north-branford-officials-say/"
+        }
+      ]
+    },
+    {
+      "id": "ct-220c5754d0",
+      "headline": "Connecticut flags directed to half staff on Monday for fallen firefighter",
+      "summary": "Connecticut’s governor directed flags to half staff on Monday in honor of a fallen firefighter in East Lyme.",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//X4SLL3NAWJHEDPSG3TSERXUQ5Q.webp?auth=09ae9482129efa929112ac49fa872e7bf8fd996abe63c68162191ca90a7347c5&smart=false",
+      "town": "East Lyme",
+      "county": "New London County",
+      "category": "ALERT",
+      "publishedAt": "2026-12-18T16:54:59+00:00",
+      "publishedDisplay": "Dec 18 · 11:54 AM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/18/connecticut-flags-directed-half-staff-monday-fallen-firefighter/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Connecticut flags directed to half staff on Monday for fallen firefighter",
+          "url": "https://www.wfsb.com/2026/12/18/connecticut-flags-directed-half-staff-monday-fallen-firefighter/"
         }
       ]
     },
@@ -121,23 +215,23 @@
       ]
     },
     {
-      "id": "ct-291dcfcb8e",
-      "headline": "Former Quinnipiac University student accused of creating AI gunman image during lockdown due in court",
-      "summary": "A Southington man is scheduled to appear in court Friday on charges connected to a swatting call at Quinnipiac University.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//OK3SWBID7BADVCAEQDOJGKQEXE.jpg?auth=43d73f8c0e739b7ffbaddf4a3ec2f748fba4986a2394e15c0028d97543a4ddc2&smart=false",
-      "town": "Quinnipiac",
+      "id": "ct-2261750198",
+      "headline": "East Haven makes arrest in crash that killed 5-year-old",
+      "summary": "An East Haven woman has been charged in connection with a crash that killed a 5-year-old back in September, police said. On Sep. 17, East Haven police were called to the area of Foxon Road and Bennett Road around 3:20 p.m. for a report of a crash involving a pedestrian. When first responders arrived, they found the...",
+      "imageUrl": "https://media.nbcconnecticut.com/2026/09/IMG_0148.jpg?quality=85&strip=all&fit=4032,3024",
+      "town": "East Haven",
       "county": "New Haven County",
-      "category": "COURT",
-      "publishedAt": "2026-12-18T11:55:35+00:00",
-      "publishedDisplay": "Dec 18 · 6:55 AM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/",
-      "primaryPublisher": "WFSB 3",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-18T12:10:08+00:00",
+      "publishedDisplay": "Dec 18 · 7:10 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/east-haven-makes-arrest-in-crash-that-killed-5-year-old/3807121/",
+      "primaryPublisher": "NBC CT",
       "sourceCount": 1,
       "sources": [
         {
-          "publisher": "WFSB 3",
-          "title": "Former Quinnipiac University student accused of creating AI gunman image during lockdown due in court",
-          "url": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/"
+          "publisher": "NBC CT",
+          "title": "East Haven makes arrest in crash that killed 5-year-old",
+          "url": "https://www.nbcconnecticut.com/news/local/east-haven-makes-arrest-in-crash-that-killed-5-year-old/3807121/"
         }
       ]
     },
@@ -163,27 +257,6 @@
       ]
     },
     {
-      "id": "ct-5107466adf",
-      "headline": "3 charged in connection with fatal New London shooting: Police",
-      "summary": "New London police have arrested three people in connection with a fatal shooting in October. The shooting happened on Oct. 14 on Garfield Avenue. When first responders got to the scene, they found 18-year-old Richard Rowell, Jr., shot inside a vehicle. He was taken to Lawrence + Memorial Hospital for treatment but...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/10/Screenshot-2026-10-14-at-6.19.21-PM.png?fit=2066,1237&quality=85&strip=all",
-      "town": "New London",
-      "county": "New London County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-18T10:53:27+00:00",
-      "publishedDisplay": "Dec 18 · 5:53 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/3-charged-in-connection-with-fatal-new-london-shooting-police/3807068/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "3 charged in connection with fatal New London shooting: Police",
-          "url": "https://www.nbcconnecticut.com/news/local/3-charged-in-connection-with-fatal-new-london-shooting-police/3807068/"
-        }
-      ]
-    },
-    {
       "id": "ct-782c1b8700",
       "headline": "Seymour therapist demanded sex with patient when she was having 'bad days,' warrant says",
       "summary": "",
@@ -201,27 +274,6 @@
           "publisher": "CT Post",
           "title": "Seymour therapist demanded sex with patient when she was having 'bad days,' warrant says",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYWJ0LWtEQUp0V1lVNldpcXBoYVhnNEFtNGVXUkJzcEpGWGVQM01YY3lSd2J5eWpkRk5Mb3FEUkpSQ2VZTllfNEJOSENxZ01td3REVlNJNGhqU2VDdjFuMU5IYl9mMFZJSXpMa1RtR3d1a1lNR0lxblluWUZrNDhaM214czZaU21IQkRCWmZFTXMtSGM5RXo1LUg1TTVjQ0lOTkYwcnp3WnA0UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-08066dff4c",
-      "headline": "Motorcyclist seriously hurt in crash with vehicle on Talcottville Road in Vernon",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Vernon",
-      "county": "Tolland County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-18T01:17:00+00:00",
-      "publishedDisplay": "Dec 17 · 8:17 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcmQ0YWpja0h3cUNvaFBGWjViTTVIVkdOQVptSTNoeUwwajNEckNITkZpLVVWTU9UaG01ZGVYN2I5TVhNQm9IVkJUS2o1U0dwbG9yWVhndmo1bHVtb0ZuMzRSR28zZFVQY1lZakJzMTNZTVBwc3E3ek9UY0VEdFBrQzVlY0gxdnkwWDBJTjlGWUFNci1pQ2NLNmp0YWpFeEprb3V3WWVldw?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Motorcyclist seriously hurt in crash with vehicle on Talcottville Road in Vernon",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcmQ0YWpja0h3cUNvaFBGWjViTTVIVkdOQVptSTNoeUwwajNEckNITkZpLVVWTU9UaG01ZGVYN2I5TVhNQm9IVkJUS2o1U0dwbG9yWVhndmo1bHVtb0ZuMzRSR28zZFVQY1lZakJzMTNZTVBwc3E3ek9UY0VEdFBrQzVlY0gxdnkwWDBJTjlGWUFNci1pQ2NLNmp0YWpFeEprb3V3WWVldw?oc=5"
         }
       ]
     },
@@ -315,27 +367,6 @@
       ]
     },
     {
-      "id": "ct-f99885707a",
-      "headline": "FBI offering increased reward for information on Hartford girl missing since 1997",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Hartford",
-      "county": "Hartford County",
-      "category": "ALERT",
-      "publishedAt": "2026-12-17T20:58:25+00:00",
-      "publishedDisplay": "Dec 17 · 3:58 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSXlOcVgxZFk1bUR3aEhBWlRJc1ppQ3RnNklzRTVSYUZOclhpSGRxUTVKQmtQbTFMN19Jc2ZKMVJUT2xLTXNHOXowOHItUFM4MGFXUFFaSXRyTDJwWGpwS29lNTlSTkNnT0tKUkZZLWg3ZVNmelI2VURKNlEyaTJIcktRaFE5ZUtoeUQ0a1pvUjhkenpHY09sWlFnZUhfV0RNbFZGYU5fUms2a0JqSUhlUi1GMzV5clhzTW9zaTBlUmxFN1RoYi1nSdIBzgFBVV95cUxNYk1NOElCVkhyRVZfaEhLUkY1cUp3R0x6dFZXM09JOXBiVng1VG8yQnkteWRCQkQxSm9sdlVIdi04cU5lWnRTSUdhT1U5NWl4UkxDSDlCVkhyUmY4MkNpMUgzT2JXWlE2Ul9PaExjY3FhQTJZem9OelV1TXZ3YUkxcXUxUndGQWtSX1VkNERFdzdnaW1sQ3E0NjF3OGFVOUs0X01Ud3I5YkFyX20tc3UybmItT1lQTS15S3MyaThFNmpySjNHSmxkcmE0bC1tQQ?oc=5",
-      "primaryPublisher": "WTNH 8",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WTNH 8",
-          "title": "FBI offering increased reward for information on Hartford girl missing since 1997",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSXlOcVgxZFk1bUR3aEhBWlRJc1ppQ3RnNklzRTVSYUZOclhpSGRxUTVKQmtQbTFMN19Jc2ZKMVJUT2xLTXNHOXowOHItUFM4MGFXUFFaSXRyTDJwWGpwS29lNTlSTkNnT0tKUkZZLWg3ZVNmelI2VURKNlEyaTJIcktRaFE5ZUtoeUQ0a1pvUjhkenpHY09sWlFnZUhfV0RNbFZGYU5fUms2a0JqSUhlUi1GMzV5clhzTW9zaTBlUmxFN1RoYi1nSdIBzgFBVV95cUxNYk1NOElCVkhyRVZfaEhLUkY1cUp3R0x6dFZXM09JOXBiVng1VG8yQnkteWRCQkQxSm9sdlVIdi04cU5lWnRTSUdhT1U5NWl4UkxDSDlCVkhyUmY4MkNpMUgzT2JXWlE2Ul9PaExjY3FhQTJZem9OelV1TXZ3YUkxcXUxUndGQWtSX1VkNERFdzdnaW1sQ3E0NjF3OGFVOUs0X01Ud3I5YkFyX20tc3UybmItT1lQTS15S3MyaThFNmpySjNHSmxkcmE0bC1tQQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-6c72f75527",
       "headline": "Man suffers head injury after pedestrian crash in Middletown",
       "summary": "MIDDLETOWN, Conn. (WTNH) — A man suffered a serious head injury after a crash involving a pedestrian in the area of Randolph Road and Farm Hill Road, according to police. Police said they were investigating a \"serious\" crash near Randolph Road and Farm Hill Road around 12:17 p.m. Arriving officers found a man in...",
@@ -374,27 +405,6 @@
           "publisher": "WFSB 3",
           "title": "Randolph Road reopens in Middletown after serious crash",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMl8wZTIyMm1mSDI3VXI1SkptbDBsejNwSEtnT3FBV3Joc1dKX3gzbnpOb1VfN2tlZnBkM2NMaXIzTGxlLTdMcThLT3J0VXVaVVYtazNBeHV0dnJDRU1ab0xENEE0S2N0MkItaUZuMHRWb25nOVd0ejVDak9oUENVUDQxQnF1Y3VLTDhyMw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-1b2f721f4d",
-      "headline": "Traffic on I-95N in Groton returns to normal following emergency response",
-      "summary": "GROTON, Conn. (WTNH) — Traffic has returned to normal on I-95 North in Groton after an emergency response situation caused delays Thursday morning. Crews responded to the area of the Gold Star Memorial Bridge at around 6:43 a.m. New London police, Groton police, the U.S. Coast Guard, EMS, local fire departments and...",
-      "imageUrl": "https://www.wtnh.com/wp-content/uploads/sites/100/2021/10/thumbnail_traffic1.png?w=900",
-      "town": "Groton",
-      "county": "New London County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-17T18:33:21+00:00",
-      "publishedDisplay": "Dec 17 · 1:33 PM EST",
-      "primaryUrl": "https://www.wtnh.com/news/connecticut/new-london/traffic-on-i-95n-in-groton-returns-to-normal-following-emergency-response/",
-      "primaryPublisher": "WTNH 8",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WTNH 8",
-          "title": "Traffic on I-95N in Groton returns to normal following emergency response",
-          "url": "https://www.wtnh.com/news/connecticut/new-london/traffic-on-i-95n-in-groton-returns-to-normal-following-emergency-response/"
         }
       ]
     },
@@ -577,6 +587,32 @@
       ]
     },
     {
+      "id": "ct-152946e22d",
+      "headline": "Route 272 in Torrington closed in both directions after overnight crash",
+      "summary": "Both sides of Route 272 in Torrington remain closed after a crash overnight. The crash was first reported by CTRoads around 11:20 p.m. on Tuesday. As of Wednesday morning, Route 272 still remains closed in both directions between Stillwater Pond Road and Hodges Hill Road. There is no estimate for the duration of...",
+      "imageUrl": "https://media.nbcconnecticut.com/2019/09/POLICE-LIGHTS-Connecticut.jpg?quality=85&strip=all&fit=1200,675",
+      "town": "Torrington",
+      "county": "Litchfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-16T09:11:00+00:00",
+      "publishedDisplay": "Dec 16 · 4:11 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Route 272 in Torrington closed in both directions after overnight crash",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeXEwcGlrRWJSNnJLMEdUR09JUXJqVmJaWlVMejdqTTJWUU82THFZMVJ3TzB4NFlCUHdUbXBMWG03THltdW80VnAtMU42YnN3bl9Wd0NQNHpYb2xhRkRVdFNoWUw3ZjRIZ3NWQ1E0TUViMF9Nby1ZNEREM243ZTgyNkFjODkyXzlpaUZ6cE44S1hXQdIBpgFBVV95cUxOaUF5REZUVGVNb2tYZHV5WTd6bmxOc2UzVGVPdFc3UjF0aGNSLWt5cVNtWXhxUHV0SE85cWF5aFRic3lpelNYZ3FKU3pFQVdzaUh6ZktKM1lSdnJtdXQ1cnpfSl9ma1pMNWV3b1B6TGtzRXd0RzIwWVdpVFJUbUVyYU9GaFptRzF0Zm5feTI0NnlvTHRxRmU4OXozbXJwYXYxMUJyOWFB?oc=5"
+        },
+        {
+          "publisher": "NBC CT",
+          "title": "Crash closes Route 272 in both directions in Torrington",
+          "url": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/"
+        }
+      ]
+    },
+    {
       "id": "ct-b397f9f553",
       "headline": "Former East Windsor teacher accused of AI-generated sexually explicit images of minors remains on $1M bond",
       "summary": "Former East Windsor High teacher Christopher Gold Thomas faces a possession of child sex abuse materials charge, where police say he took publicly available images of children and used AI to make them sexually explicit. He now remains on a $1 million bond after a hearing Thursday. It’s the next step in a unique...",
@@ -594,27 +630,6 @@
           "publisher": "NBC CT",
           "title": "Former East Windsor teacher accused of AI-generated sexually explicit images of minors remains on $1M bond",
           "url": "https://www.nbcconnecticut.com/news/local/former-teacher-accused-of-ai-generated-sexually-explicit-images-of-minors-remains-on-1-million-bond/3806511/"
-        }
-      ]
-    },
-    {
-      "id": "ct-c01da11152",
-      "headline": "Crash closes Route 272 in both directions in Torrington",
-      "summary": "Both sides of Route 272 in Torrington remain closed after a crash overnight. The crash was first reported by CTRoads around 11:20 p.m. on Tuesday. As of Wednesday morning, Route 272 still remains closed in both directions between Stillwater Pond Road and Hodges Hill Road. There is no estimate for the duration of...",
-      "imageUrl": "https://media.nbcconnecticut.com/2019/09/POLICE-LIGHTS-Connecticut.jpg?quality=85&strip=all&fit=1200,675",
-      "town": "Torrington",
-      "county": "Litchfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-16T05:41:24+00:00",
-      "publishedDisplay": "Dec 16 · 12:41 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Crash closes Route 272 in both directions in Torrington",
-          "url": "https://www.nbcconnecticut.com/news/local/crash-closes-route-272-in-both-directions-in-torrington/3806267/"
         }
       ]
     },
@@ -640,23 +655,23 @@
       ]
     },
     {
-      "id": "ct-c3b579bbbc",
-      "headline": "Multi-vehicle crash shuts down Route 15 North in New Haven",
+      "id": "ct-c8b1d0234c",
+      "headline": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
       "summary": "",
       "imageUrl": "",
-      "town": "New Haven",
-      "county": "New Haven County",
+      "town": "Newtown",
+      "county": "Fairfield County",
       "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T14:03:48+00:00",
-      "publishedDisplay": "Dec 15 · 9:03 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG1sZE9UMjhmeTBlck5hYTNYbWpvbWI4Y21lNHc1UUlaUGk0ZkFIdnZaYkRHWTZnazFXSmxLNl9IbUI2TkI1b0lxakIwUWZ4Qmc0TDJua29tMEVfVjZYZTFpUWg0dXNHdEpmRGVReEtwRlh3SHZBUi1xZHFtWi1tdzRKaHRoUm1VVXUyanlvNmNuaWpWRUE3cDZxeG91bjhoMVBTSE8wdEJDeXfSAbABQVVfeXFMTkxMZ3J4V2ljWG9PZmpKOVhoTDBERnEzbXhSOW1YOGxzVDZMdFlSa3J2ZlNYR1M5d1doa3hjRjRDUzBBMi1raE5fR2o1RUx0eG5EdjBCZURTVTdfR19Dejc4dWZhaDZkUGNQWWtEdHdpZVEwVWRIbkRzRXp5dUVsUjFvUDFubnBNUk96TEdyQlA4T1RUTV8xa1U2RHk2OTFFNmMtNkpDZ3hXdTNuMmtZS00?oc=5",
-      "primaryPublisher": "WTNH 8",
+      "publishedAt": "2026-12-15T20:33:00+00:00",
+      "publishedDisplay": "Dec 15 · 3:33 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dxRTR6VkUxZ2NWa2dGWlZHbE03N0tNd2tfQnljRXRvNUFmRlNFcTZacEN4bkwtZFVyT3dmaW1IX2VfaG1fWEhhQmtOMTRQaFVPeHg3UlNKWFE0aE5sM2VQSU1VNTNwZDRxUVZ4Y3d2MHlzVlgwTHBoLVMzN25KMVFUakJTOHItZ3REdEVxemNKLVVadFFn0gGrAUFVX3lxTE5BQXhwOE5CWlNpZTFFcXd5b2tOMTgzckFVM0RYNmJJZk9jV1hzMmF0REdadVRlb1dXa2FwMWNhTjJxMW5CV0hXbEs0UVM0MVVHMkFwUVMydjJtUHMzanJ3OUQ5MFUwMmlLdXlQejNIeXNnQkM4Y2lWejdqYU5uclc1R3A1WXJ2eTJob0VGX2VJZWJpWm41bWkzRUZ5U1hudEpyT2Q0R08xOEl1UQ?oc=5",
+      "primaryPublisher": "WFSB 3",
       "sourceCount": 1,
       "sources": [
         {
-          "publisher": "WTNH 8",
-          "title": "Multi-vehicle crash shuts down Route 15 North in New Haven",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG1sZE9UMjhmeTBlck5hYTNYbWpvbWI4Y21lNHc1UUlaUGk0ZkFIdnZaYkRHWTZnazFXSmxLNl9IbUI2TkI1b0lxakIwUWZ4Qmc0TDJua29tMEVfVjZYZTFpUWg0dXNHdEpmRGVReEtwRlh3SHZBUi1xZHFtWi1tdzRKaHRoUm1VVXUyanlvNmNuaWpWRUE3cDZxeG91bjhoMVBTSE8wdEJDeXfSAbABQVVfeXFMTkxMZ3J4V2ljWG9PZmpKOVhoTDBERnEzbXhSOW1YOGxzVDZMdFlSa3J2ZlNYR1M5d1doa3hjRjRDUzBBMi1raE5fR2o1RUx0eG5EdjBCZURTVTdfR19Dejc4dWZhaDZkUGNQWWtEdHdpZVEwVWRIbkRzRXp5dUVsUjFvUDFubnBNUk96TEdyQlA4T1RUTV8xa1U2RHk2OTFFNmMtNkpDZ3hXdTNuMmtZS00?oc=5"
+          "publisher": "WFSB 3",
+          "title": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dxRTR6VkUxZ2NWa2dGWlZHbE03N0tNd2tfQnljRXRvNUFmRlNFcTZacEN4bkwtZFVyT3dmaW1IX2VfaG1fWEhhQmtOMTRQaFVPeHg3UlNKWFE0aE5sM2VQSU1VNTNwZDRxUVZ4Y3d2MHlzVlgwTHBoLVMzN25KMVFUakJTOHItZ3REdEVxemNKLVVadFFn0gGrAUFVX3lxTE5BQXhwOE5CWlNpZTFFcXd5b2tOMTgzckFVM0RYNmJJZk9jV1hzMmF0REdadVRlb1dXa2FwMWNhTjJxMW5CV0hXbEs0UVM0MVVHMkFwUVMydjJtUHMzanJ3OUQ5MFUwMmlLdXlQejNIeXNnQkM4Y2lWejdqYU5uclc1R3A1WXJ2eTJob0VGX2VJZWJpWm41bWkzRUZ5U1hudEpyT2Q0R08xOEl1UQ?oc=5"
         }
       ]
     },
@@ -699,27 +714,6 @@
           "publisher": "NBC CT",
           "title": "Shelton man dead after Route 8 crash in Trumbull: State Police",
           "url": "https://www.nbcconnecticut.com/news/local/shelton-man-dead-after-route-8-crash-in-trumbull-state-police/3806187/"
-        }
-      ]
-    },
-    {
-      "id": "ct-26f9293843",
-      "headline": "Connecticut unemployment outage: How to avoid scams and protect your credit",
-      "summary": "Connecticut’s unemployment system remains offline as a potential cyberattack is investigated, prompting warnings about scams targeting people waiting for services to return. The state’s Department of Labor said it will not call people to ask for personal information. It also said text messages claiming an...",
-      "imageUrl": "https://media.nbcconnecticut.com/2024/03/Scams.jpg?quality=85&strip=all&fit=3983,2240",
-      "town": "Connecticut",
-      "county": "Statewide",
-      "category": "ALERT",
-      "publishedAt": "2026-12-15T02:53:00+00:00",
-      "publishedDisplay": "Dec 14 · 9:53 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/connecticut-unemployment-outage-how-to-avoid-scams-and-protect-your-credit/3806062/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Connecticut unemployment outage: How to avoid scams and protect your credit",
-          "url": "https://www.nbcconnecticut.com/news/local/connecticut-unemployment-outage-how-to-avoid-scams-and-protect-your-credit/3806062/"
         }
       ]
     },
