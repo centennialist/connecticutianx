@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T15:27:23.404571+00:00",
-  "updatedDisplay": "DEC 18 · 10:27 AM EST",
+  "updatedAt": "2026-12-18T16:23:39.532078+00:00",
+  "updatedDisplay": "DEC 18 · 11:23 AM EST",
   "feedsScanned": 7,
-  "storyCount": 33,
+  "storyCount": 36,
   "multiSourceCount": 4,
   "items": [
     {
@@ -33,6 +33,27 @@
           "publisher": "WFSB 3",
           "title": "Yale New Haven Health CFO arrested on OUI charge in North Branford, officials say",
           "url": "https://www.wfsb.com/2026/12/18/yale-new-haven-health-cfo-arrested-dui-charge-north-branford-officials-say/"
+        }
+      ]
+    },
+    {
+      "id": "ct-aa1278d935",
+      "headline": "One person dies following overnight fire at Westport home",
+      "summary": "An overnight fire in Westport claimed the life of one person on Friday.",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//VJUUCHRBK5H67EEGSDHTC7GOB4.webp?auth=427648239343254d1445fa29a2bc7e122034316b03beb2da19741ac975a2dc5d&smart=false",
+      "town": "Westport",
+      "county": "Fairfield County",
+      "category": "ALERT",
+      "publishedAt": "2026-12-18T15:54:41+00:00",
+      "publishedDisplay": "Dec 18 · 10:54 AM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/18/one-person-dies-after-overnight-fire-breaks-out-westport-home/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "One person dies following overnight fire at Westport home",
+          "url": "https://www.wfsb.com/2026/12/18/one-person-dies-after-overnight-fire-breaks-out-westport-home/"
         }
       ]
     },
@@ -79,6 +100,27 @@
       ]
     },
     {
+      "id": "ct-3387ebb980",
+      "headline": "VIDEO: Tractor-trailer carrying oranges catches fire on Merritt Parkway near New York state line",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Merritt Parkway",
+      "county": "Statewide / Highway",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-18T12:14:51+00:00",
+      "publishedDisplay": "Dec 18 · 7:14 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSXdNbDV4RU5nczJ5RG93dWk4Sm9GVW9SRzlwN3djUFJVV2djNGFTamhiUWVvY0wtN1E0TmRMcXFIbEg0T3hYMEtwRGpTNWNjWEJhMDBfeGdZTUlnTFhYUTF5SG5nc2hBR3hJbW5Ma2R3YnhRWVVraGlMbHZRS1I4OHJwcDBOUy0tSE5qaTZVamlwT2NxTGhYX09GQUdaWkR2TGRXZkduNlBHOGRxQ0dWV1dfYWtVTmlyYmx5bmlYcFlfSk5LazFuYzVnMFBTYTdBdmtNV1VpcWc0Zzhj0gHiAUFVX3lxTE1Ga3hPWGpiajA5OUtBZVlkZlZIcFhPSUNTZEV5WUtieDdiNTBWb1kyalgtZ1RjUUo4X2hhOFBwVWpNdVJnbFVueEYxaVNKVW41M2I2bUlFVllTdzBadEJtdE9NcHpjV0xta0xWUHZ0cVd1SVRPRldQMDdremlDUzZOakhSSHo2c1U1Ump3Q0JITmJCNE9iUktENWlwYVdiSVlnRXAtcUhlMlhRQjd5ODBqejdHRUlhZ0ExOF83bk12ZnNnTjVCN2xpQUZzbVlMSjdJMUg4WURuUmY3N3QwNzMwdUE?oc=5",
+      "primaryPublisher": "WTNH 8",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "VIDEO: Tractor-trailer carrying oranges catches fire on Merritt Parkway near New York state line",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSXdNbDV4RU5nczJ5RG93dWk4Sm9GVW9SRzlwN3djUFJVV2djNGFTamhiUWVvY0wtN1E0TmRMcXFIbEg0T3hYMEtwRGpTNWNjWEJhMDBfeGdZTUlnTFhYUTF5SG5nc2hBR3hJbW5Ma2R3YnhRWVVraGlMbHZRS1I4OHJwcDBOUy0tSE5qaTZVamlwT2NxTGhYX09GQUdaWkR2TGRXZkduNlBHOGRxQ0dWV1dfYWtVTmlyYmx5bmlYcFlfSk5LazFuYzVnMFBTYTdBdmtNV1VpcWc0Zzhj0gHiAUFVX3lxTE1Ga3hPWGpiajA5OUtBZVlkZlZIcFhPSUNTZEV5WUtieDdiNTBWb1kyalgtZ1RjUUo4X2hhOFBwVWpNdVJnbFVueEYxaVNKVW41M2I2bUlFVllTdzBadEJtdE9NcHpjV0xta0xWUHZ0cVd1SVRPRldQMDdremlDUzZOakhSSHo2c1U1Ump3Q0JITmJCNE9iUktENWlwYVdiSVlnRXAtcUhlMlhRQjd5ODBqejdHRUlhZ0ExOF83bk12ZnNnTjVCN2xpQUZzbVlMSjdJMUg4WURuUmY3N3QwNzMwdUE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-291dcfcb8e",
       "headline": "Former Quinnipiac University student accused of creating AI gunman image during lockdown due in court",
       "summary": "A Southington man is scheduled to appear in court Friday on charges connected to a swatting call at Quinnipiac University.",
@@ -96,6 +138,48 @@
           "publisher": "WFSB 3",
           "title": "Former Quinnipiac University student accused of creating AI gunman image during lockdown due in court",
           "url": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/"
+        }
+      ]
+    },
+    {
+      "id": "ct-edbc59f702",
+      "headline": "1 dead in Westport house fire: Officials",
+      "summary": "One person is dead after a fire in Westport, officials said. The fire happened just after midnight on Friday in the Coleytown area. Officials said no other people were reported injured. Connecticut State Police, the Westport Fire Marshal’s Office, and the Westport Police Department are investigating the cause of...",
+      "imageUrl": "https://media.nbcconnecticut.com/2023/06/shutterstock_1077993803-1.jpg?quality=85&strip=all&fit=3900,2600",
+      "town": "Westport",
+      "county": "Fairfield County",
+      "category": "ALERT",
+      "publishedAt": "2026-12-18T10:55:12+00:00",
+      "publishedDisplay": "Dec 18 · 5:55 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/1-dead-in-westport-house-fire-officials/3807060/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "1 dead in Westport house fire: Officials",
+          "url": "https://www.nbcconnecticut.com/news/local/1-dead-in-westport-house-fire-officials/3807060/"
+        }
+      ]
+    },
+    {
+      "id": "ct-5107466adf",
+      "headline": "3 charged in connection with fatal New London shooting: Police",
+      "summary": "New London police have arrested three people in connection with a fatal shooting in October. The shooting happened on Oct. 14 on Garfield Avenue. When first responders got to the scene, they found 18-year-old Richard Rowell, Jr., shot inside a vehicle. He was taken to Lawrence + Memorial Hospital for treatment but...",
+      "imageUrl": "https://media.nbcconnecticut.com/2026/10/Screenshot-2026-10-14-at-6.19.21-PM.png?fit=2066,1237&quality=85&strip=all",
+      "town": "New London",
+      "county": "New London County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-18T10:53:27+00:00",
+      "publishedDisplay": "Dec 18 · 5:53 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/3-charged-in-connection-with-fatal-new-london-shooting-police/3807068/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "3 charged in connection with fatal New London shooting: Police",
+          "url": "https://www.nbcconnecticut.com/news/local/3-charged-in-connection-with-fatal-new-london-shooting-police/3807068/"
         }
       ]
     },
@@ -123,21 +207,21 @@
     {
       "id": "ct-08066dff4c",
       "headline": "Motorcyclist seriously hurt in crash with vehicle on Talcottville Road in Vernon",
-      "summary": "A motorcyclist was seriously hurt Thursday evening in a crash with a car on Talcottville Road in Vernon, police said.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//ECXEHPEWZNHFBM46NR2IETDZX4.jpeg?auth=5555223b7853c2404577e2e19cc11a116b1cc21ba7e4ce62b894497819d7daa8&smart=false",
+      "summary": "",
+      "imageUrl": "",
       "town": "Vernon",
       "county": "Tolland County",
       "category": "TRAFFIC",
-      "publishedAt": "2026-12-18T01:17:04+00:00",
+      "publishedAt": "2026-12-18T01:17:00+00:00",
       "publishedDisplay": "Dec 17 · 8:17 PM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/18/motorcyclist-seriously-hurt-crash-with-vehicle-talcottville-road-vernon/",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcmQ0YWpja0h3cUNvaFBGWjViTTVIVkdOQVptSTNoeUwwajNEckNITkZpLVVWTU9UaG01ZGVYN2I5TVhNQm9IVkJUS2o1U0dwbG9yWVhndmo1bHVtb0ZuMzRSR28zZFVQY1lZakJzMTNZTVBwc3E3ek9UY0VEdFBrQzVlY0gxdnkwWDBJTjlGWUFNci1pQ2NLNmp0YWpFeEprb3V3WWVldw?oc=5",
       "primaryPublisher": "WFSB 3",
       "sourceCount": 1,
       "sources": [
         {
           "publisher": "WFSB 3",
           "title": "Motorcyclist seriously hurt in crash with vehicle on Talcottville Road in Vernon",
-          "url": "https://www.wfsb.com/2026/12/18/motorcyclist-seriously-hurt-crash-with-vehicle-talcottville-road-vernon/"
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcmQ0YWpja0h3cUNvaFBGWjViTTVIVkdOQVptSTNoeUwwajNEckNITkZpLVVWTU9UaG01ZGVYN2I5TVhNQm9IVkJUS2o1U0dwbG9yWVhndmo1bHVtb0ZuMzRSR28zZFVQY1lZakJzMTNZTVBwc3E3ek9UY0VEdFBrQzVlY0gxdnkwWDBJTjlGWUFNci1pQ2NLNmp0YWpFeEprb3V3WWVldw?oc=5"
         }
       ]
     },
@@ -227,6 +311,27 @@
           "publisher": "NBC CT",
           "title": "Connecticut's first state-owned firefighter gear-cleaning truck aims to reduce cancer risks",
           "url": "https://www.nbcconnecticut.com/news/local/connecticuts-first-state-owned-gear-cleaning-truck-aims-to-reduce-firefighter-cancer-risks/3806858/"
+        }
+      ]
+    },
+    {
+      "id": "ct-f99885707a",
+      "headline": "FBI offering increased reward for information on Hartford girl missing since 1997",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Hartford",
+      "county": "Hartford County",
+      "category": "ALERT",
+      "publishedAt": "2026-12-17T20:58:25+00:00",
+      "publishedDisplay": "Dec 17 · 3:58 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSXlOcVgxZFk1bUR3aEhBWlRJc1ppQ3RnNklzRTVSYUZOclhpSGRxUTVKQmtQbTFMN19Jc2ZKMVJUT2xLTXNHOXowOHItUFM4MGFXUFFaSXRyTDJwWGpwS29lNTlSTkNnT0tKUkZZLWg3ZVNmelI2VURKNlEyaTJIcktRaFE5ZUtoeUQ0a1pvUjhkenpHY09sWlFnZUhfV0RNbFZGYU5fUms2a0JqSUhlUi1GMzV5clhzTW9zaTBlUmxFN1RoYi1nSdIBzgFBVV95cUxNYk1NOElCVkhyRVZfaEhLUkY1cUp3R0x6dFZXM09JOXBiVng1VG8yQnkteWRCQkQxSm9sdlVIdi04cU5lWnRTSUdhT1U5NWl4UkxDSDlCVkhyUmY4MkNpMUgzT2JXWlE2Ul9PaExjY3FhQTJZem9OelV1TXZ3YUkxcXUxUndGQWtSX1VkNERFdzdnaW1sQ3E0NjF3OGFVOUs0X01Ud3I5YkFyX20tc3UybmItT1lQTS15S3MyaThFNmpySjNHSmxkcmE0bC1tQQ?oc=5",
+      "primaryPublisher": "WTNH 8",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "FBI offering increased reward for information on Hartford girl missing since 1997",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSXlOcVgxZFk1bUR3aEhBWlRJc1ppQ3RnNklzRTVSYUZOclhpSGRxUTVKQmtQbTFMN19Jc2ZKMVJUT2xLTXNHOXowOHItUFM4MGFXUFFaSXRyTDJwWGpwS29lNTlSTkNnT0tKUkZZLWg3ZVNmelI2VURKNlEyaTJIcktRaFE5ZUtoeUQ0a1pvUjhkenpHY09sWlFnZUhfV0RNbFZGYU5fUms2a0JqSUhlUi1GMzV5clhzTW9zaTBlUmxFN1RoYi1nSdIBzgFBVV95cUxNYk1NOElCVkhyRVZfaEhLUkY1cUp3R0x6dFZXM09JOXBiVng1VG8yQnkteWRCQkQxSm9sdlVIdi04cU5lWnRTSUdhT1U5NWl4UkxDSDlCVkhyUmY4MkNpMUgzT2JXWlE2Ul9PaExjY3FhQTJZem9OelV1TXZ3YUkxcXUxUndGQWtSX1VkNERFdzdnaW1sQ3E0NjF3OGFVOUs0X01Ud3I5YkFyX20tc3UybmItT1lQTS15S3MyaThFNmpySjNHSmxkcmE0bC1tQQ?oc=5"
         }
       ]
     },
@@ -535,27 +640,6 @@
       ]
     },
     {
-      "id": "ct-c8b1d0234c",
-      "headline": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Newtown",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T20:33:00+00:00",
-      "publishedDisplay": "Dec 15 · 3:33 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dxRTR6VkUxZ2NWa2dGWlZHbE03N0tNd2tfQnljRXRvNUFmRlNFcTZacEN4bkwtZFVyT3dmaW1IX2VfaG1fWEhhQmtOMTRQaFVPeHg3UlNKWFE0aE5sM2VQSU1VNTNwZDRxUVZ4Y3d2MHlzVlgwTHBoLVMzN25KMVFUakJTOHItZ3REdEVxemNKLVVadFFn0gGrAUFVX3lxTE5BQXhwOE5CWlNpZTFFcXd5b2tOMTgzckFVM0RYNmJJZk9jV1hzMmF0REdadVRlb1dXa2FwMWNhTjJxMW5CV0hXbEs0UVM0MVVHMkFwUVMydjJtUHMzanJ3OUQ5MFUwMmlLdXlQejNIeXNnQkM4Y2lWejdqYU5uclc1R3A1WXJ2eTJob0VGX2VJZWJpWm41bWkzRUZ5U1hudEpyT2Q0R08xOEl1UQ?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dxRTR6VkUxZ2NWa2dGWlZHbE03N0tNd2tfQnljRXRvNUFmRlNFcTZacEN4bkwtZFVyT3dmaW1IX2VfaG1fWEhhQmtOMTRQaFVPeHg3UlNKWFE0aE5sM2VQSU1VNTNwZDRxUVZ4Y3d2MHlzVlgwTHBoLVMzN25KMVFUakJTOHItZ3REdEVxemNKLVVadFFn0gGrAUFVX3lxTE5BQXhwOE5CWlNpZTFFcXd5b2tOMTgzckFVM0RYNmJJZk9jV1hzMmF0REdadVRlb1dXa2FwMWNhTjJxMW5CV0hXbEs0UVM0MVVHMkFwUVMydjJtUHMzanJ3OUQ5MFUwMmlLdXlQejNIeXNnQkM4Y2lWejdqYU5uclc1R3A1WXJ2eTJob0VGX2VJZWJpWm41bWkzRUZ5U1hudEpyT2Q0R08xOEl1UQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-c3b579bbbc",
       "headline": "Multi-vehicle crash shuts down Route 15 North in New Haven",
       "summary": "",
@@ -678,27 +762,6 @@
           "publisher": "Department of Justice (.gov)",
           "title": "District of Connecticut | Middletown Man Who Operated Unlawful Money Transmitting Business is Sentenced",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1ZSMnYzVUR3SFBXcjMwQ25wQ0gyMnRaMFVhSE1rOF9pYjZNcGpJWFY2VjJURmxwWl9hbTFjd1FJcFNXNHZncTVNTFRhOHM0ejZaajl2dGZzRjFlaGZiUFl2M1A4VldMaGo5ZVlnUEVpaXJFSmdPV0FUWllUMjFwTnctQ3V3NFJPZWtzSGVqZEVvaG9JbUpFYzRxRHlNeVNicnZ0NXhrMUVUN3dyZXc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-f6eba1cef6",
-      "headline": "Connecticut unemployment system shutdown leaves claimants worried about payments",
-      "summary": "The system was taken offline to prevent the theft of unemployment funds and could remain down for several days. Less than two weeks before Christmas, thousands of people who rely on unemployment benefits in Connecticut are left wondering when they’ll receive their next payment after the state shut down its...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/12/Screenshot-2026-12-14-165210.png?fit=1549,926&quality=85&strip=all",
-      "town": "Connecticut",
-      "county": "Statewide",
-      "category": "CRIME",
-      "publishedAt": "2026-12-14T09:27:16+00:00",
-      "publishedDisplay": "Dec 14 · 4:27 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/connecticut-unemployment-system-shutdown-leaves-claimants-worried-about-payments/3805889/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Connecticut unemployment system shutdown leaves claimants worried about payments",
-          "url": "https://www.nbcconnecticut.com/news/local/connecticut-unemployment-system-shutdown-leaves-claimants-worried-about-payments/3805889/"
         }
       ]
     },
