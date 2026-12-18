@@ -1,10 +1,62 @@
 {
-  "updatedAt": "2026-12-18T20:22:32.474165+00:00",
-  "updatedDisplay": "DEC 18 · 3:22 PM EST",
+  "updatedAt": "2026-12-18T21:21:18.991546+00:00",
+  "updatedDisplay": "DEC 18 · 4:21 PM EST",
   "feedsScanned": 8,
-  "storyCount": 40,
+  "storyCount": 39,
   "multiSourceCount": 7,
   "items": [
+    {
+      "id": "ct-5107466adf",
+      "headline": "3 charged in connection with fatal New London shooting: Police",
+      "summary": "New London police have arrested three people in connection with a fatal shooting in October. The shooting happened on Oct. 14 on Garfield Avenue. When first responders got to the scene, they found 18-year-old Richard Rowell, Jr., shot inside a vehicle. He was taken to Lawrence + Memorial Hospital for treatment but...",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//AXUI3F2I7VCFBFYJLCHMVL7HFM.jpg?auth=be751e07c32018479e9d37c72482c88394952315ccaf3b31cbe129d05d831b4f&smart=false",
+      "town": "New London",
+      "county": "New London County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-18T20:48:39+00:00",
+      "publishedDisplay": "Dec 18 · 3:48 PM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/3-charged-in-connection-with-fatal-new-london-shooting-police/3807068/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "3 charged in connection with fatal New London shooting: Police",
+          "url": "https://www.nbcconnecticut.com/news/local/3-charged-in-connection-with-fatal-new-london-shooting-police/3807068/"
+        },
+        {
+          "publisher": "WFSB 3",
+          "title": "3 charged in connection with fatal October shooting of 18-year-old in New London",
+          "url": "https://www.wfsb.com/2026/12/18/3-charged-connection-with-fatal-october-shooting-18-year-old-new-london/"
+        }
+      ]
+    },
+    {
+      "id": "ct-c9f3919f44",
+      "headline": "Former Quinnipiac student appears in court over fake gunman photo during campus lockdown",
+      "summary": "The former Quinnipiac University student accused of creating a fake photo of a gunman on campus faced a judge in Meriden for the first time on Friday. The AI-generated image began circulating as multiple law enforcement agencies responded to a swatting call at the campus in mid-November. The court appearance of...",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//DPWNUGIJVBCENDJVYLKLBYP6LQ.jpg?auth=386d214d2ae59c3bbaaac9cc31057bcf81ab4e8ff1eca9f3fd07c99a3ca3e58b&smart=false",
+      "town": "Quinnipiac",
+      "county": "New Haven County",
+      "category": "COURT",
+      "publishedAt": "2026-12-18T18:45:01+00:00",
+      "publishedDisplay": "Dec 18 · 1:45 PM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Former Quinnipiac student appears in court over fake gunman photo during campus lockdown",
+          "url": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/"
+        },
+        {
+          "publisher": "NBC CT",
+          "title": "Former Quinnipiac University student accused of creating fake image of gunman on campus appears in court",
+          "url": "https://www.nbcconnecticut.com/news/local/former-quinnipiac-university-student-accused-of-creating-fake-image-of-gunman-on-campus-appears-in-court/3807157/"
+        }
+      ]
+    },
     {
       "id": "ct-35ff52fea8",
       "headline": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
@@ -37,59 +89,23 @@
       ]
     },
     {
-      "id": "ct-7a6a16216a",
-      "headline": "3 charged in connection with fatal October shooting of 18-year-old in New London",
-      "summary": "New London police have arrested three people in connection with a fatal shooting in October. The shooting happened on Oct. 14 on Garfield Avenue. When first responders got to the scene, they found 18-year-old Richard Rowell, Jr., shot inside a vehicle. He was taken to Lawrence + Memorial Hospital for treatment but...",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//AXUI3F2I7VCFBFYJLCHMVL7HFM.jpg?auth=be751e07c32018479e9d37c72482c88394952315ccaf3b31cbe129d05d831b4f&smart=false",
-      "town": "New London",
-      "county": "New London County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-18T18:35:06+00:00",
-      "publishedDisplay": "Dec 18 · 1:35 PM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/18/3-charged-connection-with-fatal-october-shooting-18-year-old-new-london/",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 2,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "3 charged in connection with fatal October shooting of 18-year-old in New London",
-          "url": "https://www.wfsb.com/2026/12/18/3-charged-connection-with-fatal-october-shooting-18-year-old-new-london/"
-        },
-        {
-          "publisher": "NBC CT",
-          "title": "3 charged in connection with fatal New London shooting: Police",
-          "url": "https://www.nbcconnecticut.com/news/local/3-charged-in-connection-with-fatal-new-london-shooting-police/3807068/"
-        }
-      ]
-    },
-    {
-      "id": "ct-c3f37c0535",
-      "headline": "Arrest made in September crash that killed five-year-old in East Haven",
-      "summary": "EAST HAVEN, Conn. (WTNH) — East Haven police arrested a woman this week for allegedly striking and killing a 5-year-old boy with her car on Foxon Road in September. East Haven police said 39-year-old Rosalba Nunez De Castillo turned herself in and was charged with misconduct with a motor vehicle and failure to obey...",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//EXLT54RYYJC5XJVSABFIEVVXK4.png?auth=dbe6fe60e343b2204f2552edaf1bf9ef5c293d613d44afd5eef2a9d030c44576&smart=false",
-      "town": "East Haven",
+      "id": "ct-20e70cb148",
+      "headline": "New Haven man found guilty in sexual assault of runner at Fort Hale Park",
+      "summary": "",
+      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//NA22D356BJBV7NPDRBDT7CVM2M.jpg?auth=f12e8563176e6a363ef751c99792e6aa15fab63562870323732cd35495ed9ff9&smart=false",
+      "town": "New Haven",
       "county": "New Haven County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-18T17:27:13+00:00",
-      "publishedDisplay": "Dec 18 · 12:27 PM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/18/arrest-made-september-crash-that-killed-five-year-old-east-haven/",
+      "category": "COURT",
+      "publishedAt": "2026-12-18T20:32:43+00:00",
+      "publishedDisplay": "Dec 18 · 3:32 PM EST",
+      "primaryUrl": "https://www.wfsb.com/2026/12/18/new-haven-man-found-guilty-sexual-assault-runner-fort-hale-park/",
       "primaryPublisher": "WFSB 3",
-      "sourceCount": 3,
+      "sourceCount": 1,
       "sources": [
         {
           "publisher": "WFSB 3",
-          "title": "Arrest made in September crash that killed five-year-old in East Haven",
-          "url": "https://www.wfsb.com/2026/12/18/arrest-made-september-crash-that-killed-five-year-old-east-haven/"
-        },
-        {
-          "publisher": "WTNH 8",
-          "title": "Woman arrested in September death of 5-year-old boy on Foxon Road in East Haven",
-          "url": "https://www.wtnh.com/news/connecticut/new-haven/woman-arrested-in-september-death-of-5-year-old-boy-on-foxon-road-in-east-haven/"
-        },
-        {
-          "publisher": "NBC CT",
-          "title": "East Haven makes arrest in crash that killed 5-year-old",
-          "url": "https://www.nbcconnecticut.com/news/local/east-haven-makes-arrest-in-crash-that-killed-5-year-old/3807121/"
+          "title": "New Haven man found guilty in sexual assault of runner at Fort Hale Park",
+          "url": "https://www.wfsb.com/2026/12/18/new-haven-man-found-guilty-sexual-assault-runner-fort-hale-park/"
         }
       ]
     },
@@ -157,27 +173,6 @@
       ]
     },
     {
-      "id": "ct-c9f3919f44",
-      "headline": "Former Quinnipiac student appears in court over fake gunman photo during campus lockdown",
-      "summary": "A former Quinnipiac student charged with creating a fake photo of a gunman on campus during a school-wide lockdown last month appeared before a judge Friday.",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//DPWNUGIJVBCENDJVYLKLBYP6LQ.jpg?auth=386d214d2ae59c3bbaaac9cc31057bcf81ab4e8ff1eca9f3fd07c99a3ca3e58b&smart=false",
-      "town": "Quinnipiac",
-      "county": "New Haven County",
-      "category": "COURT",
-      "publishedAt": "2026-12-18T18:45:01+00:00",
-      "publishedDisplay": "Dec 18 · 1:45 PM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Former Quinnipiac student appears in court over fake gunman photo during campus lockdown",
-          "url": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/"
-        }
-      ]
-    },
-    {
       "id": "ct-aa1278d935",
       "headline": "One person dies following overnight fire at Westport home",
       "summary": "An overnight fire in Westport claimed the life of one person on Friday.",
@@ -195,6 +190,27 @@
           "publisher": "WFSB 3",
           "title": "One person dies following overnight fire at Westport home",
           "url": "https://www.wfsb.com/2026/12/18/one-person-dies-after-overnight-fire-breaks-out-westport-home/"
+        }
+      ]
+    },
+    {
+      "id": "ct-de42681925",
+      "headline": "Woman arrested in September death of 5-year-old boy on Foxon Road in East Haven",
+      "summary": "EAST HAVEN, Conn. (WTNH) — East Haven police arrested a woman this week for allegedly striking and killing a 5-year-old boy with her car on Foxon Road in September. East Haven police said 39-year-old Rosalba Nunez De Castillo turned herself in and was charged with misconduct with a motor vehicle and failure to obey...",
+      "imageUrl": "https://www.wtnh.com/wp-content/uploads/sites/100/2026/09/b8fcd77e-5da2-4a17-9272-33b38807ccff.jpg?w=900",
+      "town": "East Haven",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-18T17:18:32+00:00",
+      "publishedDisplay": "Dec 18 · 12:18 PM EST",
+      "primaryUrl": "https://www.wtnh.com/news/connecticut/new-haven/woman-arrested-in-september-death-of-5-year-old-boy-on-foxon-road-in-east-haven/",
+      "primaryPublisher": "WTNH 8",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "Woman arrested in September death of 5-year-old boy on Foxon Road in East Haven",
+          "url": "https://www.wtnh.com/news/connecticut/new-haven/woman-arrested-in-september-death-of-5-year-old-boy-on-foxon-road-in-east-haven/"
         }
       ]
     },
@@ -258,6 +274,27 @@
           "publisher": "WTNH 8",
           "title": "VIDEO: Tractor-trailer carrying oranges catches fire on Merritt Parkway near New York state line",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSXdNbDV4RU5nczJ5RG93dWk4Sm9GVW9SRzlwN3djUFJVV2djNGFTamhiUWVvY0wtN1E0TmRMcXFIbEg0T3hYMEtwRGpTNWNjWEJhMDBfeGdZTUlnTFhYUTF5SG5nc2hBR3hJbW5Ma2R3YnhRWVVraGlMbHZRS1I4OHJwcDBOUy0tSE5qaTZVamlwT2NxTGhYX09GQUdaWkR2TGRXZkduNlBHOGRxQ0dWV1dfYWtVTmlyYmx5bmlYcFlfSk5LazFuYzVnMFBTYTdBdmtNV1VpcWc0Zzhj0gHiAUFVX3lxTE1Ga3hPWGpiajA5OUtBZVlkZlZIcFhPSUNTZEV5WUtieDdiNTBWb1kyalgtZ1RjUUo4X2hhOFBwVWpNdVJnbFVueEYxaVNKVW41M2I2bUlFVllTdzBadEJtdE9NcHpjV0xta0xWUHZ0cVd1SVRPRldQMDdremlDUzZOakhSSHo2c1U1Ump3Q0JITmJCNE9iUktENWlwYVdiSVlnRXAtcUhlMlhRQjd5ODBqejdHRUlhZ0ExOF83bk12ZnNnTjVCN2xpQUZzbVlMSjdJMUg4WURuUmY3N3QwNzMwdUE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-2261750198",
+      "headline": "East Haven makes arrest in crash that killed 5-year-old",
+      "summary": "An East Haven woman has been charged in connection with a crash that killed a 5-year-old back in September, police said. On Sep. 17, East Haven police were called to the area of Foxon Road and Bennett Road around 3:20 p.m. for a report of a crash involving a pedestrian. When first responders arrived, they found the...",
+      "imageUrl": "https://media.nbcconnecticut.com/2026/09/IMG_0148.jpg?quality=85&strip=all&fit=4032,3024",
+      "town": "East Haven",
+      "county": "New Haven County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-18T12:10:08+00:00",
+      "publishedDisplay": "Dec 18 · 7:10 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/east-haven-makes-arrest-in-crash-that-killed-5-year-old/3807121/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "NBC CT",
+          "title": "East Haven makes arrest in crash that killed 5-year-old",
+          "url": "https://www.nbcconnecticut.com/news/local/east-haven-makes-arrest-in-crash-that-killed-5-year-old/3807121/"
         }
       ]
     },
@@ -389,27 +426,6 @@
           "publisher": "NBC CT",
           "title": "Connecticut's first state-owned firefighter gear-cleaning truck aims to reduce cancer risks",
           "url": "https://www.nbcconnecticut.com/news/local/connecticuts-first-state-owned-gear-cleaning-truck-aims-to-reduce-firefighter-cancer-risks/3806858/"
-        }
-      ]
-    },
-    {
-      "id": "ct-f99885707a",
-      "headline": "FBI offering increased reward for information on Hartford girl missing since 1997",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Hartford",
-      "county": "Hartford County",
-      "category": "ALERT",
-      "publishedAt": "2026-12-17T20:58:25+00:00",
-      "publishedDisplay": "Dec 17 · 3:58 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSXlOcVgxZFk1bUR3aEhBWlRJc1ppQ3RnNklzRTVSYUZOclhpSGRxUTVKQmtQbTFMN19Jc2ZKMVJUT2xLTXNHOXowOHItUFM4MGFXUFFaSXRyTDJwWGpwS29lNTlSTkNnT0tKUkZZLWg3ZVNmelI2VURKNlEyaTJIcktRaFE5ZUtoeUQ0a1pvUjhkenpHY09sWlFnZUhfV0RNbFZGYU5fUms2a0JqSUhlUi1GMzV5clhzTW9zaTBlUmxFN1RoYi1nSdIBzgFBVV95cUxNYk1NOElCVkhyRVZfaEhLUkY1cUp3R0x6dFZXM09JOXBiVng1VG8yQnkteWRCQkQxSm9sdlVIdi04cU5lWnRTSUdhT1U5NWl4UkxDSDlCVkhyUmY4MkNpMUgzT2JXWlE2Ul9PaExjY3FhQTJZem9OelV1TXZ3YUkxcXUxUndGQWtSX1VkNERFdzdnaW1sQ3E0NjF3OGFVOUs0X01Ud3I5YkFyX20tc3UybmItT1lQTS15S3MyaThFNmpySjNHSmxkcmE0bC1tQQ?oc=5",
-      "primaryPublisher": "WTNH 8",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WTNH 8",
-          "title": "FBI offering increased reward for information on Hartford girl missing since 1997",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSXlOcVgxZFk1bUR3aEhBWlRJc1ppQ3RnNklzRTVSYUZOclhpSGRxUTVKQmtQbTFMN19Jc2ZKMVJUT2xLTXNHOXowOHItUFM4MGFXUFFaSXRyTDJwWGpwS29lNTlSTkNnT0tKUkZZLWg3ZVNmelI2VURKNlEyaTJIcktRaFE5ZUtoeUQ0a1pvUjhkenpHY09sWlFnZUhfV0RNbFZGYU5fUms2a0JqSUhlUi1GMzV5clhzTW9zaTBlUmxFN1RoYi1nSdIBzgFBVV95cUxNYk1NOElCVkhyRVZfaEhLUkY1cUp3R0x6dFZXM09JOXBiVng1VG8yQnkteWRCQkQxSm9sdlVIdi04cU5lWnRTSUdhT1U5NWl4UkxDSDlCVkhyUmY4MkNpMUgzT2JXWlE2Ul9PaExjY3FhQTJZem9OelV1TXZ3YUkxcXUxUndGQWtSX1VkNERFdzdnaW1sQ3E0NjF3OGFVOUs0X01Ud3I5YkFyX20tc3UybmItT1lQTS15S3MyaThFNmpySjNHSmxkcmE0bC1tQQ?oc=5"
         }
       ]
     },
@@ -807,48 +823,6 @@
       ]
     },
     {
-      "id": "ct-c8b1d0234c",
-      "headline": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Newtown",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T20:33:00+00:00",
-      "publishedDisplay": "Dec 15 · 3:33 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dxRTR6VkUxZ2NWa2dGWlZHbE03N0tNd2tfQnljRXRvNUFmRlNFcTZacEN4bkwtZFVyT3dmaW1IX2VfaG1fWEhhQmtOMTRQaFVPeHg3UlNKWFE0aE5sM2VQSU1VNTNwZDRxUVZ4Y3d2MHlzVlgwTHBoLVMzN25KMVFUakJTOHItZ3REdEVxemNKLVVadFFn0gGrAUFVX3lxTE5BQXhwOE5CWlNpZTFFcXd5b2tOMTgzckFVM0RYNmJJZk9jV1hzMmF0REdadVRlb1dXa2FwMWNhTjJxMW5CV0hXbEs0UVM0MVVHMkFwUVMydjJtUHMzanJ3OUQ5MFUwMmlLdXlQejNIeXNnQkM4Y2lWejdqYU5uclc1R3A1WXJ2eTJob0VGX2VJZWJpWm41bWkzRUZ5U1hudEpyT2Q0R08xOEl1UQ?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dxRTR6VkUxZ2NWa2dGWlZHbE03N0tNd2tfQnljRXRvNUFmRlNFcTZacEN4bkwtZFVyT3dmaW1IX2VfaG1fWEhhQmtOMTRQaFVPeHg3UlNKWFE0aE5sM2VQSU1VNTNwZDRxUVZ4Y3d2MHlzVlgwTHBoLVMzN25KMVFUakJTOHItZ3REdEVxemNKLVVadFFn0gGrAUFVX3lxTE5BQXhwOE5CWlNpZTFFcXd5b2tOMTgzckFVM0RYNmJJZk9jV1hzMmF0REdadVRlb1dXa2FwMWNhTjJxMW5CV0hXbEs0UVM0MVVHMkFwUVMydjJtUHMzanJ3OUQ5MFUwMmlLdXlQejNIeXNnQkM4Y2lWejdqYU5uclc1R3A1WXJ2eTJob0VGX2VJZWJpWm41bWkzRUZ5U1hudEpyT2Q0R08xOEl1UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-11ab7005d5",
-      "headline": "Former Connecticut lawmaker appeals campaign finance fraud conviction",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Connecticut",
-      "county": "Statewide",
-      "category": "COURT",
-      "publishedAt": "2026-12-15T12:32:21+00:00",
-      "publishedDisplay": "Dec 15 · 7:32 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkQ4cGtiY2NIUGY1Y2lXNUV2WXo1dGFiQTRKcTIyMXk4OG1mcUpZYlU1alYxSGdqR3JVUmNqRm5GU29nU1ZmNndEUDAtN1BneUxiM3pxTTgwQWRfUmdOQkNZU3J0ajNZdWRjak1saFB6WW8tWkJkZVFQYlhmTzdTcTg1emdUTkpxelZiN0prS1B2RjFfMlBrRVZMRE9XMlo1?oc=5",
-      "primaryPublisher": "CT Post",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "CT Post",
-          "title": "Former Connecticut lawmaker appeals campaign finance fraud conviction",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkQ4cGtiY2NIUGY1Y2lXNUV2WXo1dGFiQTRKcTIyMXk4OG1mcUpZYlU1alYxSGdqR3JVUmNqRm5GU29nU1ZmNndEUDAtN1BneUxiM3pxTTgwQWRfUmdOQkNZU3J0ajNZdWRjak1saFB6WW8tWkJkZVFQYlhmTzdTcTg1emdUTkpxelZiN0prS1B2RjFfMlBrRVZMRE9XMlo1?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ct-ee78e7b318",
       "headline": "Shelton man dead after Route 8 crash in Trumbull: State Police",
       "summary": "An adult male was pronounced dead after a crash on Route 8 northbound in Trumbull Monday morning. The crash happened around 8:30 a.m. around Exit 6 and involved two vehicles. According to Connecticut state police, a Volvo tractor trailer was parked in the right shoulder of the highway after a mechanical issue. A...",
@@ -870,23 +844,23 @@
       ]
     },
     {
-      "id": "ct-d4405acd8c",
-      "headline": "Probable cause hearing still undecided for Danbury woman charged in 2018 newborn death",
+      "id": "ct-5731db1398",
+      "headline": "BODYCAM VIDEO: Tractor-trailer catches fire after crash involving state police cruiser on I-84 in Union",
       "summary": "",
       "imageUrl": "",
-      "town": "Danbury",
-      "county": "Fairfield County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-15T00:31:43+00:00",
-      "publishedDisplay": "Dec 14 · 7:31 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlp6ZU9xcW1abnNvc3dTNEhSODh3aTFKOU4ybkhPeklaWWZSQjhTTHlmSGZOMEJ1dFFrNGpOSzBCU2d0UU5meVVtNVh2Y25qRmhRZlI1bGdzbTc5bFNzQnktaGp0cjZxY3VqRDJGdGxnQ0hnQ2F3YWstYXZ1ZjBUTUZXaVltSG1Wb1JDWFExLTdrbXM0R28wLUJmWDJ1RTVWcWtv?oc=5",
-      "primaryPublisher": "News-Times",
+      "town": "Union",
+      "county": "Tolland County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-13T12:19:00+00:00",
+      "publishedDisplay": "Dec 13 · 7:19 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnA2ODJFbUNWN2JERUF4eDM5NXBmV2ZYUEY0eDUwMFpLWHlnbVdHVUR0VEdDN0toeGVSelp2Z1JjcHpkVDg2X2VETzBoRkNzMDBBM1J2NVE4UHFDeFhuNVNYbG5NaFhzcDB5SlBSUm56bV9aR0RacFhhbmJVYnZoZjlGMTU1VDFX0gGcAUFVX3lxTFBwdlhRRnA4elk0TllUN0dPZkp5cTZ2WExNQ1VlNTE4R0hjQU5vQkw1ZjRZUHl5YVRRS1JaN200dGdrS29zZmVnSHBXMFd4c1hWVEhSTWJDQ25hQWZKVUsxN0t0VzZXUThyYnJKRTJVQTNSSUd5bnVnV1lEZ240Tlc4aXdTREhUWjRaQk5GR1hVa05qMkN1YVh0ajh1Rw?oc=5",
+      "primaryPublisher": "WFSB 3",
       "sourceCount": 1,
       "sources": [
         {
-          "publisher": "News-Times",
-          "title": "Probable cause hearing still undecided for Danbury woman charged in 2018 newborn death",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlp6ZU9xcW1abnNvc3dTNEhSODh3aTFKOU4ybkhPeklaWWZSQjhTTHlmSGZOMEJ1dFFrNGpOSzBCU2d0UU5meVVtNVh2Y25qRmhRZlI1bGdzbTc5bFNzQnktaGp0cjZxY3VqRDJGdGxnQ0hnQ2F3YWstYXZ1ZjBUTUZXaVltSG1Wb1JDWFExLTdrbXM0R28wLUJmWDJ1RTVWcWtv?oc=5"
+          "publisher": "WFSB 3",
+          "title": "BODYCAM VIDEO: Tractor-trailer catches fire after crash involving state police cruiser on I-84 in Union",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnA2ODJFbUNWN2JERUF4eDM5NXBmV2ZYUEY0eDUwMFpLWHlnbVdHVUR0VEdDN0toeGVSelp2Z1JjcHpkVDg2X2VETzBoRkNzMDBBM1J2NVE4UHFDeFhuNVNYbG5NaFhzcDB5SlBSUm56bV9aR0RacFhhbmJVYnZoZjlGMTU1VDFX0gGcAUFVX3lxTFBwdlhRRnA4elk0TllUN0dPZkp5cTZ2WExNQ1VlNTE4R0hjQU5vQkw1ZjRZUHl5YVRRS1JaN200dGdrS29zZmVnSHBXMFd4c1hWVEhSTWJDQ25hQWZKVUsxN0t0VzZXUThyYnJKRTJVQTNSSUd5bnVnV1lEZ240Tlc4aXdTREhUWjRaQk5GR1hVa05qMkN1YVh0ajh1Rw?oc=5"
         }
       ]
     }
