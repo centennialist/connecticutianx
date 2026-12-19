@@ -457,8 +457,135 @@ BLOCKED_OUT_OF_STATE_PUBLISHERS = (
 )
 
 FALSE_TOWN_COLLISIONS_RE = re.compile(
-    r"\b(?:washington,?\s*d\.?c\.?|brooklyn,?\s*n\.?y\.?|portland,?\s*(?:ore\.?|oregon|me\.?|maine)|"
-    r"orange\s+county|madison\s+square|new\s+york|new\s+jersey|united\s+nations|soviet\s+union)\b",
+    r"\b(?:washington,?\s*d\.?c\.?|district\s+of\s+columbia|washington\s+post|"
+    r"brooklyn,?\s*n\.?y\.?|brooklyn\s+bridge|"
+    r"portland,?\s*(?:ore\.?|oregon|me\.?|maine)|"
+    r"orange\s+(?:county|cones?|vests?)|agent\s+orange|"
+    r"madison\s+(?:square|ave\.?|avenue)|greenwich\s+village|"
+    r"columbia\s+university|lyme\s+disease|"
+    r"(?:credit|labor|teachers'?|police|student|trade|state|western|european)\s+union|"
+    r"state\s+of\s+the\s+union|union\s+station|"
+    r"(?:kentucky|demolition|roller)\s+derby|sterling\s+silver|"
+    r"salem\s+witch|woodstock\s+festival|the\s+hamptons|"
+    r"new\s+york|new\s+jersey|united\s+nations|soviet\s+union)\b",
+    re.IGNORECASE,
+)
+
+# Municipalities that double as common surnames, first names, English nouns, countries, or major non-CT cities
+AMBIGUOUS_TOWNS: set[str] = {
+    "Thompson",
+    "Washington",
+    "Clinton",
+    "Madison",
+    "Franklin",
+    "Warren",
+    "Monroe",
+    "Morris",
+    "Sterling",
+    "Sharon",
+    "Bethany",
+    "Preston",
+    "Vernon",
+    "Chester",
+    "Seymour",
+    "Shelton",
+    "Bolton",
+    "Stafford",
+    "Brooklyn",
+    "Lebanon",
+    "Berlin",
+    "Lisbon",
+    "Scotland",
+    "Orange",
+    "Union",
+    "Prospect",
+    "Columbia",
+    "Derby",
+    "Lyme",
+    "Portland",
+    "Bristol",
+    "Manchester",
+    "Windsor",
+    "Oxford",
+    "Plymouth",
+    "Norfolk",
+    "Salem",
+    "Hampton",
+    "Woodstock",
+    "Avon",
+    "Essex",
+    "Kent",
+    "Sherman",
+    "Putnam",
+    "Canaan",
+    "Cornwall",
+    "Goshen",
+    "Salisbury",
+    "Sprague",
+    "Canterbury",
+    "Chaplin",
+    "Ashford",
+    "Pomfret",
+    "Somers",
+    "Bethlehem",
+    "Bridgewater",
+    "Roxbury",
+    "Plainfield",
+}
+
+PERSON_TITLES_BEFORE_RE = re.compile(
+    r"(?:Mr|Mrs|Ms|Dr|Rev|Prof|Sgt|Lt|Capt|Det|Sen|Rep|Gov)\.?\s+$|"
+    r"\b(?:Judge|Justice|Chief|Officer|Trooper|Sergeant|Lieutenant|Captain|Detective|"
+    r"Senator|Representative|Governor|Mayor|President|Attorney|Lawyer|CEO|CFO|COO|"
+    r"Coach|Pastor|Father|Mother)\s+$",
+    re.IGNORECASE,
+)
+
+GEO_OR_LEAD_WORDS = {
+    "in", "near", "from", "at", "of", "to", "north", "south", "east", "west",
+    "new", "old", "greater", "downtown", "central", "upper", "lower", "route",
+    "exit", "interstate", "town", "city", "village", "lake", "mount", "fort",
+    "port", "camp", "point", "via", "across", "between", "through", "outside",
+    "around", "into", "toward", "towards", "on", "by", "for", "over", "under",
+    "after", "before", "during", "police", "troopers", "firefighters", "suspect",
+    "victim", "man", "woman", "two", "three", "former", "ex", "watch", "video",
+    "photos", "update", "breaking", "live", "bodycam", "dashcam", "fatal",
+    "deadly", "serious", "massive", "major", "stolen", "suspected", "accused",
+    "arrest", "warrant", "crash", "fire", "shooting", "robbery", "pursuit",
+    "charges", "guilty", "sentenced", "the", "a", "an", "and", "or",
+}
+
+PERSON_VICTIM_OF_RE = re.compile(
+    r"\b(?:killing|murder|death|slaying|shooting|assassination|trial|arrest|case|family|widow|lawyer|attorney|estate)\s+of\s+(?:[A-Z][a-z]+\s+)?$"
+)
+
+PERSON_POSSESSIVE_AFTER_RE = re.compile(
+    r"^['’]s\s+(?:murder|killing|death|slaying|shooting|trial|case|attorney|lawyer|defense|family|wife|husband|son|daughter|estate|body|widow|mother|father)\b",
+    re.IGNORECASE,
+)
+
+LOCATIVE_PREP_BEFORE_RE = re.compile(
+    r"\b(?:in|near|from|outside|through|into|across|around|between|towards?|at)\s+$",
+    re.IGNORECASE,
+)
+
+OF_BEFORE_RE = re.compile(r"\bof\s+$", re.IGNORECASE)
+
+STATE_SUFFIX_AFTER_RE = re.compile(r"^,\s*(?:Conn\.?|CT|Connecticut)\b", re.IGNORECASE)
+
+CIVIC_NOUN_AFTER_RE = re.compile(
+    r"^\s+(?:police|PD|fire|FD|EMS|man|men|woman|women|people|resident|residents|"
+    r"teen|boy|girl|driver|motorist|couple|family|home|house|apartment|school|"
+    r"high\s+school|middle\s+school|elementary|town|mayor|first\s+selectman|"
+    r"selectman|selectwoman|council|officials|department|troopers|crash|shooting|"
+    r"fire|robbery|stabbing|road|street|ave|avenue|blvd|parkway|turnpike|bridge|"
+    r"exit|station|mall|plaza|center|village|line|border|stretch|area|section|"
+    r"court|jail|prison|hospital|library|church|store|shop|restaurant|hotel|motel|"
+    r"bar|club|park|beach|lake|river|pond|green|depot|borough|city|county|"
+    r"public\s+schools|board\s+of\s+education|firefighters|officers|investigators|"
+    r"detectives|attorney|prosecutors|suspect|victim|mother|father|parent|teacher|"
+    r"student|coach|pastor|therapist|business|bank|gas\s+station|pharmacy|auto|dealership|"
+    r"superintendent|principal|dispatch|chief)\b",
     re.IGNORECASE,
 )
 
@@ -471,7 +598,9 @@ OUT_OF_STATE_SIGNALS_RE = re.compile(
     r"\b(?:new york city|nyc|nypd|fdny|con edison|coned|mayor adams|manhattan|bronx|queens|staten island|long island|"
     r"westchester|rockland county|putnam county,?\s*n\.?y\.?|new jersey|boston|providence|worcester|"
     r"springfield,?\s*mass|brown university|rhode island|massachusetts|texas|houston|pearland|nevada|"
-    r"henderson|florida|california|milwaukee|haiti|russian court|james comey|trump administration)\b",
+    r"henderson|florida|california|milwaukee|haiti|russian court|james comey|trump administration|"
+    r"luigi mangione|brian thompson|unitedhealthcare|united healthcare|alvin bragg|altoona|"
+    r"midtown manhattan|times square|capitol hill|white house|pentagon|mar-a-lago|pennsylvania police)\b",
     re.IGNORECASE,
 )
 
@@ -558,15 +687,76 @@ def clean_summary(desc: str, headline: str, publisher: str) -> str:
     return text
 
 
+def find_ct_town_in_text(text: str) -> str | None:
+    """Return the first context-verified Connecticut municipality in text, avoiding person names and common nouns."""
+    if not text:
+        return None
+    sanitized = FALSE_TOWN_COLLISIONS_RE.sub(" ", text)
+
+    for town in SORTED_TOWNS:
+        pattern = re.compile(rf"\b(?:{re.escape(town)}|{re.escape(town.upper())})\b")
+        for match in pattern.finditer(sanitized):
+            start, end = match.start(), match.end()
+            before = sanitized[:start]
+            after = sanitized[end:]
+
+            # Reject if used immediately after a person title (e.g. "CEO Thompson", "Judge Morris")
+            if PERSON_TITLES_BEFORE_RE.search(before):
+                continue
+
+            # Reject if preceded by a capitalized first name (e.g. "Brian Thompson", "John Bolton")
+            prev_word_match = re.search(r"([A-Za-z][A-Za-z'’-]*)\s+$", before)
+            if prev_word_match:
+                prev_word = prev_word_match.group(1)
+                if (
+                    len(prev_word) >= 2
+                    and prev_word[0].isupper()
+                    and not prev_word.isupper()
+                    and prev_word.lower() not in GEO_OR_LEAD_WORDS
+                    and prev_word not in CT_TOWN_TO_COUNTY
+                    and before[max(0, prev_word_match.start() - 2) : prev_word_match.start()].strip() != ""
+                ):
+                    continue
+                # Also catch sentence-start "Brian Thompson ..." where prev_word is a given name (not a geo/lead word)
+                if (
+                    prev_word_match.start() == 0
+                    and town in AMBIGUOUS_TOWNS
+                    and prev_word[0].isupper()
+                    and not prev_word.isupper()
+                    and prev_word.lower() not in GEO_OR_LEAD_WORDS
+                    and prev_word not in CT_TOWN_TO_COUNTY
+                ):
+                    continue
+
+            # Reject person + age ("Thompson, 50,") or victim/possessive crime phrasing
+            if re.match(r"^,\s*\d{1,3}\b", after):
+                continue
+            if PERSON_POSSESSIVE_AFTER_RE.search(after):
+                continue
+            if PERSON_VICTIM_OF_RE.search(before):
+                continue
+
+            # For ambiguous town names (surnames, common nouns, non-CT places), require positive CT civic/geo context
+            if town in AMBIGUOUS_TOWNS:
+                has_locative = bool(LOCATIVE_PREP_BEFORE_RE.search(before))
+                has_safe_of = bool(OF_BEFORE_RE.search(before)) and not bool(PERSON_VICTIM_OF_RE.search(before))
+                has_state_suffix = bool(STATE_SUFFIX_AFTER_RE.search(after))
+                is_dateline = start == 0 and bool(re.match(r"^\s*(?:,|—|–|-|:|\()", after))
+                has_civic_noun = bool(CIVIC_NOUN_AFTER_RE.search(after))
+                if not (has_locative or has_safe_of or has_state_suffix or is_dateline or has_civic_noun):
+                    continue
+
+            return town
+
+    return None
+
+
 def detect_town_and_county(headline: str, summary: str = "") -> tuple[str, str]:
     """Identify Connecticut town & county, stripping out-of-state place collisions and matching headline FIRST."""
     for target_text in (headline, summary):
-        if not target_text:
-            continue
-        sanitized = FALSE_TOWN_COLLISIONS_RE.sub(" ", target_text)
-        for town in SORTED_TOWNS:
-            if re.search(rf"\b{re.escape(town)}\b", sanitized, re.IGNORECASE):
-                return town, CT_TOWN_TO_COUNTY[town]
+        matched_town = find_ct_town_in_text(target_text)
+        if matched_town:
+            return matched_town, CT_TOWN_TO_COUNTY[matched_town]
 
     combined = f"{headline} {summary}"
     highway_match = re.search(
@@ -584,10 +774,7 @@ def detect_town_and_county(headline: str, summary: str = "") -> tuple[str, str]:
 
 def has_ct_town_in_text(text: str) -> bool:
     """Return True if a known CT municipality appears cleanly in text."""
-    if not text:
-        return False
-    sanitized = FALSE_TOWN_COLLISIONS_RE.sub(" ", text)
-    return any(re.search(rf"\b{re.escape(town)}\b", sanitized, re.IGNORECASE) for town in SORTED_TOWNS)
+    return find_ct_town_in_text(text) is not None
 
 
 def is_connecticut_story(headline: str, summary: str, url: str, publisher: str, town: str) -> bool:

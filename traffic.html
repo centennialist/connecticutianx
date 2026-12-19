@@ -80,31 +80,22 @@
     gtag('config', 'G-ZHJ2CS9PHK');
   </script>
 </head>
-<body>
-  <!-- Top Live Corridor Status Bar -->
-  <div class="top-wire-bar traffic-top-bar" role="region" aria-label="Live Connecticut Highway Status">
-    <div class="container top-wire-inner">
-      <div class="wire-top-tags" id="traffic-corridor-bar">
-        <span class="wire-bar-label">CT TRAFFIC:</span>
-        <button type="button" class="wire-status-tag" data-bar-corridor="I-95">I-95</button>
-        <button type="button" class="wire-status-tag" data-bar-corridor="I-84">I-84</button>
-        <button type="button" class="wire-status-tag" data-bar-corridor="Route 15">ROUTE 15</button>
-        <button type="button" class="wire-status-tag" data-bar-corridor="I-91">I-91</button>
-        <button type="button" class="wire-status-tag" data-bar-corridor="Route 8">ROUTE 8</button>
-        <button type="button" class="wire-status-tag" data-bar-corridor="I-395">I-395</button>
-      </div>
-      <div class="traffic-bar-right">
-        <span class="traffic-source-pill" id="traffic-source-badge">SYNCING...</span>
-        <span class="wire-updated-pill" id="traffic-updated-label">UPDATED: SYNCING...</span>
-        <button type="button" class="traffic-refresh-mini" id="traffic-refresh-btn" title="Refresh traffic data">
-          &#x21bb; Refresh
-        </button>
+<body class="has-bottom-ticker">
+  <!-- Sticky Top Masthead: News Wire Ticker + Header -->
+  <div class="masthead-sticky">
+    <!-- Top Live CT Wire News Headline Ticker -->
+    <div class="top-wire-bar" role="region" aria-label="Live Connecticut News Wire">
+      <div class="container top-wire-inner">
+        <span class="wire-bar-label">LIVE CT WIRE:</span>
+        <div class="wire-headline-ticker" id="top-wire-ticker" aria-label="Latest Connecticut news headlines">
+          <span class="wire-ticker-loading">Loading latest Connecticut dispatches...</span>
+        </div>
+        <span class="wire-updated-pill" id="wire-updated-label">WIRE UPDATED: SYNCING...</span>
       </div>
     </div>
-  </div>
 
-  <!-- Sticky Modern Newsroom Header -->
-  <header class="site-header" id="top">
+    <!-- Sticky Modern Newsroom Header -->
+    <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="index.html" class="brand-lockup" aria-label="ConnecticutianX Home">
         <img src="assets/crest-emblem.png" alt="ConnecticutianX Crest" class="brand-crest-img" width="40" height="40" />
@@ -118,6 +109,7 @@
         <ul class="nav-links">
           <li><a href="index.html">Front Page</a></li>
           <li><a href="traffic.html" class="is-current">Traffic &amp; Cams</a></li>
+          <li><a href="index.html#ct-map-panel">County Map</a></li>
           <li><a href="index.html#watch-reels">Featured Reels</a></li>
           <li><a href="index.html#live-wire">Live Wire</a></li>
           <li><a href="#weekly-briefing">Weekly Briefing</a></li>
@@ -148,7 +140,8 @@
         </button>
       </div>
     </div>
-  </header>
+    </header>
+  </div>
 
   <!-- Mobile Slide-Over Navigation Drawer -->
   <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Navigation menu" aria-hidden="true">
@@ -176,10 +169,19 @@
       <div class="container">
         <div class="traffic-hero-top">
           <div>
-            <span class="eyebrow">
-              <span class="live-dot" aria-hidden="true"></span>
-              CTDOT Live Highway Map &amp; Alerts
-            </span>
+            <div class="traffic-hero-eyebrow-row">
+              <span class="eyebrow">
+                <span class="live-dot" aria-hidden="true"></span>
+                CTDOT Live Highway Map &amp; Alerts
+              </span>
+              <div class="traffic-hero-status">
+                <span class="traffic-source-pill" id="traffic-source-badge">SYNCING...</span>
+                <span class="traffic-ticker-updated" id="traffic-updated-label">SYNCING...</span>
+                <button type="button" class="traffic-refresh-mini" id="traffic-refresh-btn" title="Refresh traffic data">
+                  &#x21bb; Refresh
+                </button>
+              </div>
+            </div>
             <h1 class="traffic-page-title">Live CT Traffic Alerts &amp; Highway Cameras</h1>
             <p class="traffic-page-sub">
               Tap any highway pin to inspect live CTDOT camera views, step exit-by-exit down your route, and pin up to 6 cameras to My Commute.
@@ -523,6 +525,18 @@
       </div>
     </div>
   </footer>
+
+  <!-- Fixed Bottom CT Traffic Alerts Scrolling Ticker Chyron -->
+  <section class="home-traffic-banner" id="traffic-page-ticker" aria-label="Live Connecticut Traffic Alerts Ticker">
+    <div class="container home-traffic-inner">
+      <div class="home-traffic-live-slot" id="traffic-ticker-slot"></div>
+      <div class="home-traffic-actions">
+        <a href="#top" class="btn btn-crimson btn-xs" id="traffic-top-cta">
+          Live Map &amp; 347 Cams &rarr;
+        </a>
+      </div>
+    </div>
+  </section>
 
   <!-- Slide-Up Share Sheet Modal (shared design with index.html) -->
   <div class="modal-backdrop share-sheet-backdrop" id="share-modal" role="dialog" aria-modal="true" aria-labelledby="share-modal-title" aria-hidden="true">

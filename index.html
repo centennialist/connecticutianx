@@ -83,20 +83,22 @@
     gtag('config', 'G-ZHJ2CS9PHK');
   </script>
 </head>
-<body>
-  <!-- Top Live CT Wire News Headline Ticker -->
-  <div class="top-wire-bar" role="region" aria-label="Live Connecticut News Wire">
-    <div class="container top-wire-inner">
-      <span class="wire-bar-label">LIVE CT WIRE:</span>
-      <div class="wire-headline-ticker" id="top-wire-ticker" aria-label="Latest Connecticut news headlines">
-        <span class="wire-ticker-loading">Loading latest Connecticut dispatches...</span>
+<body class="has-bottom-ticker">
+  <!-- Sticky Top Masthead: News Wire Ticker + Header -->
+  <div class="masthead-sticky">
+    <!-- Top Live CT Wire News Headline Ticker -->
+    <div class="top-wire-bar" role="region" aria-label="Live Connecticut News Wire">
+      <div class="container top-wire-inner">
+        <span class="wire-bar-label">LIVE CT WIRE:</span>
+        <div class="wire-headline-ticker" id="top-wire-ticker" aria-label="Latest Connecticut news headlines">
+          <span class="wire-ticker-loading">Loading latest Connecticut dispatches...</span>
+        </div>
+        <span class="wire-updated-pill" id="wire-updated-label">WIRE UPDATED: SYNCING...</span>
       </div>
-      <span class="wire-updated-pill" id="wire-updated-label">WIRE UPDATED: SYNCING...</span>
     </div>
-  </div>
 
-  <!-- Sticky Modern Newsroom Header -->
-  <header class="site-header" id="top">
+    <!-- Sticky Modern Newsroom Header -->
+    <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#top" class="brand-lockup" aria-label="ConnecticutianX Home">
         <img src="assets/crest-emblem.png" alt="ConnecticutianX Crest" class="brand-crest-img" width="40" height="40" />
@@ -141,7 +143,8 @@
         </button>
       </div>
     </div>
-  </header>
+    </header>
+  </div>
 
   <!-- Mobile Slide-Over Navigation Drawer -->
   <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Navigation menu" aria-hidden="true">
@@ -165,18 +168,6 @@
   </div>
 
   <main>
-    <!-- Compact Live CT Traffic Alert Banner -->
-    <section class="home-traffic-banner" id="home-traffic-banner" aria-label="Live Connecticut Traffic Alerts">
-      <div class="container home-traffic-inner" id="home-traffic-banner-inner">
-        <div class="home-traffic-live-slot" id="home-traffic-live-slot"></div>
-        <div class="home-traffic-actions">
-          <a href="traffic.html" class="btn btn-crimson btn-xs">
-            Live Map &amp; 347 Cams &rarr;
-          </a>
-        </div>
-      </div>
-    </section>
-
     <!-- Asymmetric Hero: Visual Lead Story + Interactive CT County Map -->
     <section class="hero-section" aria-label="Lead Story and Connecticut Map">
       <div class="container hero-grid">
@@ -527,6 +518,18 @@
       </div>
     </div>
   </footer>
+
+  <!-- Fixed Bottom CT Traffic Alert Ticker Chyron -->
+  <section class="home-traffic-banner" id="home-traffic-banner" aria-label="Live Connecticut Traffic Alerts">
+    <div class="container home-traffic-inner" id="home-traffic-banner-inner">
+      <div class="home-traffic-live-slot" id="home-traffic-live-slot"></div>
+      <div class="home-traffic-actions">
+        <a href="traffic.html" class="btn btn-crimson btn-xs">
+          Live Map &amp; 347 Cams &rarr;
+        </a>
+      </div>
+    </div>
+  </section>
 
   <!-- Dispatch Summary & Sources Modal -->
   <div class="modal-backdrop" id="story-modal" role="dialog" aria-modal="true" aria-labelledby="modal-story-title" aria-hidden="true">

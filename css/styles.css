@@ -83,7 +83,7 @@ html[data-theme="dark"] {
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 76px;
+  scroll-padding-top: 112px;
   background: var(--bg-canvas);
   color: var(--ink);
   font-family: var(--font-body);
@@ -479,6 +479,17 @@ button {
 /* ==========================================================================
    Sticky Modern Newsroom Header
    ========================================================================== */
+/* Sticky Combined Masthead (Top Wire Bar + Header) */
+.masthead-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+}
+
+.masthead-sticky .site-header {
+  position: static;
+}
+
 .site-header {
   position: sticky;
   top: 0;
@@ -2613,6 +2624,10 @@ textarea.input-field {
     z-index: 60;
   }
 
+  .masthead-sticky .site-header {
+    position: static;
+  }
+
   .hero-section {
     padding: 14px 0 22px;
   }
@@ -2782,11 +2797,22 @@ textarea.input-field {
    Traffic Alerts & Interactive Highway Camera Map (traffic.html + index banner)
    ========================================================================== */
 
-/* Compact Live Traffic Banner on Front Page (index.html) */
+/* Fixed Bottom Live CT Traffic Ticker Chyron (index.html + traffic.html) */
+body.has-bottom-ticker {
+  padding-bottom: 58px;
+}
+
 .home-traffic-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 55;
   background: var(--surface);
-  border-bottom: 1px solid var(--border);
-  padding: 10px 0;
+  border-top: 2px solid var(--crimson);
+  border-bottom: none;
+  box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.28);
+  padding: 8px 0 calc(8px + env(safe-area-inset-bottom, 0px));
 }
 
 .home-traffic-inner {
@@ -2952,35 +2978,42 @@ html:not([data-theme="dark"]) .ticker-corridor-tag.is-delay {
 }
 
 @media (max-width: 640px) {
+  body.has-bottom-ticker {
+    padding-bottom: 84px;
+  }
+  .home-traffic-banner {
+    padding: 6px 0 calc(6px + env(safe-area-inset-bottom, 0px));
+  }
   .home-traffic-inner {
     flex-wrap: wrap;
-    gap: 8px 10px;
+    gap: 5px 8px;
     align-items: center;
   }
   .home-traffic-live-slot {
-    order: 2;
-    flex: 0 0 100%;
-    width: 100%;
-    flex-wrap: wrap;
-    gap: 8px;
+    display: contents;
   }
   .home-traffic-pill {
-    font-size: 0.62rem;
-    padding: 3px 8px;
+    order: 1;
+    font-size: 0.58rem;
+    padding: 3px 7px;
   }
   .home-traffic-actions {
-    order: 1;
-    width: 100%;
-    justify-content: flex-end;
+    order: 2;
+    margin-left: auto;
+  }
+  .home-traffic-actions .btn-xs {
+    padding: 4px 8px;
+    font-size: 0.62rem;
   }
   .home-traffic-ticker {
+    order: 3;
     flex: 0 0 100%;
     width: 100%;
     -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 14px), transparent);
     mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 14px), transparent);
   }
   .home-traffic-ticker-item {
-    font-size: 0.8rem;
+    font-size: 0.78rem;
   }
 }
 
@@ -3028,6 +3061,60 @@ html:not([data-theme="dark"]) .ticker-corridor-tag.is-delay {
 
 .traffic-refresh-mini:hover {
   background: rgba(255, 255, 255, 0.12);
+}
+
+/* Traffic Hero Live Status Controls (Day & Night Safe) */
+.traffic-hero-eyebrow-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.traffic-hero-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.traffic-ticker-updated {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.traffic-hero-status .traffic-source-pill {
+  background: var(--surface-tint);
+  color: var(--ink-secondary);
+  border: 1px solid var(--border-strong);
+}
+
+.traffic-hero-status .traffic-source-pill.is-live {
+  background: var(--emerald-soft);
+  color: var(--emerald);
+  border-color: rgba(5, 150, 105, 0.35);
+}
+
+.traffic-hero-status .traffic-source-pill.is-cached {
+  background: var(--amber-soft);
+  color: var(--amber);
+  border-color: rgba(217, 119, 6, 0.35);
+}
+
+.traffic-hero-status .traffic-refresh-mini {
+  color: var(--ink);
+  background: var(--surface-tint);
+  border-color: var(--border-strong);
+  padding: 3px 9px;
+}
+
+.traffic-hero-status .traffic-refresh-mini:hover {
+  border-color: var(--crimson);
+  color: var(--crimson);
+  background: var(--surface-hover);
 }
 
 .wire-status-tag.has-severe {
@@ -3281,6 +3368,8 @@ html:not([data-theme="dark"]) .traffic-kpi-val.is-cam {
 
 .traffic-map-canvas-wrap {
   position: relative;
+  isolation: isolate;
+  z-index: 1;
   min-width: 0;
 }
 

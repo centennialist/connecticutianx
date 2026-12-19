@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T00:21:57.091187+00:00",
-  "updatedDisplay": "DEC 18 · 7:21 PM EST",
+  "updatedAt": "2026-12-19T00:28:22.152662+00:00",
+  "updatedDisplay": "DEC 18 · 7:28 PM EST",
   "feedsScanned": 8,
-  "storyCount": 37,
+  "storyCount": 36,
   "multiSourceCount": 8,
   "items": [
     {
@@ -85,27 +85,6 @@
           "publisher": "WFSB 3",
           "title": "4 arrested in connection with fatal October shooting of 18-year-old in New London",
           "url": "https://www.wfsb.com/2026/12/18/3-charged-connection-with-fatal-october-shooting-18-year-old-new-london/"
-        }
-      ]
-    },
-    {
-      "id": "ct-6ed6771472",
-      "headline": "Luigi Mangione sentenced to more than 35 years for the killing of UnitedHealthcare CEO Brian Thompson",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Thompson",
-      "county": "Windham County",
-      "category": "COURT",
-      "publishedAt": "2026-12-18T21:29:57+00:00",
-      "publishedDisplay": "Dec 18 · 4:29 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZkttMHBrNk5DWWh2RE5OUlNFdkNPaVdBYWJmeUVIUWhjZXFtcEJpQWJPUDdyX0ZwQmc1RlhkVTZJTlNMYWtvZUxUWlJvaEhOMUk2TnVmd0phMjdUZzFoSmlxTmVaUmkwaE9uY1FQQU1SQ3lVYWhFM09IMzZFMklLbWhFZlBHSE9JaHpxRDJnUUVrWkhfR0hMVnJkY1R0Z1Bib2xHckhuQV9mTnhWdjliaDUtTjlHTEZIS3NSMlVkQnJBNnFnZHNJTTAwY2lna29ESXpVZ0NhMXpSOU83dXl6aXRaSlhNOWZlNDRFQ1IyVGVOUFU4NVcxNnN3?oc=5",
-      "primaryPublisher": "News 12 CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "News 12 CT",
-          "title": "Luigi Mangione sentenced to more than 35 years for the killing of UnitedHealthcare CEO Brian Thompson",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZkttMHBrNk5DWWh2RE5OUlNFdkNPaVdBYWJmeUVIUWhjZXFtcEJpQWJPUDdyX0ZwQmc1RlhkVTZJTlNMYWtvZUxUWlJvaEhOMUk2TnVmd0phMjdUZzFoSmlxTmVaUmkwaE9uY1FQQU1SQ3lVYWhFM09IMzZFMklLbWhFZlBHSE9JaHpxRDJnUUVrWkhfR0hMVnJkY1R0Z1Bib2xHckhuQV9mTnhWdjliaDUtTjlHTEZIS3NSMlVkQnJBNnFnZHNJTTAwY2lna29ESXpVZ0NhMXpSOU83dXl6aXRaSlhNOWZlNDRFQ1IyVGVOUFU4NVcxNnN3?oc=5"
         }
       ]
     },

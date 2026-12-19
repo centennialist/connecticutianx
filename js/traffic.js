@@ -8,8 +8,6 @@ const TRAFFIC_REFRESH_MS = 60000;
 const CT_CENTER = [41.58, -72.7];
 const CT_ZOOM = 9;
 
-const BAR_CORRIDORS = ['I-95', 'I-84', 'Route 15', 'I-91', 'Route 8', 'I-395'];
-
 const ESRI_STREET_TILES =
   'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}';
 
@@ -41,6 +39,135 @@ function safeExternalUrl(rawUrl, fallback = 'https://ctroads.org') {
     // ignore invalid URL
   }
   return fallback;
+}
+
+function formatMilitaryDateTime(raw) {
+  const s = String(raw || '').trim();
+  if (!s) return '';
+  const m = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4}),?\s+(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+  if (m) {
+    const mm = m[1].padStart(2, '0');
+    const dd = m[2].padStart(2, '0');
+    const yy = m[3].slice(-2);
+    let hh = parseInt(m[4], 10);
+    const min = m[5];
+    const mer = m[6].toUpperCase();
+    if (mer === 'AM' && hh === 12) hh = 0;
+    else if (mer === 'PM' && hh !== 12) hh += 12;
+    return `${mm}/${dd}/${yy} ${String(hh).padStart(2, '0')}:${min}`;
+  }
+  const parsed = new Date(s);
+  if (!Number.isNaN(parsed.getTime())) {
+    try {
+      const parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York',
+        year: '2-digit',
+        month: '2-digit',
+        day: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: false
+      }).formatToParts(parsed);
+      const get = (t) => parts.find((p) => p.type === t)?.value || '';
+      const h = get('hour') === '24' ? '00' : get('hour');
+      return `${get('month')}/${get('day')}/${get('year')} ${h}:${get('minute')}`;
+    } catch {
+      return s;
+    }
+  }
+  return s;
+}
+
+function formatTickerDescription(rawText) {
+  let text = String(rawText || '').replace(/\s+/g, ' ').trim();
+  text = text.replace(
+    /\s*(?:Reported|Updated|Last\s+updated)\s+(?:[A-Za-z]+,?\s+)?[A-Za-z]+\s+\d{1,2}(?:,?\s+\d{2,4})?\s+at\s+\d{1,2}:\d{2}\s*(?:a\.?m\.?|p\.?m\.?)\.?$/i,
+    ''
+  );
+  text = text.replace(/\b(\d{1,2}):(\d{2})\s*(a\.?m\.?|p\.?m\.?)\b/gi, (_, hStr, min, merRaw) => {
+    let h = parseInt(hStr, 10);
+    const isPm = merRaw.toLowerCase().startsWith('p');
+    if (!isPm && h === 12) h = 0;
+    else if (isPm && h !== 12) h += 12;
+    return `${String(h).padStart(2, '0')}:${min}`;
+  });
+  return text.trim();
+}
+
+async function initTopNewsWireTicker() {
+  const tickerEl = document.getElementById('top-wire-ticker');
+  const wireUpdatedEl = document.getElementById('wire-updated-label');
+  if (!tickerEl && !wireUpdatedEl) return;
+
+  const isLocal =
+    window.location.hostname === 'localhost' ||
+    window.location.hostname === '127.0.0.1' ||
+    window.location.protocol === 'file:';
+
+  let payload = null;
+  if (!isLocal && SITE_CONFIG.liveDataBaseUrl) {
+    try {
+      const base = String(SITE_CONFIG.liveDataBaseUrl).replace(/\/+$/, '');
+      payload = await fetchJsonWithTimeout(`${base}/data/wire.json?v=${Math.floor(Date.now() / 60000)}`, 6000);
+    } catch {
+      // fall through to local wire.json
+    }
+  }
+  if (!payload || !Array.isArray(payload.items)) {
+    try {
+      payload = await fetchJsonWithTimeout('data/wire.json', 6000);
+    } catch {
+      if (tickerEl) tickerEl.innerHTML = '<span class="wire-ticker-loading">Connecticut dispatches standing by.</span>';
+      return;
+    }
+  }
+
+  if (wireUpdatedEl) {
+    wireUpdatedEl.textContent = payload?.updatedDisplay
+      ? `WIRE UPDATED: ${payload.updatedDisplay}`
+      : 'WIRE READY FOR SYNC';
+  }
+
+  if (!tickerEl) return;
+  const items = Array.isArray(payload?.items) ? payload.items.slice(0, 15) : [];
+  if (items.length === 0) {
+    tickerEl.innerHTML = '<span class="wire-ticker-loading">Connecticut dispatches standing by.</span>';
+    return;
+  }
+
+  const buildItems = (isClone) =>
+    items
+      .map((item) => {
+        const town = item.town && item.town !== 'Connecticut' ? item.town.toUpperCase() : item.category || 'CT';
+        const headline = String(item.headline || '').replace(/\s+/g, ' ').trim();
+        return `
+          <a href="index.html#${encodeURIComponent(item.id)}" class="wire-ticker-item"${
+            isClone ? ' tabindex="-1"' : ''
+          }>
+            <span class="wire-ticker-town">${escapeHtml(town)}</span>
+            <span class="wire-ticker-text">${escapeHtml(headline)}</span>
+            <span class="wire-ticker-sep" aria-hidden="true">&bull;</span>
+          </a>
+        `;
+      })
+      .join('');
+
+  const totalChars = items.reduce(
+    (sum, item) => sum + String(item.headline || '').length + String(item.town || '').length + 8,
+    0
+  );
+  const durationSec = Math.max(28, Math.min(180, Math.round(totalChars * 0.14)));
+
+  tickerEl.innerHTML = `
+    <div class="wire-ticker-inner" style="--wire-ticker-duration:${durationSec}s;">
+      <div class="wire-ticker-track">
+        ${buildItems(false)}
+      </div>
+      <div class="wire-ticker-track" aria-hidden="true">
+        ${buildItems(true)}
+      </div>
+    </div>
+  `;
 }
 
 function buildAffiliateUrl(rawUrl) {
@@ -278,6 +405,7 @@ function renderSponsorAndGear() {
 document.addEventListener('DOMContentLoaded', async () => {
   initAnalytics();
   renderSponsorAndGear();
+  initTopNewsWireTicker();
 
   // State
   const apiBase = SITE_CONFIG.trafficApiUrl || '/.netlify/functions/ctroads';
@@ -302,7 +430,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const sourceBadge = document.getElementById('traffic-source-badge');
   const updatedLabel = document.getElementById('traffic-updated-label');
   const refreshBtn = document.getElementById('traffic-refresh-btn');
-  const corridorBar = document.getElementById('traffic-corridor-bar');
+  const trafficTickerSlot = document.getElementById('traffic-ticker-slot');
   const corridorChipsWrap = document.getElementById('traffic-corridor-chips');
   const searchInput = document.getElementById('traffic-search');
   const resetBtn = document.getElementById('traffic-reset-btn');
@@ -883,24 +1011,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     setText('kpi-delays', trafficSummary.delays || 0);
     setText('kpi-cams', cameras.length);
 
-    if (corridorBar) {
-      const byC = trafficSummary.byCorridor || {};
-      corridorBar.innerHTML =
-        '<span class="wire-bar-label">CT TRAFFIC:</span>' +
-        BAR_CORRIDORS.map((c) => {
-          const stats = byC[c] || { total: 0, severe: 0 };
-          const cls = stats.severe > 0 ? 'has-severe' : stats.total > 0 ? 'has-alert' : '';
-          const active = activeCorridor === c ? 'is-active' : '';
-          return `<button type="button" class="wire-status-tag ${cls} ${active}" data-bar-corridor="${escapeHtml(c)}">${escapeHtml(c.toUpperCase())} (${stats.total})</button>`;
-        }).join('');
-
-      corridorBar.querySelectorAll('[data-bar-corridor]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          setCorridor(btn.dataset.barCorridor || 'ALL');
-        });
-      });
-    }
-
     corridorChipsWrap?.querySelectorAll('[data-corridor]').forEach((chip) => {
       chip.classList.toggle('is-active', chip.dataset.corridor === activeCorridor);
     });
@@ -908,6 +1018,94 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (resetBtn) {
       resetBtn.hidden = activeCorridor === 'ALL' && !searchQuery;
     }
+  }
+
+  function renderTrafficTicker() {
+    if (!trafficTickerSlot) return;
+    if (!trafficEvents.length) {
+      trafficTickerSlot.innerHTML = '<span class="home-traffic-pill">CT HIGHWAYS &middot; ALL CLEAR</span>';
+      return;
+    }
+    const severeCount = (trafficSummary.closures || 0) + (trafficSummary.incidents || 0);
+    const pillLabel =
+      severeCount > 0
+        ? `${severeCount} Active Crash${severeCount === 1 ? '' : 'es'} / Closure${severeCount === 1 ? '' : 's'}`
+        : `${trafficEvents.length} Active CT Traffic Alert${trafficEvents.length === 1 ? '' : 's'}`;
+
+    const tickerEvents = trafficEvents.slice(0, 15).map((ev) => ({
+      ev,
+      milStamp: formatMilitaryDateTime(ev.lastUpdated || ev.startDate),
+      cleanText: formatTickerDescription(ev.description || ev.headline)
+    }));
+
+    const buildItems = (isClone) =>
+      tickerEvents
+        .map(({ ev, milStamp, cleanText }) => {
+          const cat = String(ev.category || 'DELAY').toUpperCase();
+          const sevClass =
+            cat === 'CLOSURE' || cat === 'INCIDENT'
+              ? 'is-severe'
+              : cat === 'ROADWORK'
+              ? 'is-work'
+              : 'is-delay';
+          const tagLabel =
+            ev.corridor && ev.corridor !== 'Other' ? ev.corridor.toUpperCase() : cat;
+          return `
+            <button type="button" class="home-traffic-ticker-item" data-ticker-alert-id="${escapeHtml(ev.id)}"${
+              isClone ? ' tabindex="-1"' : ''
+            }>
+              <span class="ticker-corridor-tag ${sevClass}">${escapeHtml(tagLabel)}</span>
+              ${milStamp ? `<span class="ticker-time-tag">${escapeHtml(milStamp)}</span>` : ''}
+              <span class="ticker-item-text">${escapeHtml(cleanText)}</span>
+              <span class="ticker-sep" aria-hidden="true">&bull;</span>
+            </button>
+          `;
+        })
+        .join('');
+
+    const totalChars = tickerEvents.reduce(
+      (sum, item) => sum + item.cleanText.length + item.milStamp.length + 14,
+      0
+    );
+    const durationSec = Math.max(24, Math.min(180, Math.round(totalChars * 0.14)));
+
+    trafficTickerSlot.innerHTML = `
+      <span class="home-traffic-pill ${severeCount > 0 ? 'is-severe' : ''}">
+        <span class="live-dot" aria-hidden="true"></span>
+        ${escapeHtml(pillLabel)}
+      </span>
+      <div class="home-traffic-ticker" role="region" aria-label="Latest Connecticut traffic alerts" style="--ticker-duration:${durationSec}s;">
+        <div class="home-traffic-ticker-inner">
+          <div class="home-traffic-ticker-track">
+            ${buildItems(false)}
+          </div>
+          <div class="home-traffic-ticker-track" aria-hidden="true">
+            ${buildItems(true)}
+          </div>
+        </div>
+      </div>
+    `;
+
+    trafficTickerSlot.querySelectorAll('[data-ticker-alert-id]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const ev = trafficEvents.find((e) => e.id === btn.dataset.tickerAlertId);
+        if (!ev) return;
+        const card = document.getElementById(`alert-card-${ev.id}`);
+        if (map && ev.lat !== null && ev.lng !== null) {
+          document.getElementById('traffic-map-shell')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          map.flyTo([ev.lat, ev.lng], 13, { duration: 0.45 });
+          const marker = eventMarkers.get(ev.id);
+          if (marker) window.setTimeout(() => marker.openPopup(), 460);
+          highlightPoint(ev.lat, ev.lng, ev.severityRank <= 2 ? '#EF4444' : '#F59E0B');
+        } else if (card) {
+          card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+        if (card) {
+          card.classList.add('is-highlighted');
+          window.setTimeout(() => card.classList.remove('is-highlighted'), 2400);
+        }
+      });
+    });
   }
 
   // Render Map Markers
@@ -1030,7 +1228,7 @@ document.addEventListener('DOMContentLoaded', async () => {
           ev.direction,
           ev.laneDescription,
           ev.estimatedDuration ? `Est: ${ev.estimatedDuration}` : '',
-          ev.lastUpdated ? `Reported ${ev.lastUpdated}` : ''
+          ev.lastUpdated ? formatMilitaryDateTime(ev.lastUpdated) : ''
         ].filter(Boolean);
 
         return `
@@ -1111,6 +1309,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   function renderAll({ fitCorridor = false } = {}) {
     updateStatusChrome();
+    renderTrafficTicker();
     renderMapLayers();
     renderAlertsFeed();
 
@@ -1176,6 +1375,11 @@ document.addEventListener('DOMContentLoaded', async () => {
     map?.flyTo(CT_CENTER, CT_ZOOM, { duration: 0.4 });
   });
 
+  document.getElementById('traffic-top-cta')?.addEventListener('click', (e) => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
   // Load initial data in parallel
   async function loadTrafficOnly() {
     const res = await loadFeedWithFallback(`${apiBase}?type=traffic`, 'data/traffic-fallback.json', 'events');
@@ -1190,9 +1394,8 @@ document.addEventListener('DOMContentLoaded', async () => {
       byCorridor: {}
     };
     if (updatedLabel) {
-      updatedLabel.textContent = res.data.updatedDisplay
-        ? `UPDATED: ${res.data.updatedDisplay}`
-        : 'UPDATED: READY';
+      const mil = formatMilitaryDateTime(res.data.updatedAt || '');
+      updatedLabel.textContent = mil || res.data.updatedDisplay || 'READY';
     }
   }
 
@@ -1215,9 +1418,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     cameras = camRes.data.cameras || [];
 
     if (updatedLabel) {
-      updatedLabel.textContent = trafficRes.data.updatedDisplay
-        ? `UPDATED: ${trafficRes.data.updatedDisplay}`
-        : 'UPDATED: READY';
+      const mil = formatMilitaryDateTime(trafficRes.data.updatedAt || '');
+      updatedLabel.textContent = mil || trafficRes.data.updatedDisplay || 'READY';
     }
 
     renderPinnedCommute();
