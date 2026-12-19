@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T10:18:17.382312+00:00",
-  "updatedDisplay": "DEC 19 · 5:18 AM EST",
+  "updatedAt": "2026-12-19T11:16:33.836823+00:00",
+  "updatedDisplay": "DEC 19 · 6:16 AM EST",
   "feedsScanned": 8,
-  "storyCount": 38,
+  "storyCount": 37,
   "multiSourceCount": 8,
   "items": [
     {
@@ -37,8 +37,8 @@
       ]
     },
     {
-      "id": "ct-2261750198",
-      "headline": "East Haven makes arrest in crash that killed 5-year-old",
+      "id": "ct-5da1b21851",
+      "headline": "Woman charged in East Haven crash that killed 5-year-old, police say",
       "summary": "An East Haven woman has been charged in connection with a crash that killed a 5-year-old back in September, police said. On Sep. 17, East Haven police were called to the area of Foxon Road and Bennett Road around 3:20 p.m. for a report of a crash involving a pedestrian. When first responders arrived, they found the...",
       "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//EXLT54RYYJC5XJVSABFIEVVXK4.png?auth=dbe6fe60e343b2204f2552edaf1bf9ef5c293d613d44afd5eef2a9d030c44576&smart=false",
       "town": "East Haven",
@@ -48,8 +48,13 @@
       "publishedDisplay": "Dec 18 · 5:24 PM EST",
       "primaryUrl": "https://www.nbcconnecticut.com/news/local/east-haven-makes-arrest-in-crash-that-killed-5-year-old/3807121/",
       "primaryPublisher": "NBC CT",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "sources": [
+        {
+          "publisher": "New Haven Register",
+          "title": "Woman charged in East Haven crash that killed 5-year-old, police say",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQUFocV9pTGF0NmlKNFU0SG9Hb2JBM1MzRWVGOGhDcGU1T0FucEd4VkRKckhwbXlIOERpekNOOGtMbDhIQWZ3QmhHTkNTVTdIMmkyeVNvVk9xRVFWRTBmbFVPSG9zS1RPVld2TEJsZnV3ZEpUMVRkREs2cWVrVkY0ZVJlU1BQWW5zRkdQRnE5M042eDhrYW9rbg?oc=5"
+        },
         {
           "publisher": "NBC CT",
           "title": "East Haven makes arrest in crash that killed 5-year-old",
@@ -834,27 +839,6 @@
           "publisher": "Department of Justice (.gov)",
           "title": "District of Connecticut | Middletown Man Who Operated Unlawful Money Transmitting Business is Sentenced",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1ZSMnYzVUR3SFBXcjMwQ25wQ0gyMnRaMFVhSE1rOF9pYjZNcGpJWFY2VjJURmxwWl9hbTFjd1FJcFNXNHZncTVNTFRhOHM0ejZaajl2dGZzRjFlaGZiUFl2M1A4VldMaGo5ZVlnUEVpaXJFSmdPV0FUWllUMjFwTnctQ3V3NFJPZWtzSGVqZEVvaG9JbUpFYzRxRHlNeVNicnZ0NXhrMUVUN3dyZXc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-5731db1398",
-      "headline": "BODYCAM VIDEO: Tractor-trailer catches fire after crash involving state police cruiser on I-84 in Union",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Union",
-      "county": "Tolland County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-13T12:19:00+00:00",
-      "publishedDisplay": "Dec 13 · 7:19 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnA2ODJFbUNWN2JERUF4eDM5NXBmV2ZYUEY0eDUwMFpLWHlnbVdHVUR0VEdDN0toeGVSelp2Z1JjcHpkVDg2X2VETzBoRkNzMDBBM1J2NVE4UHFDeFhuNVNYbG5NaFhzcDB5SlBSUm56bV9aR0RacFhhbmJVYnZoZjlGMTU1VDFX0gGcAUFVX3lxTFBwdlhRRnA4elk0TllUN0dPZkp5cTZ2WExNQ1VlNTE4R0hjQU5vQkw1ZjRZUHl5YVRRS1JaN200dGdrS29zZmVnSHBXMFd4c1hWVEhSTWJDQ25hQWZKVUsxN0t0VzZXUThyYnJKRTJVQTNSSUd5bnVnV1lEZ240Tlc4aXdTREhUWjRaQk5GR1hVa05qMkN1YVh0ajh1Rw?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "BODYCAM VIDEO: Tractor-trailer catches fire after crash involving state police cruiser on I-84 in Union",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnA2ODJFbUNWN2JERUF4eDM5NXBmV2ZYUEY0eDUwMFpLWHlnbVdHVUR0VEdDN0toeGVSelp2Z1JjcHpkVDg2X2VETzBoRkNzMDBBM1J2NVE4UHFDeFhuNVNYbG5NaFhzcDB5SlBSUm56bV9aR0RacFhhbmJVYnZoZjlGMTU1VDFX0gGcAUFVX3lxTFBwdlhRRnA4elk0TllUN0dPZkp5cTZ2WExNQ1VlNTE4R0hjQU5vQkw1ZjRZUHl5YVRRS1JaN200dGdrS29zZmVnSHBXMFd4c1hWVEhSTWJDQ25hQWZKVUsxN0t0VzZXUThyYnJKRTJVQTNSSUd5bnVnV1lEZ240Tlc4aXdTREhUWjRaQk5GR1hVa05qMkN1YVh0ajh1Rw?oc=5"
         }
       ]
     }
