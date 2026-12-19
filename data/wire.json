@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T12:20:12.960568+00:00",
-  "updatedDisplay": "DEC 19 · 7:20 AM EST",
+  "updatedAt": "2026-12-19T13:28:23.129537+00:00",
+  "updatedDisplay": "DEC 19 · 8:28 AM EST",
   "feedsScanned": 8,
-  "storyCount": 31,
+  "storyCount": 36,
   "multiSourceCount": 8,
   "items": [
     {
@@ -17,7 +17,7 @@
       "publishedDisplay": "Dec 18 · 6:24 PM EST",
       "primaryUrl": "https://www.nbcconnecticut.com/news/local/former-quinnipiac-university-student-accused-of-creating-fake-image-of-gunman-on-campus-appears-in-court/3807157/",
       "primaryPublisher": "NBC CT",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "sources": [
         {
           "publisher": "NBC CT",
@@ -28,6 +28,11 @@
           "publisher": "WFSB 3",
           "title": "Former Quinnipiac student charged over AI-generated gunman photo appears in court",
           "url": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/"
+        },
+        {
+          "publisher": "News 12 CT",
+          "title": "Former Quinnipiac student accused of creating fake picture of gunman on campus makes first appearance in court",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQNDJzZXhRQWZGR3ZHNU1sbXhYa2w0ZFpDV25ZOUY5d0U4eW1uRERjcEJtQmthODk1M0FRbGwtck1oMTdmbDdPcFVyRnY4a01hUjdDMUg1WHVWaUxnczFMZmNwWnVCRXdCcFBkb0k5aURqa0QwV3Q3XzFTYUNFV1dJcGR3Z1hNZE1waHVCckRod3paT0dtUUVkSjl1S3ZvQ1hsUlRjd3ZxYjZCelpsY3VSanpEd0c2bmwxQzMyQXl6TEUtU3dtUkVDc0JEcWFZZnRWaFVvQVQ0ZEZQT295dk9TWHgtMVM5alM2N1pYYjNZSmMzVDRLVjRfVmhiWE5mTHpXano5bHRB?oc=5"
         }
       ]
     },
@@ -539,6 +544,27 @@
       ]
     },
     {
+      "id": "ct-66341c2474",
+      "headline": "Police 3 Men Arrested Following Series Of Vehicle Break Ins Vandalism In Stamford",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Stamford",
+      "county": "Fairfield County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-17T02:55:59+00:00",
+      "publishedDisplay": "Dec 16 · 9:55 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSUhoYW8xUE5CUXZLNjBQcHBpUnRsM0RkeWlYaFBUM1lFWHc1aWF0eUcwYUdXZExNYkZuTFp0YUdnQjRvY21XbC1wQmY1WldoZTZpWmNSTHJaWkMwLUxoNmExSkdjemlzVXpkU3pPcHByUUJ6eHVKZE5oUHpkLVNQalY5aFROUmFJakRoS2YyWktDZ0c2cjFpYWNNcC1rZ2hZeHFSbHFGRTZTc0diY0VhUEJaRjlLSjRUWTE5S1VDOXd3VElyREhmRlY0QkM5SXFXb0hJbWEtd25KRGpGOWZV?oc=5",
+      "primaryPublisher": "News 12 CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "News 12 CT",
+          "title": "Police 3 Men Arrested Following Series Of Vehicle Break Ins Vandalism In Stamford",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSUhoYW8xUE5CUXZLNjBQcHBpUnRsM0RkeWlYaFBUM1lFWHc1aWF0eUcwYUdXZExNYkZuTFp0YUdnQjRvY21XbC1wQmY1WldoZTZpWmNSTHJaWkMwLUxoNmExSkdjemlzVXpkU3pPcHByUUJ6eHVKZE5oUHpkLVNQalY5aFROUmFJakRoS2YyWktDZ0c2cjFpYWNNcC1rZ2hZeHFSbHFGRTZTc0diY0VhUEJaRjlLSjRUWTE5S1VDOXd3VElyREhmRlY0QkM5SXFXb0hJbWEtd25KRGpGOWZV?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-3e5d64d990",
       "headline": "Norwalk men charged after 30 cars hit in Stamford break-in spree, police say",
       "summary": "",
@@ -586,6 +612,27 @@
       ]
     },
     {
+      "id": "ct-03b509f474",
+      "headline": "1 person hospitalized after two-car crash in Westport",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Westport",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-16T11:13:46+00:00",
+      "publishedDisplay": "Dec 16 · 6:13 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSDdXLWM2MHR5YWJfeG04V3JzQVJRem50bHhRNmpEZ09hUjNpNGxIMk0wZkZXN0trOFNRYXdTLTZlYk5YcjJYTDQ3UUEwZGNaMnJxbjhVUEk2cFNTOVc0dmQ1YlRieWY1M2JOY1FJd0Y3R3I2U0Fkbmx6T2lfbzRBOXY4YWZFOTRUMUgtNg?oc=5",
+      "primaryPublisher": "News 12 CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "News 12 CT",
+          "title": "1 person hospitalized after two-car crash in Westport",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSDdXLWM2MHR5YWJfeG04V3JzQVJRem50bHhRNmpEZ09hUjNpNGxIMk0wZkZXN0trOFNRYXdTLTZlYk5YcjJYTDQ3UUEwZGNaMnJxbjhVUEk2cFNTOVc0dmQ1YlRieWY1M2JOY1FJd0Y3R3I2U0Fkbmx6T2lfbzRBOXY4YWZFOTRUMUgtNg?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-b397f9f553",
       "headline": "Former East Windsor teacher accused of AI-generated sexually explicit images of minors remains on $1M bond",
       "summary": "Former East Windsor High teacher Christopher Gold Thomas faces a possession of child sex abuse materials charge, where police say he took publicly available images of children and used AI to make them sexually explicit. He now remains on a $1 million bond after a hearing Thursday. It’s the next step in a unique...",
@@ -607,6 +654,27 @@
       ]
     },
     {
+      "id": "ct-beefb06506",
+      "headline": "Police: New York woman had gun inside vehicle parked in lot of well-known Ridgefield salon",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Ridgefield",
+      "county": "Fairfield County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-16T02:41:22+00:00",
+      "publishedDisplay": "Dec 15 · 9:41 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWUluelVXRjhHWEVRRFM1VXJ4XzB2ZXdhMGZONlBmYjRTTmdROWNEeUJ2SVd1NkFyMkFGZXFNMXVfZzdnczYydXpBRVhzOWU4OUFMX3d2cG9FRGhVZVhMV1RtSkhXaWNlOWF2blRWUk03UWVlb1owUjVRLWRYNnZSOTZLN1h6VHZnbmVuZnlMZXRoeGc3NXRPOE5UY2ZtUHVKZl9sdmFUZEoxeEU5ckhXc3dTYWJvOGR0c0l6RmxTd0hRcV9XOXR2OE9MR3o2bjl0T1BUNUJKZEExMFVtN3F4T3lWZmVrNzRncEE?oc=5",
+      "primaryPublisher": "News 12 CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "News 12 CT",
+          "title": "Police: New York woman had gun inside vehicle parked in lot of well-known Ridgefield salon",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWUluelVXRjhHWEVRRFM1VXJ4XzB2ZXdhMGZONlBmYjRTTmdROWNEeUJ2SVd1NkFyMkFGZXFNMXVfZzdnczYydXpBRVhzOWU4OUFMX3d2cG9FRGhVZVhMV1RtSkhXaWNlOWF2blRWUk03UWVlb1owUjVRLWRYNnZSOTZLN1h6VHZnbmVuZnlMZXRoeGc3NXRPOE5UY2ZtUHVKZl9sdmFUZEoxeEU5ckhXc3dTYWJvOGR0c0l6RmxTd0hRcV9XOXR2OE9MR3o2bjl0T1BUNUJKZEExMFVtN3F4T3lWZmVrNzRncEE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-d158e7d94f",
       "headline": "Kosta Diamantis' attorney says he plans to return to the US in January",
       "summary": "Former Connecticut official Kosta Diamantis intends to return to the United States in early January after he fled to Greece to avoid imprisonment for his public corruption convictions , according to new court documents. Diamantis was supposed to face sentencing in September on federal charges, but Attorney Norm...",
@@ -624,6 +692,69 @@
           "publisher": "NBC CT",
           "title": "Kosta Diamantis' attorney says he plans to return to the US in January",
           "url": "https://www.nbcconnecticut.com/news/local/kosta-diamantis-attorney-says-he-plans-to-return-to-the-us-in-january/3806448/"
+        }
+      ]
+    },
+    {
+      "id": "ct-45f4198fd5",
+      "headline": "Groton man charged after cyber tip leads to child sexual abuse material investigation",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Groton",
+      "county": "New London County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-15T22:38:00+00:00",
+      "publishedDisplay": "Dec 15 · 5:38 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclhDa05hdjRoTTBOZXRDX1habFUxcWNDTEpMcnQtYjNIbVFEX2owM2NWeWxHRDFFLTM3M0FXd0FLZ1dHWTJqVUJxTC1xZ1NnYmQxdkpMWmljMEdjUFlSdUZaM3RSM29hdlRldFVDdWhFQmVTblFxZ0pERWxfMkVRbFlSLXpIa1B5VUdKVnIydUduVGYyX253OTV5MHZQbG5YTldialZaRjZFSWRsTWJBdGVBX2xoZ9IBygFBVV95cUxQTU5taWhhU3RLT0RJbTRLa19RcXhEYVF3VGhidnNpa25Kek9EenVlNHQ5Q0pDWmJSeUd5b2J5cm5FdjFxTVJKbnM2LW9TT1VTbUZPYjJRTE9LSzRvb1VGT2QzMnlUR2NWZm40WFVqNjNVa05GdnVvYzJSNGZkSmdQODB5cHFOZ3VpZUpVSFNnWmxYOERCRTNHNndWTmRqSmhCcGRGUWNFblJ6Y3BvYkhFZjFMcW1abzVaVFR0UzdWOVc4M1Z1NkN6bnN3?oc=5",
+      "primaryPublisher": "WFSB 3",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WFSB 3",
+          "title": "Groton man charged after cyber tip leads to child sexual abuse material investigation",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclhDa05hdjRoTTBOZXRDX1habFUxcWNDTEpMcnQtYjNIbVFEX2owM2NWeWxHRDFFLTM3M0FXd0FLZ1dHWTJqVUJxTC1xZ1NnYmQxdkpMWmljMEdjUFlSdUZaM3RSM29hdlRldFVDdWhFQmVTblFxZ0pERWxfMkVRbFlSLXpIa1B5VUdKVnIydUduVGYyX253OTV5MHZQbG5YTldialZaRjZFSWRsTWJBdGVBX2xoZ9IBygFBVV95cUxQTU5taWhhU3RLT0RJbTRLa19RcXhEYVF3VGhidnNpa25Kek9EenVlNHQ5Q0pDWmJSeUd5b2J5cm5FdjFxTVJKbnM2LW9TT1VTbUZPYjJRTE9LSzRvb1VGT2QzMnlUR2NWZm40WFVqNjNVa05GdnVvYzJSNGZkSmdQODB5cHFOZ3VpZUpVSFNnWmxYOERCRTNHNndWTmRqSmhCcGRGUWNFblJ6Y3BvYkhFZjFMcW1abzVaVFR0UzdWOVc4M1Z1NkN6bnN3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-11d65b89f8",
+      "headline": "1 dead after tractor-trailer, pickup truck collide on Route 8 in Trumbull",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Trumbull",
+      "county": "Fairfield County",
+      "category": "TRAFFIC",
+      "publishedAt": "2026-12-15T22:32:49+00:00",
+      "publishedDisplay": "Dec 15 · 5:32 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0U0aFZRWm5oeGduaVBWUUJzeTY0UnpxMGdaS3llRVVkdXdkUFd6Zkt1eHB0ZjAyejlIZ29NZVhaT3ZaZEtOZ19RU2pWcU1McGM2MkZPeHVUZkc3S2xtbWRvSDVlTnNyU3l1cW4xdHBocFRmQ3FEOGRZb3VXMlZaYTNNcktLM3lCeERiY25yZEh4Z3NIMWN2RUlqVzhUbWEzSW4zQUF2b1ZZYTBrY2xBTVF6VlVtOVl1Zmoxd2tqVUxNdC13b3N3ZUE0b01Ka1MyZXB6X2xkblBMSzVOZG0xSzUweFpCVUowOXc?oc=5",
+      "primaryPublisher": "News 12 CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "News 12 CT",
+          "title": "1 dead after tractor-trailer, pickup truck collide on Route 8 in Trumbull",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0U0aFZRWm5oeGduaVBWUUJzeTY0UnpxMGdaS3llRVVkdXdkUFd6Zkt1eHB0ZjAyejlIZ29NZVhaT3ZaZEtOZ19RU2pWcU1McGM2MkZPeHVUZkc3S2xtbWRvSDVlTnNyU3l1cW4xdHBocFRmQ3FEOGRZb3VXMlZaYTNNcktLM3lCeERiY25yZEh4Z3NIMWN2RUlqVzhUbWEzSW4zQUF2b1ZZYTBrY2xBTVF6VlVtOVl1Zmoxd2tqVUxNdC13b3N3ZUE0b01Ka1MyZXB6X2xkblBMSzVOZG0xSzUweFpCVUowOXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-e8d925257d",
+      "headline": "Ring camera captures Norwalk police arresting suspected car burglar; chief issues holiday warning",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Norwalk",
+      "county": "Fairfield County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-15T22:27:38+00:00",
+      "publishedDisplay": "Dec 15 · 5:27 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQT0pxV0dhTk5Vc0d5RTREWS0zRDc0cXZuX0F5MlEyaFZ6OGxodDYxaUlmUmN5VUo5bUdXOGhFWnA5cGVKWlR2RjBZcTN1ejRYZzYtSUFNRUVTNUQ1S0VleUl4S2ZzR0l2bC1tQmpvbkJqN19XVjVwU2xSbkg0MDU2V1hNTThEV1lBcmxMUVA2MXJ2eWxWSXRJMWZONFh1U3pxelJJZERkRnMwbVF1ZjZzekdwWkdDSWE4clRTSmd5eWlIaWljUEg1amgwaERKdW1UVzl6UjBlNzI1WHhPemxlcUpSRVpfZDdoaG5RdE9vSDdXLWs?oc=5",
+      "primaryPublisher": "News 12 CT",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "News 12 CT",
+          "title": "Ring camera captures Norwalk police arresting suspected car burglar; chief issues holiday warning",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQT0pxV0dhTk5Vc0d5RTREWS0zRDc0cXZuX0F5MlEyaFZ6OGxodDYxaUlmUmN5VUo5bUdXOGhFWnA5cGVKWlR2RjBZcTN1ejRYZzYtSUFNRUVTNUQ1S0VleUl4S2ZzR0l2bC1tQmpvbkJqN19XVjVwU2xSbkg0MDU2V1hNTThEV1lBcmxMUVA2MXJ2eWxWSXRJMWZONFh1U3pxelJJZERkRnMwbVF1ZjZzekdwWkdDSWE4clRTSmd5eWlIaWljUEg1amgwaERKdW1UVzl6UjBlNzI1WHhPemxlcUpSRVpfZDdoaG5RdE9vSDdXLWs?oc=5"
         }
       ]
     },
@@ -687,27 +818,6 @@
           "publisher": "Department of Justice (.gov)",
           "title": "District of Connecticut | Middletown Man Who Operated Unlawful Money Transmitting Business is Sentenced",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1ZSMnYzVUR3SFBXcjMwQ25wQ0gyMnRaMFVhSE1rOF9pYjZNcGpJWFY2VjJURmxwWl9hbTFjd1FJcFNXNHZncTVNTFRhOHM0ejZaajl2dGZzRjFlaGZiUFl2M1A4VldMaGo5ZVlnUEVpaXJFSmdPV0FUWllUMjFwTnctQ3V3NFJPZWtzSGVqZEVvaG9JbUpFYzRxRHlNeVNicnZ0NXhrMUVUN3dyZXc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-5731db1398",
-      "headline": "BODYCAM VIDEO: Tractor-trailer catches fire after crash involving state police cruiser on I-84 in Union",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Union",
-      "county": "Tolland County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-13T12:19:00+00:00",
-      "publishedDisplay": "Dec 13 · 7:19 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnA2ODJFbUNWN2JERUF4eDM5NXBmV2ZYUEY0eDUwMFpLWHlnbVdHVUR0VEdDN0toeGVSelp2Z1JjcHpkVDg2X2VETzBoRkNzMDBBM1J2NVE4UHFDeFhuNVNYbG5NaFhzcDB5SlBSUm56bV9aR0RacFhhbmJVYnZoZjlGMTU1VDFX0gGcAUFVX3lxTFBwdlhRRnA4elk0TllUN0dPZkp5cTZ2WExNQ1VlNTE4R0hjQU5vQkw1ZjRZUHl5YVRRS1JaN200dGdrS29zZmVnSHBXMFd4c1hWVEhSTWJDQ25hQWZKVUsxN0t0VzZXUThyYnJKRTJVQTNSSUd5bnVnV1lEZ240Tlc4aXdTREhUWjRaQk5GR1hVa05qMkN1YVh0ajh1Rw?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "BODYCAM VIDEO: Tractor-trailer catches fire after crash involving state police cruiser on I-84 in Union",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnA2ODJFbUNWN2JERUF4eDM5NXBmV2ZYUEY0eDUwMFpLWHlnbVdHVUR0VEdDN0toeGVSelp2Z1JjcHpkVDg2X2VETzBoRkNzMDBBM1J2NVE4UHFDeFhuNVNYbG5NaFhzcDB5SlBSUm56bV9aR0RacFhhbmJVYnZoZjlGMTU1VDFX0gGcAUFVX3lxTFBwdlhRRnA4elk0TllUN0dPZkp5cTZ2WExNQ1VlNTE4R0hjQU5vQkw1ZjRZUHl5YVRRS1JaN200dGdrS29zZmVnSHBXMFd4c1hWVEhSTWJDQ25hQWZKVUsxN0t0VzZXUThyYnJKRTJVQTNSSUd5bnVnV1lEZ240Tlc4aXdTREhUWjRaQk5GR1hVa05qMkN1YVh0ajh1Rw?oc=5"
         }
       ]
     }
