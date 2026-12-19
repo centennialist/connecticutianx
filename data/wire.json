@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-12-18T23:16:11.238194+00:00",
-  "updatedDisplay": "DEC 18 · 6:16 PM EST",
+  "updatedAt": "2026-12-19T00:21:57.091187+00:00",
+  "updatedDisplay": "DEC 18 · 7:21 PM EST",
   "feedsScanned": 8,
   "storyCount": 37,
-  "multiSourceCount": 7,
+  "multiSourceCount": 8,
   "items": [
     {
-      "id": "ct-b79a4ff00c",
-      "headline": "Former Quinnipiac student charged over AI-generated gunman photo appears in court",
+      "id": "ct-ba13ada13f",
+      "headline": "Former Quinnipiac University student accused of creating fake image of gunman on campus appears in court",
       "summary": "The former Quinnipiac University student accused of creating a fake photo of a gunman on campus faced a judge in Meriden for the first time on Friday. The AI-generated image began circulating as multiple law enforcement agencies responded to a swatting call at the campus in mid-November. The court appearance of...",
       "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//DPWNUGIJVBCENDJVYLKLBYP6LQ.jpg?auth=386d214d2ae59c3bbaaac9cc31057bcf81ab4e8ff1eca9f3fd07c99a3ca3e58b&smart=false",
       "town": "Quinnipiac",
       "county": "New Haven County",
       "category": "COURT",
-      "publishedAt": "2026-12-18T22:30:35+00:00",
-      "publishedDisplay": "Dec 18 · 5:30 PM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/",
-      "primaryPublisher": "WFSB 3",
+      "publishedAt": "2026-12-18T23:24:01+00:00",
+      "publishedDisplay": "Dec 18 · 6:24 PM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/former-quinnipiac-university-student-accused-of-creating-fake-image-of-gunman-on-campus-appears-in-court/3807157/",
+      "primaryPublisher": "NBC CT",
       "sourceCount": 3,
       "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "Former Quinnipiac student charged over AI-generated gunman photo appears in court",
-          "url": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/"
-        },
         {
           "publisher": "NBC CT",
           "title": "Former Quinnipiac University student accused of creating fake image of gunman on campus appears in court",
           "url": "https://www.nbcconnecticut.com/news/local/former-quinnipiac-university-student-accused-of-creating-fake-image-of-gunman-on-campus-appears-in-court/3807157/"
+        },
+        {
+          "publisher": "WFSB 3",
+          "title": "Former Quinnipiac student charged over AI-generated gunman photo appears in court",
+          "url": "https://www.wfsb.com/2026/12/18/former-quinnipiac-university-student-accused-creating-ai-gunman-image-during-lockdown-due-court/"
         },
         {
           "publisher": "News 12 CT",
@@ -65,7 +65,7 @@
     {
       "id": "ct-5107466adf",
       "headline": "3 charged in connection with fatal New London shooting: Police",
-      "summary": "New London police have arrested three people in connection with a fatal shooting in October. The shooting happened on Oct. 14 on Garfield Avenue. When first responders got to the scene, they found 18-year-old Richard Rowell, Jr., shot inside a vehicle. He was taken to Lawrence + Memorial Hospital for treatment but...",
+      "summary": "New London police have arrested four people in connection with a fatal shooting in October. The shooting happened on Oct. 14 on Garfield Avenue. When first responders got to the scene, they found 18-year-old Richard Rowell, Jr., shot inside a vehicle. He was taken to Lawrence + Memorial Hospital for treatment but...",
       "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//JFA5C664UBD3HGUGW6SUQBGWRU.jpg?auth=992219df3b40b0ffb1f7941c988543db5a418188095c0ae2c2de9cfab080183d&smart=false",
       "town": "New London",
       "county": "New London County",
@@ -78,7 +78,7 @@
       "sources": [
         {
           "publisher": "NBC CT",
-          "title": "3 charged in connection with fatal New London shooting: Police",
+          "title": "4 charged in connection with fatal New London shooting: Police",
           "url": "https://www.nbcconnecticut.com/news/local/3-charged-in-connection-with-fatal-new-london-shooting-police/3807068/"
         },
         {
@@ -110,23 +110,23 @@
       ]
     },
     {
-      "id": "ct-20e70cb148",
-      "headline": "New Haven man found guilty in sexual assault of runner at Fort Hale Park",
-      "summary": "",
-      "imageUrl": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2//NA22D356BJBV7NPDRBDT7CVM2M.jpg?auth=f12e8563176e6a363ef751c99792e6aa15fab63562870323732cd35495ed9ff9&smart=false",
-      "town": "New Haven",
-      "county": "New Haven County",
-      "category": "COURT",
-      "publishedAt": "2026-12-18T20:32:43+00:00",
-      "publishedDisplay": "Dec 18 · 3:32 PM EST",
-      "primaryUrl": "https://www.wfsb.com/2026/12/18/new-haven-man-found-guilty-sexual-assault-runner-fort-hale-park/",
-      "primaryPublisher": "WFSB 3",
+      "id": "ct-a80171becd",
+      "headline": "Arrest warrant released: Watertown substitute teacher accused of having inappropriate conversations with student",
+      "summary": "A substitute teacher at Watertown High School is accused of having inappropriate conversations with a student, police said. Margarita Baez, a 37-year-old from Waterbury, was a contracted substitute. She turned herself in to the Watertown Police Department on Dec. 8, where police arrested her and processed her on a...",
+      "imageUrl": "https://media.nbcconnecticut.com/2026/11/GettyImages-1202429977_078303.jpg?quality=85&strip=all&fit=6077,4051",
+      "town": "Watertown",
+      "county": "Litchfield County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-18T19:34:30+00:00",
+      "publishedDisplay": "Dec 18 · 2:34 PM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/arrest-warrant-released-watertown-substitute-teacher-accused-of-having-inappropriate-conversations-with-student/3807146/",
+      "primaryPublisher": "NBC CT",
       "sourceCount": 1,
       "sources": [
         {
-          "publisher": "WFSB 3",
-          "title": "New Haven man found guilty in sexual assault of runner at Fort Hale Park",
-          "url": "https://www.wfsb.com/2026/12/18/new-haven-man-found-guilty-sexual-assault-runner-fort-hale-park/"
+          "publisher": "NBC CT",
+          "title": "Arrest warrant released: Watertown substitute teacher accused of having inappropriate conversations with student",
+          "url": "https://www.nbcconnecticut.com/news/local/arrest-warrant-released-watertown-substitute-teacher-accused-of-having-inappropriate-conversations-with-student/3807146/"
         }
       ]
     },
@@ -173,6 +173,32 @@
       ]
     },
     {
+      "id": "ct-35ff52fea8",
+      "headline": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
+      "summary": "Yale New Haven Health’s chief financial officer Arnmin Dontes was charged with operating while under the influence, police said. On Dec. 12, around 8:15 p.m., the North Branford Police Department received a call reporting someone driving erratically and dangerously on Branford Road near the intersection of Twin...",
+      "imageUrl": "https://media.nbcconnecticut.com/2026/11/GettyImages-1202429977.jpg?quality=85&strip=all&fit=6077,4051",
+      "town": "North Branford",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-18T13:34:45+00:00",
+      "publishedDisplay": "Dec 18 · 8:34 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/yale-new-haven-health-cfo-arrested-on-dui-charge/3807045/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHEyb0swa19pbDBkaXZfLVRGVjlTbXZIcjFMSERlMVlCSFlTVmxNSHkzMV9jN1FfcTh1ZHVoUUlyZDhLcmplaDBfRnU4NUZwUnZzMThpd0NDYXJQaEE3bVJsRTQ1MnJGcUs0N2xUWkM4aVdSQmZfYi1WNVE1QlZjT0JCQUo4b1l0OW5CNWxkY2x6ZkxvdnBxMjF4U05LZw?oc=5"
+        },
+        {
+          "publisher": "NBC CT",
+          "title": "Yale New Haven Health CFO arrested on DUI charge",
+          "url": "https://www.nbcconnecticut.com/news/local/yale-new-haven-health-cfo-arrested-on-dui-charge/3807045/"
+        }
+      ]
+    },
+    {
       "id": "ct-531bb0c8af",
       "headline": "Senate Leaders Seek Grace From Bills For Those Missing Unemployment Payments Following Cyberattack",
       "summary": "Senate Democratic leaders are asking landlords, utility companies, and bill collectors to go easy on Connecticut residents who can’t collect benefits because of an apparent AI cyberattack on more than a dozen states’ unemployment systems.",
@@ -190,27 +216,6 @@
           "publisher": "CT News Junkie",
           "title": "Senate Leaders Seek Grace From Bills For Those Missing Unemployment Payments Following Cyberattack",
           "url": "https://ctnewsjunkie.com/2026/12/18/senate-leaders-seek-grace-from-bills-for-those-missing-unemployment-payments-following-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "ct-c635ece12c",
-      "headline": "Yale New Haven Health CFO arrested on DUI charge",
-      "summary": "Yale New Haven Health’s chief financial officer Arnmin Dontes was charged with operating while under the influence, police said. On Dec. 12, around 8:15 p.m., the North Branford Police Department received a call reporting someone driving erratically and dangerously on Branford Road near the intersection of Twin...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/11/GettyImages-1202429977.jpg?quality=85&strip=all&fit=6077,4051",
-      "town": "New Haven",
-      "county": "New Haven County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-18T13:34:45+00:00",
-      "publishedDisplay": "Dec 18 · 8:34 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/yale-new-haven-health-cfo-arrested-on-dui-charge/3807045/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Yale New Haven Health CFO arrested on DUI charge",
-          "url": "https://www.nbcconnecticut.com/news/local/yale-new-haven-health-cfo-arrested-on-dui-charge/3807045/"
         }
       ]
     },
@@ -299,29 +304,8 @@
       ]
     },
     {
-      "id": "ct-a80171becd",
-      "headline": "Arrest warrant released: Watertown substitute teacher accused of having inappropriate conversations with student",
-      "summary": "A substitute teacher at Watertown High School is accused of having inappropriate conversations with a student, police said. Margarita Baez, a 37-year-old from Waterbury, was a contracted substitute. She turned herself in to the Watertown Police Department on Dec. 8, where police arrested her and processed her on a...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/11/GettyImages-1202429977_078303.jpg?quality=85&strip=all&fit=6077,4051",
-      "town": "Watertown",
-      "county": "Litchfield County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-18T02:34:30+00:00",
-      "publishedDisplay": "Dec 17 · 9:34 PM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/arrest-warrant-released-watertown-substitute-teacher-accused-of-having-inappropriate-conversations-with-student/3807146/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "NBC CT",
-          "title": "Arrest warrant released: Watertown substitute teacher accused of having inappropriate conversations with student",
-          "url": "https://www.nbcconnecticut.com/news/local/arrest-warrant-released-watertown-substitute-teacher-accused-of-having-inappropriate-conversations-with-student/3807146/"
-        }
-      ]
-    },
-    {
-      "id": "ct-63a76a9c0d",
-      "headline": "Man charged in fatal 2024 boat crash in Old Saybrook accepts plea deal",
+      "id": "ct-929825790c",
+      "headline": "Lyme man accepts plea deal for 12 years in prison after fatal Old Saybrook boat crash",
       "summary": "The man charged in a fatal boat crash in Old Saybrook back on Labor Day weekend in 2024 has accepted a plea agreement from the state and pleaded no contest to the charges. Under the plea agreement, Clayton Hackling will be sentenced to 30 years suspended after 12, with 5 years’ probation. Hackling was charged in...",
       "imageUrl": "https://media.nbcconnecticut.com/2026/04/clayton-hackling-fatal-boat-crash-old-saybrook.jpg?quality=85&strip=all&fit=1920,1080",
       "town": "Old Saybrook",
@@ -334,14 +318,14 @@
       "sourceCount": 2,
       "sources": [
         {
-          "publisher": "NBC CT",
-          "title": "Man charged in fatal 2024 boat crash in Old Saybrook accepts plea deal",
-          "url": "https://www.nbcconnecticut.com/news/local/man-charged-in-fatal-2024-boat-crash-in-old-saybrook-accepts-plea-deal/3806756/"
-        },
-        {
           "publisher": "WTNH 8",
           "title": "Lyme man accepts plea deal for 12 years in prison after fatal Old Saybrook boat crash",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa1RsQjQ5OG5fVG5GRXZ3WmxMdWFXc0diQXFrVUlCb1hZSHlOaU1xMThxcVpMWEZoZ1paclRKUTlVWUYzSlc1b3hKWFplcEEtb0xuaUhBSHh3YTlLdTBjdlRJNW9Oc2JiRl80NjIyQXlLRGREYllpb1hoNTBXdWJpT1Y0MHpTdFB2TmJNay1EdXZhQWUtOGtEVVVyUlNfaWJ2d241dGNRRXRGVU1SZDAtaVZGWnlWdS0tV2kySmtJbGIxQWVGTlhDWjJLaVpMUFHSAdQBQVVfeXFMT2ZSV2FTRjhuVlZXZWFWd2dQbEVyRWxtZ1VqWmdZdWROa2JzaTlhajgyUS0zQ243UmVIZGF5UFVrQzNIVmYxSThfekdDVDIxSkRTQjRscjNyTTVWY3pGMUJ0OU1Zc3hEUTI5WlZCWlhxemE3U084NXVZOFI4b1RFb0ViVVlOX25SWkJ6UXZFMUNTUW50N3RzTjJmaWpkT3psR2FVTGlKSlFhenBtdG5LVHN1MFg4ZmtMYWF0R1gzYVh5cnhEcUE1ZEktb2ZjNGtwOHBZVkQ?oc=5"
+        },
+        {
+          "publisher": "NBC CT",
+          "title": "Man charged in fatal 2024 boat crash in Old Saybrook accepts plea deal",
+          "url": "https://www.nbcconnecticut.com/news/local/man-charged-in-fatal-2024-boat-crash-in-old-saybrook-accepts-plea-deal/3806756/"
         }
       ]
     },
@@ -388,6 +372,27 @@
       ]
     },
     {
+      "id": "ct-f99885707a",
+      "headline": "FBI offering increased reward for information on Hartford girl missing since 1997",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Hartford",
+      "county": "Hartford County",
+      "category": "ALERT",
+      "publishedAt": "2026-12-17T20:58:25+00:00",
+      "publishedDisplay": "Dec 17 · 3:58 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSXlOcVgxZFk1bUR3aEhBWlRJc1ppQ3RnNklzRTVSYUZOclhpSGRxUTVKQmtQbTFMN19Jc2ZKMVJUT2xLTXNHOXowOHItUFM4MGFXUFFaSXRyTDJwWGpwS29lNTlSTkNnT0tKUkZZLWg3ZVNmelI2VURKNlEyaTJIcktRaFE5ZUtoeUQ0a1pvUjhkenpHY09sWlFnZUhfV0RNbFZGYU5fUms2a0JqSUhlUi1GMzV5clhzTW9zaTBlUmxFN1RoYi1nSdIBzgFBVV95cUxNYk1NOElCVkhyRVZfaEhLUkY1cUp3R0x6dFZXM09JOXBiVng1VG8yQnkteWRCQkQxSm9sdlVIdi04cU5lWnRTSUdhT1U5NWl4UkxDSDlCVkhyUmY4MkNpMUgzT2JXWlE2Ul9PaExjY3FhQTJZem9OelV1TXZ3YUkxcXUxUndGQWtSX1VkNERFdzdnaW1sQ3E0NjF3OGFVOUs0X01Ud3I5YkFyX20tc3UybmItT1lQTS15S3MyaThFNmpySjNHSmxkcmE0bC1tQQ?oc=5",
+      "primaryPublisher": "WTNH 8",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "WTNH 8",
+          "title": "FBI offering increased reward for information on Hartford girl missing since 1997",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSXlOcVgxZFk1bUR3aEhBWlRJc1ppQ3RnNklzRTVSYUZOclhpSGRxUTVKQmtQbTFMN19Jc2ZKMVJUT2xLTXNHOXowOHItUFM4MGFXUFFaSXRyTDJwWGpwS29lNTlSTkNnT0tKUkZZLWg3ZVNmelI2VURKNlEyaTJIcktRaFE5ZUtoeUQ0a1pvUjhkenpHY09sWlFnZUhfV0RNbFZGYU5fUms2a0JqSUhlUi1GMzV5clhzTW9zaTBlUmxFN1RoYi1nSdIBzgFBVV95cUxNYk1NOElCVkhyRVZfaEhLUkY1cUp3R0x6dFZXM09JOXBiVng1VG8yQnkteWRCQkQxSm9sdlVIdi04cU5lWnRTSUdhT1U5NWl4UkxDSDlCVkhyUmY4MkNpMUgzT2JXWlE2Ul9PaExjY3FhQTJZem9OelV1TXZ3YUkxcXUxUndGQWtSX1VkNERFdzdnaW1sQ3E0NjF3OGFVOUs0X01Ud3I5YkFyX20tc3UybmItT1lQTS15S3MyaThFNmpySjNHSmxkcmE0bC1tQQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-8443afadca",
       "headline": "Randolph Road reopens in Middletown after serious crash",
       "summary": "",
@@ -409,8 +414,8 @@
       ]
     },
     {
-      "id": "ct-da29470bb2",
-      "headline": "Danbury woman charged with third-degree murder in PA crash that killed toddler",
+      "id": "ct-809a25a977",
+      "headline": "Two Danbury residents charged after crash that killed 21-month-old in Pennsylvania",
       "summary": "",
       "imageUrl": "",
       "town": "Danbury",
@@ -418,19 +423,19 @@
       "category": "TRAFFIC",
       "publishedAt": "2026-12-17T13:49:55+00:00",
       "publishedDisplay": "Dec 17 · 8:49 AM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdWFVa2RkN2dLY29pSWgtb3FOYXo3VGlkNkRNRzUtdFpJb1JjbERUMmZOMWFrVTQ1QVlsNWJhbi1JSkF6X3BUZXYtOVBGV2Z6eDdvQXEtUXJmRFZrSXdMbGZranFLVGlHVDRTNDdicG9DWWtSamRsamFJNW9KWU1VWVZFLWxLYVVmdFhrMWI3ZWtvaUVLTjhHQnA0WTE3QQ?oc=5",
-      "primaryPublisher": "News-Times",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZVZPYzlBWmZyb1JPSTd0SkJKMlg2MjVqczZicEk3T3AzT09aNDJONXZCS05qU01nVlhIVlh6djBYQWtQcGVtVURsQ05Qc0c4aEJ3OWZuSC1jNzY4MmtoWEZLMjZwZ3VVM2ZldUZ3X3BQLXJkcFNxNnAtaHZoZThQN2dxMHFmRTlfYzdlU2Ffay12NXR2SGFxS19LSHlIdkMxaEJ1MkVza2lHRktnNGlhQ3Z3?oc=5",
+      "primaryPublisher": "WFSB 3",
       "sourceCount": 2,
       "sources": [
-        {
-          "publisher": "News-Times",
-          "title": "Danbury woman charged with third-degree murder in PA crash that killed toddler",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdWFVa2RkN2dLY29pSWgtb3FOYXo3VGlkNkRNRzUtdFpJb1JjbERUMmZOMWFrVTQ1QVlsNWJhbi1JSkF6X3BUZXYtOVBGV2Z6eDdvQXEtUXJmRFZrSXdMbGZranFLVGlHVDRTNDdicG9DWWtSamRsamFJNW9KWU1VWVZFLWxLYVVmdFhrMWI3ZWtvaUVLTjhHQnA0WTE3QQ?oc=5"
-        },
         {
           "publisher": "WFSB 3",
           "title": "Two Danbury residents charged after crash that killed 21-month-old in Pennsylvania",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZVZPYzlBWmZyb1JPSTd0SkJKMlg2MjVqczZicEk3T3AzT09aNDJONXZCS05qU01nVlhIVlh6djBYQWtQcGVtVURsQ05Qc0c4aEJ3OWZuSC1jNzY4MmtoWEZLMjZwZ3VVM2ZldUZ3X3BQLXJkcFNxNnAtaHZoZThQN2dxMHFmRTlfYzdlU2Ffay12NXR2SGFxS19LSHlIdkMxaEJ1MkVza2lHRktnNGlhQ3Z3?oc=5"
+        },
+        {
+          "publisher": "News-Times",
+          "title": "Danbury woman charged with third-degree murder in PA crash that killed toddler",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdWFVa2RkN2dLY29pSWgtb3FOYXo3VGlkNkRNRzUtdFpJb1JjbERUMmZOMWFrVTQ1QVlsNWJhbi1JSkF6X3BUZXYtOVBGV2Z6eDdvQXEtUXJmRFZrSXdMbGZranFLVGlHVDRTNDdicG9DWWtSamRsamFJNW9KWU1VWVZFLWxLYVVmdFhrMWI3ZWtvaUVLTjhHQnA0WTE3QQ?oc=5"
         }
       ]
     },
@@ -562,6 +567,27 @@
           "publisher": "News 12 CT",
           "title": "'They come to the rescue.' Wilton first selectman makes personal $100k donation to town's volunteer ambulance corps",
           "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWUhVTkZGV211enJRVWE5TDRGMGloVU5xZTU4MzdkOEhjRk02aU5weXZpSWxtWXFDZ2R4QXdLcEdMNmFpeWxTZEpYZWVOQWpBT1hVNXdZTXNmdTVQT3RFYlE2QkZ6WmFDUWdBSG5RZ1lLSVFJNVFYcXp0eHhGTm5vYnZYSzEyaGF1NXRMaUNtbFZpRDByaWE3REJSeGNibUpxNWFwSy1WbnI0aTNzQ3JCUVF3Nm5sQnF1dnE3MnpJTVRHVEVZU1FFMEd3SXNCNi1LU0ZmYmttUUZmSG9PU2RWeVZjRFBlazBZekhqQnVfeVRFR1JYX0Fwd0NkNTVLMkRtbG92WVZR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ct-3e5d64d990",
+      "headline": "Norwalk men charged after 30 cars hit in Stamford break-in spree, police say",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Stamford",
+      "county": "Fairfield County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-17T00:27:21+00:00",
+      "publishedDisplay": "Dec 16 · 7:27 PM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMk1pb2NCUWQzQ2NTZkVWRGRrQ3B1bEpQN3FsMV95NG5makZzMGVINHZYQXBXd0FPY1F5RGxCbDVmbGc4ZFpuTnY0cnpxNmM3QTZRNmZnVDVibGpxNVBnRENNYkxjZ2FZQkZvQjBENmRlSkZoV1pibjR2NjRMZ1lxNXc4QUFRalhhTkZVMmhES2R4U3lUTUNaQVd5NmpLUWlEeVk4WlBOS1pqUQ?oc=5",
+      "primaryPublisher": "Stamford Advocate",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "Stamford Advocate",
+          "title": "Norwalk men charged after 30 cars hit in Stamford break-in spree, police say",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMk1pb2NCUWQzQ2NTZkVWRGRrQ3B1bEpQN3FsMV95NG5makZzMGVINHZYQXBXd0FPY1F5RGxCbDVmbGc4ZFpuTnY0cnpxNmM3QTZRNmZnVDVibGpxNVBnRENNYkxjZ2FZQkZvQjBENmRlSkZoV1pibjR2NjRMZ1lxNXc4QUFRalhhTkZVMmhES2R4U3lUTUNaQVd5NmpLUWlEeVk4WlBOS1pqUQ?oc=5"
         }
       ]
     },
@@ -714,27 +740,6 @@
           "publisher": "News 12 CT",
           "title": "Ring camera captures Norwalk police arresting suspected car burglar; chief issues holiday warning",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQT0pxV0dhTk5Vc0d5RTREWS0zRDc0cXZuX0F5MlEyaFZ6OGxodDYxaUlmUmN5VUo5bUdXOGhFWnA5cGVKWlR2RjBZcTN1ejRYZzYtSUFNRUVTNUQ1S0VleUl4S2ZzR0l2bC1tQmpvbkJqN19XVjVwU2xSbkg0MDU2V1hNTThEV1lBcmxMUVA2MXJ2eWxWSXRJMWZONFh1U3pxelJJZERkRnMwbVF1ZjZzekdwWkdDSWE4clRTSmd5eWlIaWljUEg1amgwaERKdW1UVzl6UjBlNzI1WHhPemxlcUpSRVpfZDdoaG5RdE9vSDdXLWs?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-c8b1d0234c",
-      "headline": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
-      "summary": "",
-      "imageUrl": "",
-      "town": "Newtown",
-      "county": "Fairfield County",
-      "category": "TRAFFIC",
-      "publishedAt": "2026-12-15T20:33:00+00:00",
-      "publishedDisplay": "Dec 15 · 3:33 PM EST",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dxRTR6VkUxZ2NWa2dGWlZHbE03N0tNd2tfQnljRXRvNUFmRlNFcTZacEN4bkwtZFVyT3dmaW1IX2VfaG1fWEhhQmtOMTRQaFVPeHg3UlNKWFE0aE5sM2VQSU1VNTNwZDRxUVZ4Y3d2MHlzVlgwTHBoLVMzN25KMVFUakJTOHItZ3REdEVxemNKLVVadFFn0gGrAUFVX3lxTE5BQXhwOE5CWlNpZTFFcXd5b2tOMTgzckFVM0RYNmJJZk9jV1hzMmF0REdadVRlb1dXa2FwMWNhTjJxMW5CV0hXbEs0UVM0MVVHMkFwUVMydjJtUHMzanJ3OUQ5MFUwMmlLdXlQejNIeXNnQkM4Y2lWejdqYU5uclc1R3A1WXJ2eTJob0VGX2VJZWJpWm41bWkzRUZ5U1hudEpyT2Q0R08xOEl1UQ?oc=5",
-      "primaryPublisher": "WFSB 3",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "publisher": "WFSB 3",
-          "title": "One killed in head-on crash on Toddy Hill Road in Newtown, police say",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dxRTR6VkUxZ2NWa2dGWlZHbE03N0tNd2tfQnljRXRvNUFmRlNFcTZacEN4bkwtZFVyT3dmaW1IX2VfaG1fWEhhQmtOMTRQaFVPeHg3UlNKWFE0aE5sM2VQSU1VNTNwZDRxUVZ4Y3d2MHlzVlgwTHBoLVMzN25KMVFUakJTOHItZ3REdEVxemNKLVVadFFn0gGrAUFVX3lxTE5BQXhwOE5CWlNpZTFFcXd5b2tOMTgzckFVM0RYNmJJZk9jV1hzMmF0REdadVRlb1dXa2FwMWNhTjJxMW5CV0hXbEs0UVM0MVVHMkFwUVMydjJtUHMzanJ3OUQ5MFUwMmlLdXlQejNIeXNnQkM4Y2lWejdqYU5uclc1R3A1WXJ2eTJob0VGX2VJZWJpWm41bWkzRUZ5U1hudEpyT2Q0R08xOEl1UQ?oc=5"
         }
       ]
     },
