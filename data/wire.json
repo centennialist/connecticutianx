@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T00:28:22.152662+00:00",
-  "updatedDisplay": "DEC 18 · 7:28 PM EST",
+  "updatedAt": "2026-12-19T01:42:21.715382+00:00",
+  "updatedDisplay": "DEC 18 · 8:42 PM EST",
   "feedsScanned": 8,
-  "storyCount": 36,
+  "storyCount": 37,
   "multiSourceCount": 8,
   "items": [
     {
@@ -131,6 +131,37 @@
       ]
     },
     {
+      "id": "ct-35ff52fea8",
+      "headline": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
+      "summary": "Yale New Haven Health’s chief financial officer Arnmin Dontes was charged with operating while under the influence, police said. On Dec. 12, around 8:15 p.m., the North Branford Police Department received a call reporting someone driving erratically and dangerously on Branford Road near the intersection of Twin...",
+      "imageUrl": "https://media.nbcconnecticut.com/2026/11/GettyImages-1202429977.jpg?quality=85&strip=all&fit=6077,4051",
+      "town": "North Branford",
+      "county": "New Haven County",
+      "category": "CRIME",
+      "publishedAt": "2026-12-18T14:09:00+00:00",
+      "publishedDisplay": "Dec 18 · 9:09 AM EST",
+      "primaryUrl": "https://www.nbcconnecticut.com/news/local/yale-new-haven-health-cfo-arrested-on-dui-charge/3807045/",
+      "primaryPublisher": "NBC CT",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHEyb0swa19pbDBkaXZfLVRGVjlTbXZIcjFMSERlMVlCSFlTVmxNSHkzMV9jN1FfcTh1ZHVoUUlyZDhLcmplaDBfRnU4NUZwUnZzMThpd0NDYXJQaEE3bVJsRTQ1MnJGcUs0N2xUWkM4aVdSQmZfYi1WNVE1QlZjT0JCQUo4b1l0OW5CNWxkY2x6ZkxvdnBxMjF4U05LZw?oc=5"
+        },
+        {
+          "publisher": "NBC CT",
+          "title": "Yale New Haven Health CFO arrested on DUI charge",
+          "url": "https://www.nbcconnecticut.com/news/local/yale-new-haven-health-cfo-arrested-on-dui-charge/3807045/"
+        },
+        {
+          "publisher": "WFSB 3",
+          "title": "Yale New Haven Health CFO arrested on OUI charge in North Branford, officials say",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb3lZQ1FzLWNzWGVidXJ2enBNbFVPaGxJZEhlNlZUZU5xaXVHZGJteGFWQ0psX0hrQ1lTZ1dSYTJtR2ZHWVN1SFdRSkZ6YlZ4Xy1FSVhFdWRnejExNlE4RF8wemVZYzBPVEhTZXZrM2ZoUkVPQnhrNjE5bUd3SzRxaTc0QTJ2Z3M4MTkxdkFWbTZ5MTRZd1ZvODdUVGlLNmRlX2t5bDBDWUhVaVXSAb8BQVVfeXFMTmNmSE9NRW5hZDM2X0k0NnFKZ21TYkEyT24yT1FZMVp0WXBJQ0xkWDYzcnNfMFBWZHMtODg1VEtuTWxxTWc1clpKSGZTT1YtZEYtOE90REU3bmxtTTVpdnNEbjdCckFPZlNJZ25ZLTRXTS1hLTdpc1YtZms4b21oWDZLUzI1ZEFLUVplUnItTVdaREU1Rlkxb3VteTZuNGFZU1lYS29mTk9QQlNiN1hYV3hoNlRVTWVFOVhOSGNQTm8?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ct-25fb82ebe0",
       "headline": "Second truck hits Merritt Parkway overpass in a week, spilling oranges at Connecticut border",
       "summary": "",
@@ -148,32 +179,6 @@
           "publisher": "Greenwich Time",
           "title": "Second truck hits Merritt Parkway overpass in a week, spilling oranges at Connecticut border",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM08wTzVoRjVkRWlUdy0ySUw2bHRYNFJFT2c4Z3hieTdIR0FpYkhfS0pmeFAyVW90VGNxVHNpTzFwd2dDU2tCanVWaGJJTVo0dUdibTVlanJwLTdWRXh1djdhdkFDeDdkWTg1R2JxdHlHTkJBRTgtOTVzdGlWNkp2TDMtSmFfMW1RZUdhMjlHTnp0bFByOVh0VDRrbG5EZlJ4c2Zz?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ct-35ff52fea8",
-      "headline": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
-      "summary": "Yale New Haven Health’s chief financial officer Arnmin Dontes was charged with operating while under the influence, police said. On Dec. 12, around 8:15 p.m., the North Branford Police Department received a call reporting someone driving erratically and dangerously on Branford Road near the intersection of Twin...",
-      "imageUrl": "https://media.nbcconnecticut.com/2026/11/GettyImages-1202429977.jpg?quality=85&strip=all&fit=6077,4051",
-      "town": "North Branford",
-      "county": "New Haven County",
-      "category": "CRIME",
-      "publishedAt": "2026-12-18T13:34:45+00:00",
-      "publishedDisplay": "Dec 18 · 8:34 AM EST",
-      "primaryUrl": "https://www.nbcconnecticut.com/news/local/yale-new-haven-health-cfo-arrested-on-dui-charge/3807045/",
-      "primaryPublisher": "NBC CT",
-      "sourceCount": 2,
-      "sources": [
-        {
-          "publisher": "CT Insider",
-          "title": "Yale New Haven Health CFO on leave after DUI arrest in North Branford",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHEyb0swa19pbDBkaXZfLVRGVjlTbXZIcjFMSERlMVlCSFlTVmxNSHkzMV9jN1FfcTh1ZHVoUUlyZDhLcmplaDBfRnU4NUZwUnZzMThpd0NDYXJQaEE3bVJsRTQ1MnJGcUs0N2xUWkM4aVdSQmZfYi1WNVE1QlZjT0JCQUo4b1l0OW5CNWxkY2x6ZkxvdnBxMjF4U05LZw?oc=5"
-        },
-        {
-          "publisher": "NBC CT",
-          "title": "Yale New Haven Health CFO arrested on DUI charge",
-          "url": "https://www.nbcconnecticut.com/news/local/yale-new-haven-health-cfo-arrested-on-dui-charge/3807045/"
         }
       ]
     },
@@ -237,6 +242,27 @@
           "publisher": "NBC CT",
           "title": "1 dead in Westport house fire: Officials",
           "url": "https://www.nbcconnecticut.com/news/local/1-dead-in-westport-house-fire-officials/3807060/"
+        }
+      ]
+    },
+    {
+      "id": "ct-69af11635b",
+      "headline": "Connecticut teacher sent student ‘flirty’ messages, rubbed him inappropriately, police say",
+      "summary": "",
+      "imageUrl": "",
+      "town": "Connecticut",
+      "county": "Statewide",
+      "category": "CRIME",
+      "publishedAt": "2026-12-18T09:10:31+00:00",
+      "publishedDisplay": "Dec 18 · 4:10 AM EST",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ2RaWFJNZ3d2ck9oQno3bjNudlJuWXg1eWlIcTVETmhNZG5tUi01dEhUbXo2ckNzRDNzTmhMVUdyXzBTUVZZSjFqdUw2VEpGQUF5Q0pfMkdNanN3RGttWi1Bd0hOVlBaaXhFS3phQVVYT3ZKWnNDQXdKVFJMRkhjM0pUVTJYdGc0VWtkRklucnM2OUJ4bTlxT0U1SFE?oc=5",
+      "primaryPublisher": "CT Insider",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "publisher": "CT Insider",
+          "title": "Connecticut teacher sent student ‘flirty’ messages, rubbed him inappropriately, police say",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ2RaWFJNZ3d2ck9oQno3bjNudlJuWXg1eWlIcTVETmhNZG5tUi01dEhUbXo2ckNzRDNzTmhMVUdyXzBTUVZZSjFqdUw2VEpGQUF5Q0pfMkdNanN3RGttWi1Bd0hOVlBaaXhFS3phQVVYT3ZKWnNDQXdKVFJMRkhjM0pUVTJYdGc0VWtkRklucnM2OUJ4bTlxT0U1SFE?oc=5"
         }
       ]
     },
